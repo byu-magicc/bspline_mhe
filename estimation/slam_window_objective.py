@@ -1,7 +1,8 @@
 """Checked fixed-window orchestration of the preserved Stage 3B.2 EKF-SLAM.
 
-The arrival posterior, data and discrete update plan are immutable constants.
-Only spline coefficients vary. All EKF equations remain in estimation.slam.
+The arrival posterior, data and discrete plan are fixed during each fit. The
+shared replay also accepts explicit runtime data for prepared program reuse.
+Only spline coefficients are optimized. EKF equations remain in estimation.slam.
 """
 
 from typing import NamedTuple
@@ -95,11 +96,27 @@ def _state_flags(state, tolerance):
     return jnp.stack((finite & jnp.all(jnp.isfinite(state.x)), symmetric, psd, neutral))
 
 
-def make_slam_window_objective(arrival, times, command, basis_stages, Qc,
+class SlamWindowData(NamedTuple):
+    """All numerical replay inputs; no changing window data is static in a cache."""
+    arrival: SlamState
+    times: object
+    basis: object
+    Qc: object
+    measurements: object
+    noise: object
+    ids: object
+    mask: object
+    expected: object
+    expected_slots: object
+    neutral_state: SlamState
+    commands: object
+
+
+def _prepare_slam_window_data(arrival, times, command, basis_stages, Qc,
                                measurements, truth_ids, Sigma, mask, *,
                                coefficient_count=14, min_range=1e-8,
                                covariance_tolerance=COVARIANCE_TOLERANCE):
-    """Return a JIT/AD-compatible evaluator with Stage 4A checked-boundary fields.
+    """Validate and snapshot replay inputs, including the fixed ID/birth plan.
 
     requested_count/valid_count include all consumed observations. valid_mask
     and the objective include corrections only. An invalid record makes the
@@ -131,86 +148,113 @@ def make_slam_window_objective(arrival, times, command, basis_stages, Qc,
     noise = jnp.broadcast_to(noise, mask.shape+(2, 2))
     neutral_state = create_state(jnp.zeros(3), jnp.eye(3), capacity)
 
-    def evaluate(coefficients):
-        coefficients = jnp.asarray(coefficients, dtype=jnp.float64)
-        if coefficients.shape != (coefficient_count,):
-            raise ValueError('coefficient shape does not match precomputed basis')
-        arrival_flags = _state_flags(arrival, covariance_tolerance)
-        initial_ok = (jnp.all(arrival_flags) & jnp.all(jnp.isfinite(coefficients))
-                      & jnp.all(jnp.stack(_covariance_flags(Qc, covariance_tolerance)))
-                      & jnp.all(jnp.isfinite(B)))
-        storage = jax.lax.cond(initial_ok, lambda: arrival, lambda: neutral_state)
+    commands = jnp.zeros((len(times)-1, 4, 2), dtype=jnp.float64)
+    return SlamWindowData(arrival, times, B, Qc, y, noise, ids, mask,
+                          expected, expected_slots, neutral_state, commands)
 
-        def observation(carry, row):
-            state, alive = carry
-            measurement, truth_id, R, requested, status, slot = row
 
-            def attempt():
-                valid_y = jnp.all(jnp.isfinite(measurement)) & (measurement[0] > min_range)
+def evaluate_slam_window(coefficients, data, command=None, *, coefficient_count=14,
+                         min_range=1e-8, covariance_tolerance=COVARIANCE_TOLERANCE):
+    """Shared numerical body, callable with explicit data by public JAX transforms."""
+    (arrival, times, B, Qc, y, noise, ids, mask, expected, expected_slots,
+     neutral_state, commands) = data
+    dimension = arrival.x.shape[0]
+    coefficients = jnp.asarray(coefficients, dtype=jnp.float64)
+    if coefficients.shape != (coefficient_count,):
+        raise ValueError('coefficient shape does not match precomputed basis')
+    arrival_flags = _state_flags(arrival, covariance_tolerance)
+    initial_ok = (jnp.all(arrival_flags) & jnp.all(jnp.isfinite(coefficients))
+                  & jnp.all(jnp.stack(_covariance_flags(Qc, covariance_tolerance)))
+                  & jnp.all(jnp.isfinite(B)))
+    storage = jax.lax.cond(initial_ok, lambda: arrival, lambda: neutral_state)
 
-                def correction_precheck():
-                    prediction, H, geometry = augmented_range_bearing(state.x, slot, state.active, min_range)
-                    S = H@state.covariance@H.T+R
-                    return (geometry & jnp.all(jnp.isfinite(prediction)) & jnp.all(jnp.isfinite(H)),
-                            _innovation_pd(S, covariance_tolerance))
+    def observation(carry, row):
+        state, alive = carry
+        measurement, truth_id, R, requested, status, slot = row
 
-                geometry, pd = jax.lax.cond(status == INITIALIZED,
-                    lambda: (valid_y, jnp.asarray(True)), correction_precheck)
-                ready = geometry & pd & _innovation_pd(R, covariance_tolerance) & valid_y
-                updated, info = jax.lax.cond(ready,
-                    lambda: observe(state, measurement, truth_id, R, min_range=min_range),
-                    lambda: (state, _empty_info(dimension, INVALID, slot)))
-                flags = _state_flags(updated, covariance_tolerance)
-                accepted = ready & jnp.all(flags) & (info.status == status) & (info.slot == slot)
-                safe = jax.lax.cond(accepted, lambda: updated, lambda: state)
-                return ((safe, accepted), (info, accepted, ~geometry, geometry & ~accepted, flags, pd))
+        def attempt():
+            valid_y = jnp.all(jnp.isfinite(measurement)) & (measurement[0] > min_range)
 
-            def skip():
-                return ((state, alive), (_empty_info(dimension, MASKED), jnp.asarray(False),
-                        jnp.asarray(False), requested & ~alive, jnp.full((4,), alive), jnp.asarray(True)))
+            def correction_precheck():
+                prediction, H, geometry = augmented_range_bearing(state.x, slot, state.active, min_range)
+                S = H@state.covariance@H.T+R
+                return (geometry & jnp.all(jnp.isfinite(prediction)) & jnp.all(jnp.isfinite(H)),
+                        _innovation_pd(S, covariance_tolerance))
 
-            return jax.lax.cond(requested & alive, attempt, skip)
+            geometry, pd = jax.lax.cond(status == INITIALIZED,
+                lambda: (valid_y, jnp.asarray(True)), correction_precheck)
+            ready = geometry & pd & _innovation_pd(R, covariance_tolerance) & valid_y
+            updated, info = jax.lax.cond(ready,
+                lambda: observe(state, measurement, truth_id, R, min_range=min_range),
+                lambda: (state, _empty_info(dimension, INVALID, slot)))
+            flags = _state_flags(updated, covariance_tolerance)
+            accepted = ready & jnp.all(flags) & (info.status == status) & (info.slot == slot)
+            safe = jax.lax.cond(accepted, lambda: updated, lambda: state)
+            return ((safe, accepted), (info, accepted, ~geometry, geometry & ~accepted, flags, pd))
 
-        def node(state, alive, index):
-            return jax.lax.scan(observation, (state, alive),
-                (y[index], ids[index], noise[index], mask[index], expected[index], expected_slots[index]))
+        def skip():
+            return ((state, alive), (_empty_info(dimension, MASKED), jnp.asarray(False),
+                    jnp.asarray(False), requested & ~alive, jnp.full((4,), alive), jnp.asarray(True)))
 
-        (initial, alive), first_info = node(storage, initial_ok, 0)
+        return jax.lax.cond(requested & alive, attempt, skip)
 
-        def advance(carry, index):
-            state, alive = carry
-            predicted = jax.lax.cond(alive,
-                lambda: rk4_slam_step(state, times[index-1], times[index]-times[index-1],
-                                     command, B[index-1], coefficients, Qc), lambda: state)
-            flags = _state_flags(predicted, covariance_tolerance) & alive
-            ready = jnp.all(flags)
-            safe = jax.lax.cond(ready, lambda: predicted, lambda: state)
-            (updated, alive), records = node(safe, ready, index)
-            return (updated, alive), (predicted, flags, updated, records)
+    def node(state, alive, index):
+        return jax.lax.scan(observation, (state, alive),
+            (y[index], ids[index], noise[index], mask[index], expected[index], expected_slots[index]))
 
-        (terminal, alive), history = jax.lax.scan(advance, (initial, alive), jnp.arange(1, len(times)))
-        predicted, prior_flags, posterior, info_history = history
-        prepend = lambda first, rest: jnp.concatenate((first[None], rest))
-        info, accepted, geometric, numerical, posterior_flags, pd = jax.tree_util.tree_map(prepend, first_info, info_history)
-        states = jax.tree_util.tree_map(prepend, initial, posterior)
-        priors = jax.tree_util.tree_map(prepend, arrival, predicted)
-        flags = jnp.all(prepend(arrival_flags, prior_flags), axis=0) & jnp.all(posterior_flags, axis=(0, 1))
-        corrections = accepted & (expected == UPDATED)
-        initializations = accepted & (expected == INITIALIZED)
-        solve = jnp.linalg.solve(info.diagnostics.innovation_covariance, info.diagnostics.innovation[..., None])[..., 0]
-        quadratic = jnp.sum(jnp.where(corrections, jnp.sum(info.diagnostics.innovation*solve, axis=-1), 0.))
-        _, logdets = jnp.linalg.slogdet(info.diagnostics.innovation_covariance)
-        logdet = jnp.sum(jnp.where(corrections, logdets, 0.))
-        numerical_ok = initial_ok & alive & jnp.all(flags) & jnp.all(jnp.isfinite(jnp.stack((quadratic, logdet, quadratic+logdet))))
-        valid = numerical_ok & jnp.all(accepted | ~mask)
-        domain = lambda value: jax.lax.cond(valid, lambda: value, lambda: jnp.asarray(jnp.nan))
-        requested_count, valid_count = jnp.sum(mask), jnp.sum(accepted)
-        return SlamWindowResult(domain(quadratic), domain(logdet), domain(quadratic+logdet),
-            requested_count, valid_count, mask.size-requested_count, requested_count-valid_count,
-            jnp.sum(geometric), jnp.sum(numerical), jnp.all(pd), valid, numerical_ok,
-            flags[0], flags[1], flags[2], flags[3], info.diagnostics.innovation,
-            info.diagnostics.innovation_covariance, corrections, initializations,
-            expected == UPDATED, expected == INITIALIZED, jnp.sum(initializations), jnp.sum(corrections),
-            info.status, info.slot, states, priors, terminal)
+    (initial, alive), first_info = node(storage, initial_ok, 0)
 
-    return evaluate
+    def advance(carry, index):
+        state, alive = carry
+        predicted = jax.lax.cond(alive,
+            lambda: rk4_slam_step(state, times[index-1], times[index]-times[index-1],
+                                 command, B[index-1], coefficients, Qc,
+                                 command_stages=None if command is not None else commands[index-1]), lambda: state)
+        flags = _state_flags(predicted, covariance_tolerance) & alive
+        ready = jnp.all(flags)
+        safe = jax.lax.cond(ready, lambda: predicted, lambda: state)
+        (updated, alive), records = node(safe, ready, index)
+        return (updated, alive), (predicted, flags, updated, records)
+
+    (terminal, alive), history = jax.lax.scan(advance, (initial, alive), jnp.arange(1, len(times)))
+    predicted, prior_flags, posterior, info_history = history
+    prepend = lambda first, rest: jnp.concatenate((first[None], rest))
+    info, accepted, geometric, numerical, posterior_flags, pd = jax.tree_util.tree_map(prepend, first_info, info_history)
+    states = jax.tree_util.tree_map(prepend, initial, posterior)
+    priors = jax.tree_util.tree_map(prepend, arrival, predicted)
+    flags = jnp.all(prepend(arrival_flags, prior_flags), axis=0) & jnp.all(posterior_flags, axis=(0, 1))
+    corrections = accepted & (expected == UPDATED)
+    initializations = accepted & (expected == INITIALIZED)
+    solve = jnp.linalg.solve(info.diagnostics.innovation_covariance, info.diagnostics.innovation[..., None])[..., 0]
+    quadratic = jnp.sum(jnp.where(corrections, jnp.sum(info.diagnostics.innovation*solve, axis=-1), 0.))
+    _, logdets = jnp.linalg.slogdet(info.diagnostics.innovation_covariance)
+    logdet = jnp.sum(jnp.where(corrections, logdets, 0.))
+    numerical_ok = initial_ok & alive & jnp.all(flags) & jnp.all(jnp.isfinite(jnp.stack((quadratic, logdet, quadratic+logdet))))
+    valid = numerical_ok & jnp.all(accepted | ~mask)
+    domain = lambda value: jax.lax.cond(valid, lambda: value, lambda: jnp.asarray(jnp.nan))
+    requested_count, valid_count = jnp.sum(mask), jnp.sum(accepted)
+    return SlamWindowResult(domain(quadratic), domain(logdet), domain(quadratic+logdet),
+        requested_count, valid_count, mask.size-requested_count, requested_count-valid_count,
+        jnp.sum(geometric), jnp.sum(numerical), jnp.all(pd), valid, numerical_ok,
+        flags[0], flags[1], flags[2], flags[3], info.diagnostics.innovation,
+        info.diagnostics.innovation_covariance, corrections, initializations,
+        expected == UPDATED, expected == INITIALIZED, jnp.sum(initializations), jnp.sum(corrections),
+        info.status, info.slot, states, priors, terminal)
+
+
+
+def make_slam_window_objective(arrival, times, command, basis_stages, Qc,
+                               measurements, truth_ids, Sigma, mask, *,
+                               coefficient_count=14, min_range=1e-8,
+                               covariance_tolerance=COVARIANCE_TOLERANCE):
+    """Compatibility factory retaining the captured-data JIT/AD interface.
+
+    Production moving horizons use prepare_slam_window for compilation reuse.
+    Both paths invoke the same numerical body and host validation.
+    """
+    data = _prepare_slam_window_data(arrival, times, command, basis_stages, Qc,
+        measurements, truth_ids, Sigma, mask, coefficient_count=coefficient_count,
+        min_range=min_range, covariance_tolerance=covariance_tolerance)
+    return lambda c: evaluate_slam_window(c, data, command,
+        coefficient_count=coefficient_count, min_range=min_range,
+        covariance_tolerance=covariance_tolerance)

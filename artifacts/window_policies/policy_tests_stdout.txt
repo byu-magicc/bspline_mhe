@@ -1,0 +1,4 @@
+........................................................................ [ 78%]
+....................                                                     [100%]
+- generated xml file: /Users/curtisevans/magicc/bspline_mhe/artifacts/window_policies/policy_tests.xml -
+92 passed in 187.71s (0:03:07)

@@ -1,0 +1,95 @@
+{
+  "tests": {
+    "tests": 408,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "targeted_tests": {
+    "tests": 33,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "filtering": {
+    "constant_prior_adapter": {
+      "first_seconds": 5.7546662500244565,
+      "warm_mean_seconds": 0.8415490084094926,
+      "warm_p95_seconds": 0.870041708392091,
+      "warm_deadlines_met": 0,
+      "samples": 5
+    },
+    "constant_prepared": {
+      "first_seconds": 0.8931019579758868,
+      "warm_mean_seconds": 0.002638399787247181,
+      "warm_p95_seconds": 0.0029426163877360524,
+      "warm_deadlines_met": 5,
+      "samples": 5
+    },
+    "smooth_prior_adapter": {
+      "first_seconds": 0.7698067500023171,
+      "warm_mean_seconds": 0.8123527250136249,
+      "warm_p95_seconds": 0.8579188994131982,
+      "warm_deadlines_met": 0,
+      "samples": 5
+    },
+    "smooth_prepared": {
+      "first_seconds": 0.0039203750202432275,
+      "warm_mean_seconds": 0.002640483423601836,
+      "warm_p95_seconds": 0.0027192670153453947,
+      "warm_deadlines_met": 5,
+      "samples": 5
+    }
+  },
+  "full_solve_seconds": {
+    "preserved_production": 18.56064470799174,
+    "prior_adapter": 12.00261479098117,
+    "prepared": 12.344292125024367,
+    "prepared_warm": 8.20301916700555,
+    "prepared_cold": 16.846028625033796
+  },
+  "all_full_solve_paths_bitwise_equivalent": true,
+  "preservation": {
+    "protected_files": 1098,
+    "authorized_source_changes": [
+      "benchmarks/window_policy_comparison.py",
+      "estimation/coefficient_optimization.py",
+      "estimation/moving_horizon.py",
+      "estimation/slam.py",
+      "estimation/slam_window_objective.py",
+      "estimation/window_policies.py",
+      "tests/test_moving_horizon.py",
+      "tests/test_stage5c_diagnostics.py"
+    ],
+    "unexpected_changes": [],
+    "all_prior_artifacts_and_other_protected_files_preserved": true
+  },
+  "window_program_counts": {
+    "evaluation": {
+      "traces": 3,
+      "compilations": 3
+    },
+    "value_gradient": {
+      "traces": 2,
+      "compilations": 2
+    },
+    "reference": {
+      "traces": 0,
+      "compilations": 0
+    }
+  },
+  "filter_program_counts": {
+    "evaluation": {
+      "traces": 1,
+      "compilations": 1
+    },
+    "value_gradient": {
+      "traces": 0,
+      "compilations": 0
+    },
+    "reference": {
+      "traces": 0,
+      "compilations": 0
+    }
+  }
+}

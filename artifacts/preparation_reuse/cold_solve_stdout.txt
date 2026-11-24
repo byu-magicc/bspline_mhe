@@ -1,0 +1,1 @@
+{"prepared_cold_seconds": 16.846028625033796, "bitwise_full_solve_equivalence": true}

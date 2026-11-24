@@ -1,0 +1,2587 @@
+{
+  "constant": {
+    "policies": {
+      "existing": {
+        "causal_rmse_position_heading_landmark": [
+          0.7944712934473924,
+          0.4034216142389916,
+          0.062347027924875446
+        ],
+        "solve_scan_rmse": [
+          0.7944712934473924,
+          0.4034216142389916,
+          0.062347027924875446
+        ],
+        "between_scan_rmse": null,
+        "solve_scan_count": 38,
+        "between_scan_count": 0,
+        "all_solve_rmse_including_non_scan": [
+          0.7944712934473924,
+          0.4034216142389916,
+          0.062347027924875446
+        ],
+        "all_solve_count": 38,
+        "causal_disturbance_rmse_v_omega": [
+          0.15161486541159208,
+          0.1929515564871341
+        ],
+        "matched_landmark_count_min_max": [
+          2,
+          2
+        ],
+        "age_bins": [
+          {
+            "lower": 0,
+            "upper": 0.25,
+            "count": 38,
+            "filtered_rmse": [
+              0.7944712934473924,
+              0.4034216142389916,
+              0.062347027924875446
+            ],
+            "open_loop_position_heading_rmse": [
+              0.7944712934473924,
+              0.4034216142389916
+            ]
+          },
+          {
+            "lower": 0.25,
+            "upper": 0.5,
+            "count": 0,
+            "filtered_rmse": null,
+            "open_loop_position_heading_rmse": null
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.75,
+            "count": 0,
+            "filtered_rmse": null,
+            "open_loop_position_heading_rmse": null
+          },
+          {
+            "lower": 0.75,
+            "upper": 1.0,
+            "count": 0,
+            "filtered_rmse": null,
+            "open_loop_position_heading_rmse": null
+          },
+          {
+            "lower": 1.0,
+            "upper": 1.25,
+            "count": 0,
+            "filtered_rmse": null,
+            "open_loop_position_heading_rmse": null
+          }
+        ],
+        "solve_count": 38,
+        "solve_seconds": {
+          "mean": 7.748620436477818,
+          "p95": 10.808720168829312,
+          "total": 294.4475765861571,
+          "minimum": 4.803458207985386,
+          "maximum": 19.19162175001111
+        },
+        "between_seconds": null,
+        "total_estimator_seconds": 295.43539633613545,
+        "window_and_live_seconds": 294.4475765861571,
+        "computation_per_simulated_second": 33.76404529555834,
+        "computation_per_comparison_second": 78.51935375630856,
+        "solve_deadlines_met": 0,
+        "scan_work_deadlines_met": 0,
+        "scan_count": 38,
+        "maximum_serial_completion_lag_seconds": 290.7475765861571,
+        "estimator_cache_preparation_nested_seconds": {
+          "program_trace_seconds": 6.229254079225939,
+          "evaluation_lower_seconds": 0.16831054200883955,
+          "gradient_lower_seconds": 1.644066250009928,
+          "evaluation_compile_seconds": 0.6566992920124903,
+          "value_gradient_compile_seconds": 1.8098459579632618
+        },
+        "estimator_cache_calls": 76,
+        "estimator_cache_hits": 75,
+        "iterations_total": 1942,
+        "calls_total": 2200,
+        "line_search_extra_calls": 220,
+        "successful": 38,
+        "gtol_met": 4,
+        "objective_reduction_range": [
+          0.008260941015770129,
+          15.203644614550484
+        ],
+        "max_projected_gradient": 0.0001433002274074946,
+        "rank_range": [
+          8,
+          14
+        ],
+        "per_solve": [
+          {
+            "time": 5.0,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 77.34451790863318,
+            "final_J": 62.140873294082695,
+            "reduction": 15.203644614550484,
+            "projected_gradient": 3.0136274032921474e-05,
+            "active_bounds": [
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 98,
+            "calls": 103
+          },
+          {
+            "time": 5.1000000000000005,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 62.15309477128992,
+            "final_J": 62.11850626537024,
+            "reduction": 0.03458850591967888,
+            "projected_gradient": 8.96811857443447e-05,
+            "active_bounds": [
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 55,
+            "calls": 64
+          },
+          {
+            "time": 5.2,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 61.63921020365281,
+            "final_J": 61.4520496700425,
+            "reduction": 0.18716053361031015,
+            "projected_gradient": 2.487311025906047e-05,
+            "active_bounds": [
+              0,
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 59,
+            "calls": 68
+          },
+          {
+            "time": 5.300000000000001,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 61.73690672567909,
+            "final_J": 61.646958298607615,
+            "reduction": 0.08994842707147654,
+            "projected_gradient": 1.2398716709105528e-05,
+            "active_bounds": [
+              0,
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 72,
+            "calls": 80
+          },
+          {
+            "time": 5.4,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 61.22720842345777,
+            "final_J": 61.13787479635617,
+            "reduction": 0.08933362710159543,
+            "projected_gradient": 5.658182315376736e-05,
+            "active_bounds": [
+              0,
+              6,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 50,
+            "calls": 57
+          },
+          {
+            "time": 5.5,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 59.11992754191236,
+            "final_J": 58.80587994155639,
+            "reduction": 0.3140476003559698,
+            "projected_gradient": 6.721219587069172e-05,
+            "active_bounds": [
+              0,
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 71,
+            "calls": 76
+          },
+          {
+            "time": 5.6000000000000005,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 58.36143768567444,
+            "final_J": 58.29769149059878,
+            "reduction": 0.06374619507565882,
+            "projected_gradient": 5.454441514484397e-05,
+            "active_bounds": [
+              0,
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 82,
+            "calls": 94
+          },
+          {
+            "time": 5.7,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 58.1671883005725,
+            "final_J": 58.1554856244427,
+            "reduction": 0.011702676129800693,
+            "projected_gradient": 0.0001433002274074946,
+            "active_bounds": [
+              0,
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 94,
+            "calls": 101
+          },
+          {
+            "time": 5.800000000000001,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 58.12170483867917,
+            "final_J": 58.1134438976634,
+            "reduction": 0.008260941015770129,
+            "projected_gradient": 7.946497673632208e-05,
+            "active_bounds": [
+              0,
+              5,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 41,
+            "calls": 50
+          },
+          {
+            "time": 5.9,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 56.37294725688981,
+            "final_J": 56.21321595829373,
+            "reduction": 0.15973129859607837,
+            "projected_gradient": 5.452575597634791e-05,
+            "active_bounds": [
+              5,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 63,
+            "calls": 73
+          },
+          {
+            "time": 6.0,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 56.156620270437166,
+            "final_J": 56.09343601522329,
+            "reduction": 0.06318425521387638,
+            "projected_gradient": 2.041247543568784e-05,
+            "active_bounds": [
+              0,
+              5,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 58,
+            "calls": 62
+          },
+          {
+            "time": 6.1000000000000005,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 56.098470332521636,
+            "final_J": 56.06641080533514,
+            "reduction": 0.032059527186497405,
+            "projected_gradient": 0.00013914939938175245,
+            "active_bounds": [
+              0,
+              5,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 60,
+            "calls": 70
+          },
+          {
+            "time": 6.2,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 55.99340119625532,
+            "final_J": 55.69096981330326,
+            "reduction": 0.30243138295205796,
+            "projected_gradient": 6.191980111827644e-05,
+            "active_bounds": [
+              0,
+              5,
+              6,
+              7,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 56,
+            "calls": 62
+          },
+          {
+            "time": 6.300000000000001,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 55.474417175583234,
+            "final_J": 55.324989304521985,
+            "reduction": 0.1494278710612491,
+            "projected_gradient": 5.187930230897901e-05,
+            "active_bounds": [
+              0,
+              5,
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 66,
+            "calls": 73
+          },
+          {
+            "time": 6.4,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 54.226447532806205,
+            "final_J": 54.09864288891751,
+            "reduction": 0.1278046438886946,
+            "projected_gradient": 4.30909584239747e-06,
+            "active_bounds": [
+              0,
+              5,
+              6,
+              7,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 52,
+            "calls": 56
+          },
+          {
+            "time": 6.5,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 53.68202456699864,
+            "final_J": 53.57837568847196,
+            "reduction": 0.10364887852668403,
+            "projected_gradient": 6.0237827869132066e-05,
+            "active_bounds": [
+              0,
+              5,
+              6,
+              7,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 33,
+            "calls": 38
+          },
+          {
+            "time": 6.6000000000000005,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 53.57732276770854,
+            "final_J": 53.478042830587626,
+            "reduction": 0.09927993712091165,
+            "projected_gradient": 2.2050694358677347e-05,
+            "active_bounds": [
+              0,
+              5,
+              6,
+              7,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 73,
+            "calls": 79
+          },
+          {
+            "time": 6.7,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 52.976911831981994,
+            "final_J": 52.72969653503207,
+            "reduction": 0.24721529694992483,
+            "projected_gradient": 8.435165506126552e-05,
+            "active_bounds": [
+              0,
+              5,
+              6,
+              7,
+              12
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 34,
+            "calls": 42
+          },
+          {
+            "time": 6.800000000000001,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 50.201617420587716,
+            "final_J": 49.82151087914664,
+            "reduction": 0.3801065414410729,
+            "projected_gradient": 1.3829945945218485e-05,
+            "active_bounds": [
+              0,
+              5,
+              6,
+              7,
+              12
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 47,
+            "calls": 56
+          },
+          {
+            "time": 6.9,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 49.199584316320355,
+            "final_J": 49.145224966590476,
+            "reduction": 0.05435934972987866,
+            "projected_gradient": 9.215614828685184e-06,
+            "active_bounds": [
+              0,
+              5,
+              6,
+              7,
+              12
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 39,
+            "calls": 44
+          },
+          {
+            "time": 7.0,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 47.33936529736492,
+            "final_J": 47.259269963123636,
+            "reduction": 0.08009533424128534,
+            "projected_gradient": 6.914420124112808e-06,
+            "active_bounds": [
+              0,
+              4,
+              5,
+              6,
+              12
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 51,
+            "calls": 58
+          },
+          {
+            "time": 7.1000000000000005,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 46.30485977771373,
+            "final_J": 46.06423959496071,
+            "reduction": 0.24062018275301966,
+            "projected_gradient": 3.239354223409999e-05,
+            "active_bounds": [
+              0,
+              4,
+              6,
+              7,
+              12
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 34,
+            "calls": 37
+          },
+          {
+            "time": 7.2,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 45.39309205993881,
+            "final_J": 45.20526833199461,
+            "reduction": 0.187823727944199,
+            "projected_gradient": 1.0366210279888488e-06,
+            "active_bounds": [
+              0,
+              4,
+              6,
+              7,
+              11,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 31,
+            "calls": 33
+          },
+          {
+            "time": 7.300000000000001,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 43.28494367353732,
+            "final_J": 43.13499204154553,
+            "reduction": 0.14995163199179018,
+            "projected_gradient": 1.2702500211680956e-06,
+            "active_bounds": [
+              4,
+              6,
+              7,
+              11,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 46,
+            "calls": 58
+          },
+          {
+            "time": 7.4,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 40.394469767881525,
+            "final_J": 39.781379823103286,
+            "reduction": 0.6130899447782383,
+            "projected_gradient": 4.052003155619044e-06,
+            "active_bounds": [
+              0,
+              4,
+              7,
+              11,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 32,
+            "calls": 38
+          },
+          {
+            "time": 7.5,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 39.0898639902336,
+            "final_J": 39.075086279399784,
+            "reduction": 0.014777710833818958,
+            "projected_gradient": 8.79442059098512e-06,
+            "active_bounds": [
+              4,
+              7,
+              11,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 30,
+            "calls": 34
+          },
+          {
+            "time": 7.6000000000000005,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 37.32433677473832,
+            "final_J": 37.22359762392363,
+            "reduction": 0.10073915081468954,
+            "projected_gradient": 2.928701919063803e-06,
+            "active_bounds": [
+              0,
+              4,
+              11,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 44,
+            "calls": 49
+          },
+          {
+            "time": 7.7,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 36.50619116968785,
+            "final_J": 36.421506967504314,
+            "reduction": 0.08468420218353856,
+            "projected_gradient": 1.7557796486329658e-05,
+            "active_bounds": [
+              0,
+              4,
+              7,
+              11,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 51,
+            "calls": 58
+          },
+          {
+            "time": 7.800000000000001,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 35.455185155448326,
+            "final_J": 35.43257757041627,
+            "reduction": 0.02260758503205551,
+            "projected_gradient": 3.598768834323085e-06,
+            "active_bounds": [
+              0,
+              4,
+              7,
+              11,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 47,
+            "calls": 53
+          },
+          {
+            "time": 7.9,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 34.641605626419484,
+            "final_J": 34.3629392063778,
+            "reduction": 0.27866642004168085,
+            "projected_gradient": 4.63499172769638e-06,
+            "active_bounds": [
+              0,
+              4,
+              7,
+              11,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 77,
+            "calls": 86
+          },
+          {
+            "time": 8.0,
+            "status": "converged",
+            "reason": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+            "initial_J": 34.70493851229434,
+            "final_J": 34.67149006933028,
+            "reduction": 0.033448442964058245,
+            "projected_gradient": 7.005634046208797e-07,
+            "active_bounds": [
+              0,
+              3,
+              4,
+              7,
+              11,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 51,
+            "calls": 55
+          },
+          {
+            "time": 8.1,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 31.49603008359693,
+            "final_J": 31.29304965388235,
+            "reduction": 0.2029804297145823,
+            "projected_gradient": 1.7063941213646405e-06,
+            "active_bounds": [
+              3,
+              4,
+              10,
+              11
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 54,
+            "calls": 61
+          },
+          {
+            "time": 8.200000000000001,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 26.841441423915718,
+            "final_J": 26.763121712933906,
+            "reduction": 0.07831971098181256,
+            "projected_gradient": 1.770531447105317e-05,
+            "active_bounds": [
+              0,
+              3,
+              4,
+              6,
+              7,
+              11
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 38,
+            "calls": 42
+          },
+          {
+            "time": 8.3,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 24.236182471008263,
+            "final_J": 24.162573272113796,
+            "reduction": 0.07360919889446649,
+            "projected_gradient": 2.1894809147123115e-06,
+            "active_bounds": [
+              3,
+              6,
+              7,
+              11
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 29,
+            "calls": 34
+          },
+          {
+            "time": 8.4,
+            "status": "converged",
+            "reason": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+            "initial_J": 17.963732558536996,
+            "final_J": 17.848454761622257,
+            "reduction": 0.11527779691473938,
+            "projected_gradient": 1.2193158271944782e-07,
+            "active_bounds": [
+              0,
+              3,
+              6,
+              7,
+              11,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 30,
+            "calls": 34
+          },
+          {
+            "time": 8.5,
+            "status": "converged",
+            "reason": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+            "initial_J": 13.816193888026113,
+            "final_J": 13.583950067110425,
+            "reduction": 0.23224382091568785,
+            "projected_gradient": 7.964728490300697e-07,
+            "active_bounds": [
+              0,
+              3,
+              6,
+              10,
+              11,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 43,
+            "calls": 58
+          },
+          {
+            "time": 8.6,
+            "status": "converged",
+            "reason": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+            "initial_J": 11.329708068856913,
+            "final_J": 11.29497616598086,
+            "reduction": 0.034731902876053766,
+            "projected_gradient": 3.5207120060998243e-07,
+            "active_bounds": [
+              0,
+              3,
+              6,
+              7,
+              10,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 28,
+            "calls": 37
+          },
+          {
+            "time": 8.700000000000001,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 9.495314555075957,
+            "final_J": 9.478708192696866,
+            "reduction": 0.01660636237909152,
+            "projected_gradient": 2.6024843702079914e-06,
+            "active_bounds": [
+              0,
+              3,
+              6,
+              10,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 23,
+            "calls": 27
+          }
+        ]
+      },
+      "knot_time": {
+        "causal_rmse_position_heading_landmark": [
+          1.299600198532787,
+          0.846339281926802,
+          0.050615950579724664
+        ],
+        "solve_scan_rmse": [
+          0.8937172483491159,
+          0.6701950861885518,
+          0.04651371358827701
+        ],
+        "between_scan_rmse": [
+          1.3184907686127347,
+          0.8550617901312371,
+          0.05083414701912769
+        ],
+        "solve_scan_count": 2,
+        "between_scan_count": 36,
+        "all_solve_rmse_including_non_scan": [
+          0.7749693457681279,
+          0.5552594404074386,
+          0.05521559033754355
+        ],
+        "all_solve_count": 4,
+        "causal_disturbance_rmse_v_omega": [
+          0.30037730057047807,
+          0.46409936536459157
+        ],
+        "matched_landmark_count_min_max": [
+          2,
+          2
+        ],
+        "age_bins": [
+          {
+            "lower": 0,
+            "upper": 0.25,
+            "count": 8,
+            "filtered_rmse": [
+              0.8672523382111215,
+              0.6425738507008003,
+              0.04978919827949416
+            ],
+            "open_loop_position_heading_rmse": [
+              0.8672523382111215,
+              0.6425738507008003
+            ]
+          },
+          {
+            "lower": 0.25,
+            "upper": 0.5,
+            "count": 7,
+            "filtered_rmse": [
+              0.9629618338497411,
+              0.6919455889888337,
+              0.05200266947119993
+            ],
+            "open_loop_position_heading_rmse": [
+              0.9629618338497411,
+              0.6919455889888337
+            ]
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.75,
+            "count": 8,
+            "filtered_rmse": [
+              1.2757200452110302,
+              0.8452039761656294,
+              0.04978919827949416
+            ],
+            "open_loop_position_heading_rmse": [
+              1.2757200452110302,
+              0.8452039761656294
+            ]
+          },
+          {
+            "lower": 0.75,
+            "upper": 1.0,
+            "count": 7,
+            "filtered_rmse": [
+              1.3967388331819497,
+              0.9109742195958516,
+              0.05200266947119993
+            ],
+            "open_loop_position_heading_rmse": [
+              1.3967388331819497,
+              0.9109742195958516
+            ]
+          },
+          {
+            "lower": 1.0,
+            "upper": 1.25,
+            "count": 8,
+            "filtered_rmse": [
+              1.767645879514977,
+              1.0630275418209696,
+              0.04978919827949416
+            ],
+            "open_loop_position_heading_rmse": [
+              1.767645879514977,
+              1.0630275418209696
+            ]
+          }
+        ],
+        "solve_count": 4,
+        "solve_seconds": {
+          "mean": 8.072821323003154,
+          "p95": 11.121699398112831,
+          "total": 32.29128529201262,
+          "minimum": 6.270575167029165,
+          "maximum": 11.716906291956548
+        },
+        "between_seconds": {
+          "mean": 1.1056768112757709,
+          "p95": 2.155897354503395,
+          "total": 39.80436520592775,
+          "minimum": 0.7096523750224151,
+          "maximum": 5.451180125004612
+        },
+        "total_estimator_seconds": 73.08347024791874,
+        "window_and_live_seconds": 72.09565049794037,
+        "computation_per_simulated_second": 8.352396599762141,
+        "computation_per_comparison_second": 19.225506799450766,
+        "solve_deadlines_met": 0,
+        "scan_work_deadlines_met": 0,
+        "scan_count": 38,
+        "maximum_serial_completion_lag_seconds": 68.34565049794037,
+        "estimator_cache_preparation_nested_seconds": {
+          "program_trace_seconds": 3.837314837030135,
+          "evaluation_lower_seconds": 0.3435722499853,
+          "gradient_lower_seconds": 3.6235879169544205,
+          "evaluation_compile_seconds": 1.3454901249497198,
+          "value_gradient_compile_seconds": 3.7054651249782182
+        },
+        "estimator_cache_calls": 44,
+        "estimator_cache_hits": 42,
+        "iterations_total": 225,
+        "calls_total": 249,
+        "line_search_extra_calls": 20,
+        "successful": 4,
+        "gtol_met": 1,
+        "objective_reduction_range": [
+          0.2938198930422047,
+          15.203644614550484
+        ],
+        "max_projected_gradient": 3.7679156199320096e-05,
+        "rank_range": [
+          8,
+          14
+        ],
+        "per_solve": [
+          {
+            "time": 5.0,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 77.34451790863318,
+            "final_J": 62.140873294082695,
+            "reduction": 15.203644614550484,
+            "projected_gradient": 3.0136274032921474e-05,
+            "active_bounds": [
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 98,
+            "calls": 103
+          },
+          {
+            "time": 6.25,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 56.435131957945806,
+            "final_J": 55.86644303767788,
+            "reduction": 0.568688920267924,
+            "projected_gradient": 3.7679156199320096e-05,
+            "active_bounds": [
+              0,
+              5,
+              6,
+              7,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 55,
+            "calls": 59
+          },
+          {
+            "time": 7.5,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 39.40872351328681,
+            "final_J": 39.07508627939987,
+            "reduction": 0.33363723388693955,
+            "projected_gradient": 8.409529456687714e-06,
+            "active_bounds": [
+              4,
+              5,
+              6,
+              7,
+              11,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 39,
+            "calls": 44
+          },
+          {
+            "time": 8.75,
+            "status": "converged",
+            "reason": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+            "initial_J": 9.51311071627542,
+            "final_J": 9.219290823233216,
+            "reduction": 0.2938198930422047,
+            "projected_gradient": 1.4678153674452243e-07,
+            "active_bounds": [
+              0,
+              3,
+              4,
+              5,
+              6,
+              7,
+              10,
+              11,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 33,
+            "calls": 43
+          }
+        ]
+      },
+      "reserved_interval": {
+        "causal_rmse_position_heading_landmark": [
+          0.667384687669807,
+          0.3868572842733601,
+          0.06316889706285446
+        ],
+        "solve_scan_rmse": [
+          0.5511303763846814,
+          0.1118559366216424,
+          0.06272158899989566
+        ],
+        "between_scan_rmse": [
+          0.6732549217385174,
+          0.3965826843137032,
+          0.06319365467440397
+        ],
+        "solve_scan_count": 2,
+        "between_scan_count": 36,
+        "all_solve_rmse_including_non_scan": [
+          0.5667876776581826,
+          0.3119818946589893,
+          0.08288834408882031
+        ],
+        "all_solve_count": 4,
+        "causal_disturbance_rmse_v_omega": [
+          0.29927442917871566,
+          0.4474784270154353
+        ],
+        "matched_landmark_count_min_max": [
+          2,
+          2
+        ],
+        "age_bins": [
+          {
+            "lower": 0,
+            "upper": 0.25,
+            "count": 8,
+            "filtered_rmse": [
+              0.5294803512058274,
+              0.18590279121703882,
+              0.06307596947331703
+            ],
+            "open_loop_position_heading_rmse": [
+              0.5294803512058274,
+              0.18590279121703882
+            ]
+          },
+          {
+            "lower": 0.25,
+            "upper": 0.5,
+            "count": 7,
+            "filtered_rmse": [
+              0.5744702647579498,
+              0.3050478397242608,
+              0.06332788425175609
+            ],
+            "open_loop_position_heading_rmse": [
+              0.5744702647579498,
+              0.3050478397242608
+            ]
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.75,
+            "count": 8,
+            "filtered_rmse": [
+              0.6536504038664747,
+              0.3133817088736425,
+              0.06307596947331703
+            ],
+            "open_loop_position_heading_rmse": [
+              0.6536504038664747,
+              0.3133817088736425
+            ]
+          },
+          {
+            "lower": 0.75,
+            "upper": 1.0,
+            "count": 7,
+            "filtered_rmse": [
+              0.757379020628479,
+              0.5055858996593632,
+              0.06332788425175609
+            ],
+            "open_loop_position_heading_rmse": [
+              0.757379020628479,
+              0.5055858996593632
+            ]
+          },
+          {
+            "lower": 1.0,
+            "upper": 1.25,
+            "count": 8,
+            "filtered_rmse": [
+              0.7857280387175484,
+              0.5225158691285379,
+              0.06307596947331703
+            ],
+            "open_loop_position_heading_rmse": [
+              0.7857280387175484,
+              0.5225158691285379
+            ]
+          }
+        ],
+        "solve_count": 4,
+        "solve_seconds": {
+          "mean": 6.840923291732906,
+          "p95": 13.72059233577456,
+          "total": 27.363693166931625,
+          "minimum": 2.260929665993899,
+          "maximum": 15.25161716697039
+        },
+        "between_seconds": {
+          "mean": 1.1397562152738425,
+          "p95": 2.2970857917680405,
+          "total": 41.03122374985833,
+          "minimum": 0.7087942499783821,
+          "maximum": 5.551567709015217
+        },
+        "total_estimator_seconds": 69.38273666676832,
+        "window_and_live_seconds": 68.39491691678995,
+        "computation_per_simulated_second": 7.929455619059237,
+        "computation_per_comparison_second": 18.23864451114399,
+        "solve_deadlines_met": 0,
+        "scan_work_deadlines_met": 0,
+        "scan_count": 38,
+        "maximum_serial_completion_lag_seconds": 64.64491691678995,
+        "estimator_cache_preparation_nested_seconds": {
+          "program_trace_seconds": 3.254676213953644,
+          "evaluation_lower_seconds": 0.5000862079905346,
+          "gradient_lower_seconds": 5.472805792058352,
+          "evaluation_compile_seconds": 2.040637040976435,
+          "value_gradient_compile_seconds": 5.590981124958489
+        },
+        "estimator_cache_calls": 44,
+        "estimator_cache_hits": 41,
+        "iterations_total": 145,
+        "calls_total": 167,
+        "line_search_extra_calls": 18,
+        "successful": 4,
+        "gtol_met": 2,
+        "objective_reduction_range": [
+          0.0,
+          12.591301522663173
+        ],
+        "max_projected_gradient": 3.868022879049128e-05,
+        "rank_range": [
+          0,
+          12
+        ],
+        "per_solve": [
+          {
+            "time": 5.0,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 68.45774456033483,
+            "final_J": 55.86644303767166,
+            "reduction": 12.591301522663173,
+            "projected_gradient": 3.868022879049128e-05,
+            "active_bounds": [
+              0,
+              5,
+              6,
+              7,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [
+              6,
+              13
+            ],
+            "iterations": 73,
+            "calls": 79
+          },
+          {
+            "time": 6.25,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 39.40872347178508,
+            "final_J": 39.075086279399635,
+            "reduction": 0.33363719238544576,
+            "projected_gradient": 5.605958853266424e-06,
+            "active_bounds": [
+              4,
+              5,
+              6,
+              7,
+              11,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [
+              6,
+              13
+            ],
+            "iterations": 39,
+            "calls": 44
+          },
+          {
+            "time": 7.5,
+            "status": "converged",
+            "reason": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+            "initial_J": 9.513110647907276,
+            "final_J": 9.21929082323327,
+            "reduction": 0.2938198246740047,
+            "projected_gradient": 1.5301962282693315e-07,
+            "active_bounds": [
+              0,
+              3,
+              4,
+              5,
+              6,
+              7,
+              10,
+              11,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [
+              6,
+              13
+            ],
+            "iterations": 33,
+            "calls": 43
+          },
+          {
+            "time": 8.75,
+            "status": "converged",
+            "reason": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+            "initial_J": 0.0,
+            "final_J": 0.0,
+            "reduction": 0.0,
+            "projected_gradient": 0.0,
+            "active_bounds": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [
+              6,
+              13
+            ],
+            "iterations": 0,
+            "calls": 1
+          }
+        ]
+      }
+    },
+    "retrospective_common_history_rmse_v_omega": {
+      "existing": [
+        0.1007275787323539,
+        0.10564846405908013
+      ],
+      "knot_time": [
+        0.15760474696277865,
+        0.2407892998812281
+      ],
+      "reserved_interval": [
+        0.15051766975470954,
+        0.11340747098014252
+      ]
+    }
+  },
+  "smooth": {
+    "policies": {
+      "existing": {
+        "causal_rmse_position_heading_landmark": [
+          0.06853577154152116,
+          0.02582954754775908,
+          0.07951258906744092
+        ],
+        "solve_scan_rmse": [
+          0.06853577154152116,
+          0.02582954754775908,
+          0.07951258906744092
+        ],
+        "between_scan_rmse": null,
+        "solve_scan_count": 38,
+        "between_scan_count": 0,
+        "all_solve_rmse_including_non_scan": [
+          0.06853577154152116,
+          0.02582954754775908,
+          0.07951258906744092
+        ],
+        "all_solve_count": 38,
+        "causal_disturbance_rmse_v_omega": [
+          0.14463040090454732,
+          0.06393486501707289
+        ],
+        "matched_landmark_count_min_max": [
+          2,
+          2
+        ],
+        "age_bins": [
+          {
+            "lower": 0,
+            "upper": 0.25,
+            "count": 38,
+            "filtered_rmse": [
+              0.06853577154152116,
+              0.02582954754775908,
+              0.07951258906744092
+            ],
+            "open_loop_position_heading_rmse": [
+              0.06853577154152116,
+              0.02582954754775908
+            ]
+          },
+          {
+            "lower": 0.25,
+            "upper": 0.5,
+            "count": 0,
+            "filtered_rmse": null,
+            "open_loop_position_heading_rmse": null
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.75,
+            "count": 0,
+            "filtered_rmse": null,
+            "open_loop_position_heading_rmse": null
+          },
+          {
+            "lower": 0.75,
+            "upper": 1.0,
+            "count": 0,
+            "filtered_rmse": null,
+            "open_loop_position_heading_rmse": null
+          },
+          {
+            "lower": 1.0,
+            "upper": 1.25,
+            "count": 0,
+            "filtered_rmse": null,
+            "open_loop_position_heading_rmse": null
+          }
+        ],
+        "solve_count": 38,
+        "solve_seconds": {
+          "mean": 8.880428596499291,
+          "p95": 11.466271010623313,
+          "total": 337.456286666973,
+          "minimum": 5.949234792031348,
+          "maximum": 13.505484875000548
+        },
+        "between_seconds": null,
+        "total_estimator_seconds": 338.27848754200386,
+        "window_and_live_seconds": 337.456286666973,
+        "computation_per_simulated_second": 38.660398576229014,
+        "computation_per_comparison_second": 89.9883431111928,
+        "solve_deadlines_met": 0,
+        "scan_work_deadlines_met": 0,
+        "scan_count": 38,
+        "maximum_serial_completion_lag_seconds": 333.75628666697304,
+        "estimator_cache_preparation_nested_seconds": {
+          "program_trace_seconds": 5.9986040878575295,
+          "evaluation_lower_seconds": 0.0,
+          "gradient_lower_seconds": 0.0,
+          "evaluation_compile_seconds": 0.0,
+          "value_gradient_compile_seconds": 0.0
+        },
+        "estimator_cache_calls": 76,
+        "estimator_cache_hits": 76,
+        "iterations_total": 2275,
+        "calls_total": 2521,
+        "line_search_extra_calls": 208,
+        "successful": 38,
+        "gtol_met": 0,
+        "objective_reduction_range": [
+          0.09384789197555676,
+          6.668214091896218
+        ],
+        "max_projected_gradient": 0.0001988162304913581,
+        "rank_range": [
+          14,
+          14
+        ],
+        "per_solve": [
+          {
+            "time": 5.0,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 60.065971386627886,
+            "final_J": 53.39775729473167,
+            "reduction": 6.668214091896218,
+            "projected_gradient": 8.295263201057064e-05,
+            "active_bounds": [
+              0,
+              6,
+              7
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 79,
+            "calls": 85
+          },
+          {
+            "time": 5.1000000000000005,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 60.87195209665589,
+            "final_J": 60.304598751884036,
+            "reduction": 0.5673533447718526,
+            "projected_gradient": 4.555308118190522e-05,
+            "active_bounds": [
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 47,
+            "calls": 52
+          },
+          {
+            "time": 5.2,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 59.82242637252844,
+            "final_J": 59.66510019568701,
+            "reduction": 0.1573261768414298,
+            "projected_gradient": 2.959419068024298e-05,
+            "active_bounds": [
+              0,
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 46,
+            "calls": 55
+          },
+          {
+            "time": 5.300000000000001,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 59.80409753405941,
+            "final_J": 59.65282926634882,
+            "reduction": 0.15126826771059143,
+            "projected_gradient": 4.356571369324963e-05,
+            "active_bounds": [
+              0,
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 41,
+            "calls": 47
+          },
+          {
+            "time": 5.4,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 60.338495083439035,
+            "final_J": 59.89816681098701,
+            "reduction": 0.4403282724520281,
+            "projected_gradient": 3.053877455337506e-05,
+            "active_bounds": [
+              0,
+              6,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 52,
+            "calls": 57
+          },
+          {
+            "time": 5.5,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 58.964219352527685,
+            "final_J": 58.69502444875604,
+            "reduction": 0.26919490377164834,
+            "projected_gradient": 2.0717890106265992e-05,
+            "active_bounds": [
+              0,
+              6,
+              7
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 61,
+            "calls": 68
+          },
+          {
+            "time": 5.6000000000000005,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 66.27055325277591,
+            "final_J": 63.44966603571091,
+            "reduction": 2.8208872170649997,
+            "projected_gradient": 6.662053637885999e-06,
+            "active_bounds": [
+              0,
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 48,
+            "calls": 51
+          },
+          {
+            "time": 5.7,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 65.81828476308573,
+            "final_J": 65.21705721866597,
+            "reduction": 0.601227544419757,
+            "projected_gradient": 7.027699621566606e-05,
+            "active_bounds": [
+              0,
+              6,
+              7
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 42,
+            "calls": 49
+          },
+          {
+            "time": 5.800000000000001,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 67.10127522340385,
+            "final_J": 66.39955103172143,
+            "reduction": 0.7017241916824162,
+            "projected_gradient": 3.287531361869977e-05,
+            "active_bounds": [
+              0,
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 51,
+            "calls": 55
+          },
+          {
+            "time": 5.9,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 65.33281234474649,
+            "final_J": 65.1356576867262,
+            "reduction": 0.1971546580202812,
+            "projected_gradient": 3.8042936866579344e-05,
+            "active_bounds": [
+              6,
+              7
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 73,
+            "calls": 82
+          },
+          {
+            "time": 6.0,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 65.92256736572295,
+            "final_J": 65.46120318588989,
+            "reduction": 0.461364179833069,
+            "projected_gradient": 2.1983041367839322e-05,
+            "active_bounds": [
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 58,
+            "calls": 63
+          },
+          {
+            "time": 6.1000000000000005,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 66.14055154443574,
+            "final_J": 65.83538477661125,
+            "reduction": 0.30516676782448826,
+            "projected_gradient": 4.229027456270629e-05,
+            "active_bounds": [
+              0,
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 49,
+            "calls": 57
+          },
+          {
+            "time": 6.2,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 66.18805046554453,
+            "final_J": 65.88711780855981,
+            "reduction": 0.3009326569847275,
+            "projected_gradient": 7.696404854652698e-05,
+            "active_bounds": [
+              0,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 89,
+            "calls": 98
+          },
+          {
+            "time": 6.300000000000001,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 66.69776839009867,
+            "final_J": 66.02044318141054,
+            "reduction": 0.6773252086881314,
+            "projected_gradient": 2.2277495909859418e-05,
+            "active_bounds": [
+              0,
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 51,
+            "calls": 54
+          },
+          {
+            "time": 6.4,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 65.20724149073428,
+            "final_J": 65.04970551299367,
+            "reduction": 0.1575359777406078,
+            "projected_gradient": 8.891413140274233e-06,
+            "active_bounds": [
+              0,
+              6,
+              7
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 61,
+            "calls": 69
+          },
+          {
+            "time": 6.5,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 70.87205265873624,
+            "final_J": 68.33469327991813,
+            "reduction": 2.5373593788181097,
+            "projected_gradient": 3.188804902465641e-05,
+            "active_bounds": [
+              0,
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 35,
+            "calls": 39
+          },
+          {
+            "time": 6.6000000000000005,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 69.87821872026257,
+            "final_J": 69.38702201968488,
+            "reduction": 0.4911967005776887,
+            "projected_gradient": 1.398813436992441e-05,
+            "active_bounds": [
+              0,
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 45,
+            "calls": 49
+          },
+          {
+            "time": 6.7,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 73.36616581717787,
+            "final_J": 71.85928011759404,
+            "reduction": 1.5068856995838331,
+            "projected_gradient": 5.019769315411261e-05,
+            "active_bounds": [
+              0,
+              6,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 59,
+            "calls": 63
+          },
+          {
+            "time": 6.800000000000001,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 71.45459039415084,
+            "final_J": 70.48242572814578,
+            "reduction": 0.9721646660050567,
+            "projected_gradient": 3.495768138538388e-05,
+            "active_bounds": [
+              0,
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 56,
+            "calls": 63
+          },
+          {
+            "time": 6.9,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 70.45389154538718,
+            "final_J": 70.19171917000476,
+            "reduction": 0.2621723753824199,
+            "projected_gradient": 2.9632238038604375e-05,
+            "active_bounds": [
+              0,
+              6,
+              7
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 51,
+            "calls": 58
+          },
+          {
+            "time": 7.0,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 69.62709496445576,
+            "final_J": 69.09511122832104,
+            "reduction": 0.5319837361347197,
+            "projected_gradient": 0.0001038147527033331,
+            "active_bounds": [
+              0,
+              6
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 62,
+            "calls": 66
+          },
+          {
+            "time": 7.1000000000000005,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 71.53091716749863,
+            "final_J": 70.40702496808107,
+            "reduction": 1.1238921994175541,
+            "projected_gradient": 0.0001410490926801785,
+            "active_bounds": [
+              0,
+              6,
+              7
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 63,
+            "calls": 72
+          },
+          {
+            "time": 7.2,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 72.57973602264053,
+            "final_J": 71.45849316439093,
+            "reduction": 1.1212428582496017,
+            "projected_gradient": 1.1494368622563018e-05,
+            "active_bounds": [
+              0,
+              6,
+              7
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 70,
+            "calls": 80
+          },
+          {
+            "time": 7.300000000000001,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 72.52830708823706,
+            "final_J": 71.60240426330077,
+            "reduction": 0.9259028249362871,
+            "projected_gradient": 0.0001988162304913581,
+            "active_bounds": [
+              6,
+              7
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 102,
+            "calls": 110
+          },
+          {
+            "time": 7.4,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 71.10200712854413,
+            "final_J": 69.38833721901443,
+            "reduction": 1.713669909529699,
+            "projected_gradient": 6.497051814236045e-05,
+            "active_bounds": [
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 59,
+            "calls": 65
+          },
+          {
+            "time": 7.5,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 69.63199552300755,
+            "final_J": 69.43361246441256,
+            "reduction": 0.19838305859498462,
+            "projected_gradient": 5.75444209971443e-06,
+            "active_bounds": [
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 77,
+            "calls": 86
+          },
+          {
+            "time": 7.6000000000000005,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 68.96902160100055,
+            "final_J": 68.1865673995562,
+            "reduction": 0.7824542014443523,
+            "projected_gradient": 3.700335626034553e-05,
+            "active_bounds": [
+              0,
+              6,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 69,
+            "calls": 75
+          },
+          {
+            "time": 7.7,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 67.78501301883584,
+            "final_J": 67.54558304183351,
+            "reduction": 0.23942997700233093,
+            "projected_gradient": 6.881780647521086e-05,
+            "active_bounds": [
+              0,
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 50,
+            "calls": 54
+          },
+          {
+            "time": 7.800000000000001,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 69.15867609876378,
+            "final_J": 68.366099997956,
+            "reduction": 0.7925761008077785,
+            "projected_gradient": 5.96994282584403e-05,
+            "active_bounds": [
+              0,
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 41,
+            "calls": 45
+          },
+          {
+            "time": 7.9,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 68.68371731344662,
+            "final_J": 68.38797236596997,
+            "reduction": 0.29574494747664914,
+            "projected_gradient": 3.90776673132055e-05,
+            "active_bounds": [
+              5,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 71,
+            "calls": 83
+          },
+          {
+            "time": 8.0,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 68.97112501075718,
+            "final_J": 68.75842462565456,
+            "reduction": 0.21270038510262168,
+            "projected_gradient": 1.7982732444084244e-05,
+            "active_bounds": [
+              0,
+              5,
+              6,
+              7
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 55,
+            "calls": 62
+          },
+          {
+            "time": 8.1,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 65.67667264765268,
+            "final_J": 65.36222939726517,
+            "reduction": 0.3144432503875123,
+            "projected_gradient": 3.767486787219866e-05,
+            "active_bounds": [
+              5,
+              6
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 76,
+            "calls": 83
+          },
+          {
+            "time": 8.200000000000001,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 67.0419565126156,
+            "final_J": 66.15793684946337,
+            "reduction": 0.8840196631522304,
+            "projected_gradient": 6.63644868790576e-05,
+            "active_bounds": [
+              0,
+              6,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 66,
+            "calls": 71
+          },
+          {
+            "time": 8.3,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 65.54323064417814,
+            "final_J": 64.97327486871484,
+            "reduction": 0.5699557754632991,
+            "projected_gradient": 1.2723499706410455e-05,
+            "active_bounds": [
+              6,
+              7
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 72,
+            "calls": 80
+          },
+          {
+            "time": 8.4,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 64.8792944386652,
+            "final_J": 64.78544654668964,
+            "reduction": 0.09384789197555676,
+            "projected_gradient": 8.765179080588714e-05,
+            "active_bounds": [
+              0,
+              6,
+              7
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 68,
+            "calls": 76
+          },
+          {
+            "time": 8.5,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 64.74276933908827,
+            "final_J": 63.46379292188157,
+            "reduction": 1.2789764172066995,
+            "projected_gradient": 8.544525967389693e-05,
+            "active_bounds": [
+              0,
+              6,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 62,
+            "calls": 68
+          },
+          {
+            "time": 8.6,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 66.005746298959,
+            "final_J": 64.93293483149007,
+            "reduction": 1.0728114674689238,
+            "projected_gradient": 2.202820524306833e-05,
+            "active_bounds": [
+              0,
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 37,
+            "calls": 44
+          },
+          {
+            "time": 8.700000000000001,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 66.46091977036211,
+            "final_J": 65.76233609722772,
+            "reduction": 0.6985836731343937,
+            "projected_gradient": 4.085334810388641e-05,
+            "active_bounds": [
+              0,
+              7
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 81,
+            "calls": 87
+          }
+        ]
+      },
+      "knot_time": {
+        "causal_rmse_position_heading_landmark": [
+          0.08925808150778869,
+          0.0398877832451668,
+          0.08096324868782634
+        ],
+        "solve_scan_rmse": [
+          0.038167644292023614,
+          0.03153834206134379,
+          0.07180412777336007
+        ],
+        "between_scan_rmse": [
+          0.09126162881876342,
+          0.04030095309879053,
+          0.08144189215438495
+        ],
+        "solve_scan_count": 2,
+        "between_scan_count": 36,
+        "all_solve_rmse_including_non_scan": [
+          0.07383201543168469,
+          0.03119623735152256,
+          0.07345601658789591
+        ],
+        "all_solve_count": 4,
+        "causal_disturbance_rmse_v_omega": [
+          0.22507127673249952,
+          0.2099244420527835
+        ],
+        "matched_landmark_count_min_max": [
+          2,
+          2
+        ],
+        "age_bins": [
+          {
+            "lower": 0,
+            "upper": 0.25,
+            "count": 8,
+            "filtered_rmse": [
+              0.04104374184297195,
+              0.03139993376606007,
+              0.08177437077865876
+            ],
+            "open_loop_position_heading_rmse": [
+              0.04659870833420284,
+              0.03948255037164271
+            ]
+          },
+          {
+            "lower": 0.25,
+            "upper": 0.5,
+            "count": 7,
+            "filtered_rmse": [
+              0.06050498527358151,
+              0.025308712794957958,
+              0.08174805784797476
+            ],
+            "open_loop_position_heading_rmse": [
+              0.06630942299532033,
+              0.06324467299500751
+            ]
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.75,
+            "count": 8,
+            "filtered_rmse": [
+              0.07905605606844575,
+              0.04349535785524909,
+              0.07652388672045692
+            ],
+            "open_loop_position_heading_rmse": [
+              0.09785440130162762,
+              0.1093648766252271
+            ]
+          },
+          {
+            "lower": 0.75,
+            "upper": 1.0,
+            "count": 7,
+            "filtered_rmse": [
+              0.09933345669488355,
+              0.04124417839474396,
+              0.07627120187707384
+            ],
+            "open_loop_position_heading_rmse": [
+              0.15948386009859275,
+              0.15707588663104996
+            ]
+          },
+          {
+            "lower": 1.0,
+            "upper": 1.25,
+            "count": 8,
+            "filtered_rmse": [
+              0.134431526413639,
+              0.05129038805759629,
+              0.08749849871788344
+            ],
+            "open_loop_position_heading_rmse": [
+              0.24788029732607988,
+              0.23293271851807576
+            ]
+          }
+        ],
+        "solve_count": 4,
+        "solve_seconds": {
+          "mean": 10.608008187264204,
+          "p95": 11.431670903629856,
+          "total": 42.432032749056816,
+          "minimum": 10.037145167007111,
+          "maximum": 11.583708416030277
+        },
+        "between_seconds": {
+          "mean": 0.956820140000976,
+          "p95": 1.9725974372704513,
+          "total": 34.445525040035136,
+          "minimum": 0.7034640000201762,
+          "maximum": 2.8632152089849114
+        },
+        "total_estimator_seconds": 77.69975866412278,
+        "window_and_live_seconds": 76.87755778909195,
+        "computation_per_simulated_second": 8.87997241875689,
+        "computation_per_comparison_second": 20.500682077091188,
+        "solve_deadlines_met": 0,
+        "scan_work_deadlines_met": 0,
+        "scan_count": 38,
+        "maximum_serial_completion_lag_seconds": 73.12755778909195,
+        "estimator_cache_preparation_nested_seconds": {
+          "program_trace_seconds": 4.398213247128297,
+          "evaluation_lower_seconds": 0.0,
+          "gradient_lower_seconds": 0.0,
+          "evaluation_compile_seconds": 0.0,
+          "value_gradient_compile_seconds": 0.0
+        },
+        "estimator_cache_calls": 44,
+        "estimator_cache_hits": 44,
+        "iterations_total": 325,
+        "calls_total": 355,
+        "line_search_extra_calls": 26,
+        "successful": 4,
+        "gtol_met": 0,
+        "objective_reduction_range": [
+          6.668214091896218,
+          41.1001147546211
+        ],
+        "max_projected_gradient": 0.0001429419280968848,
+        "rank_range": [
+          14,
+          14
+        ],
+        "per_solve": [
+          {
+            "time": 5.0,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 60.065971386627886,
+            "final_J": 53.39775729473167,
+            "reduction": 6.668214091896218,
+            "projected_gradient": 8.295263201057064e-05,
+            "active_bounds": [
+              0,
+              6,
+              7
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 79,
+            "calls": 85
+          },
+          {
+            "time": 6.25,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 74.89589767794988,
+            "final_J": 66.03388981692075,
+            "reduction": 8.862007861029127,
+            "projected_gradient": 9.701207783288578e-05,
+            "active_bounds": [
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 97,
+            "calls": 106
+          },
+          {
+            "time": 7.5,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 82.5798494008046,
+            "final_J": 69.43361246450453,
+            "reduction": 13.14623693630007,
+            "projected_gradient": 0.0001429419280968848,
+            "active_bounds": [
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 73,
+            "calls": 82
+          },
+          {
+            "time": 8.75,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 107.0281655336766,
+            "final_J": 65.9280507790555,
+            "reduction": 41.1001147546211,
+            "projected_gradient": 2.237574315303026e-05,
+            "active_bounds": [
+              0,
+              6,
+              7,
+              13
+            ],
+            "unsupported_future_indices": [],
+            "iterations": 76,
+            "calls": 82
+          }
+        ]
+      },
+      "reserved_interval": {
+        "causal_rmse_position_heading_landmark": [
+          0.10246003626221006,
+          0.043180994410677374,
+          0.08956471730660925
+        ],
+        "solve_scan_rmse": [
+          0.044543683879566136,
+          0.035737537746242574,
+          0.08693374000361571
+        ],
+        "between_scan_rmse": [
+          0.10474280187749099,
+          0.04355723927804013,
+          0.08970862029278381
+        ],
+        "solve_scan_count": 2,
+        "between_scan_count": 36,
+        "all_solve_rmse_including_non_scan": [
+          0.07641602003845374,
+          0.03187675171556761,
+          0.0851003643494881
+        ],
+        "all_solve_count": 4,
+        "causal_disturbance_rmse_v_omega": [
+          0.23156107876905827,
+          0.21187988896369148
+        ],
+        "matched_landmark_count_min_max": [
+          2,
+          2
+        ],
+        "age_bins": [
+          {
+            "lower": 0,
+            "upper": 0.25,
+            "count": 8,
+            "filtered_rmse": [
+              0.04558012964371571,
+              0.034239064819571556,
+              0.09086723818091445
+            ],
+            "open_loop_position_heading_rmse": [
+              0.051201577448416774,
+              0.04253328564752184
+            ]
+          },
+          {
+            "lower": 0.25,
+            "upper": 0.5,
+            "count": 7,
+            "filtered_rmse": [
+              0.06573332371202488,
+              0.028119147096165222,
+              0.0874613908600034
+            ],
+            "open_loop_position_heading_rmse": [
+              0.07263686527458713,
+              0.06556073686355327
+            ]
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.75,
+            "count": 8,
+            "filtered_rmse": [
+              0.09339445418318339,
+              0.04686115177180888,
+              0.0850442414910965
+            ],
+            "open_loop_position_heading_rmse": [
+              0.11307477953118286,
+              0.11269272014675057
+            ]
+          },
+          {
+            "lower": 0.75,
+            "upper": 1.0,
+            "count": 7,
+            "filtered_rmse": [
+              0.11332358784093922,
+              0.043995936120059184,
+              0.0822325964196311
+            ],
+            "open_loop_position_heading_rmse": [
+              0.17498625818801788,
+              0.15984367393813367
+            ]
+          },
+          {
+            "lower": 1.0,
+            "upper": 1.25,
+            "count": 8,
+            "filtered_rmse": [
+              0.1550741463771111,
+              0.055704784281671846,
+              0.10002060959943608
+            ],
+            "open_loop_position_heading_rmse": [
+              0.26901008666823867,
+              0.2373343798145223
+            ]
+          }
+        ],
+        "solve_count": 4,
+        "solve_seconds": {
+          "mean": 7.848263135252637,
+          "p95": 8.867247216045508,
+          "total": 31.393052541010547,
+          "minimum": 6.660082666960079,
+          "maximum": 9.014017165987752
+        },
+        "between_seconds": {
+          "mean": 1.0798097037525924,
+          "p95": 2.3912642817449523,
+          "total": 38.87314933509333,
+          "minimum": 0.7096127910190262,
+          "maximum": 2.803406958002597
+        },
+        "total_estimator_seconds": 71.08840275113471,
+        "window_and_live_seconds": 70.26620187610388,
+        "computation_per_simulated_second": 8.124388885843967,
+        "computation_per_comparison_second": 18.7376538336277,
+        "solve_deadlines_met": 0,
+        "scan_work_deadlines_met": 0,
+        "scan_count": 38,
+        "maximum_serial_completion_lag_seconds": 66.51620187610388,
+        "estimator_cache_preparation_nested_seconds": {
+          "program_trace_seconds": 3.556259581935592,
+          "evaluation_lower_seconds": 0.0,
+          "gradient_lower_seconds": 0.0,
+          "evaluation_compile_seconds": 0.0,
+          "value_gradient_compile_seconds": 0.0
+        },
+        "estimator_cache_calls": 44,
+        "estimator_cache_hits": 44,
+        "iterations_total": 273,
+        "calls_total": 307,
+        "line_search_extra_calls": 30,
+        "successful": 4,
+        "gtol_met": 0,
+        "objective_reduction_range": [
+          4.784503389748174,
+          41.35731132994292
+        ],
+        "max_projected_gradient": 7.743112976710457e-05,
+        "rank_range": [
+          12,
+          12
+        ],
+        "per_solve": [
+          {
+            "time": 5.0,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 51.951538667960854,
+            "final_J": 47.16703527821268,
+            "reduction": 4.784503389748174,
+            "projected_gradient": 7.298789217380057e-06,
+            "active_bounds": [
+              0,
+              5,
+              6,
+              7
+            ],
+            "unsupported_future_indices": [
+              6,
+              13
+            ],
+            "iterations": 69,
+            "calls": 75
+          },
+          {
+            "time": 6.25,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 59.10142258494254,
+            "final_J": 49.50731663744113,
+            "reduction": 9.594105947501411,
+            "projected_gradient": 4.1865606540736344e-05,
+            "active_bounds": [
+              7,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [
+              6,
+              13
+            ],
+            "iterations": 86,
+            "calls": 98
+          },
+          {
+            "time": 7.5,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 68.44536480686865,
+            "final_J": 55.27877782760578,
+            "reduction": 13.166586979262874,
+            "projected_gradient": 7.743112976710457e-05,
+            "active_bounds": [
+              0,
+              5,
+              6,
+              7,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [
+              6,
+              13
+            ],
+            "iterations": 57,
+            "calls": 66
+          },
+          {
+            "time": 8.75,
+            "status": "converged",
+            "reason": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "initial_J": 90.23669359987849,
+            "final_J": 48.879382269935576,
+            "reduction": 41.35731132994292,
+            "projected_gradient": 7.39720771130893e-05,
+            "active_bounds": [
+              5,
+              6,
+              7,
+              12,
+              13
+            ],
+            "unsupported_future_indices": [
+              6,
+              13
+            ],
+            "iterations": 61,
+            "calls": 68
+          }
+        ]
+      }
+    },
+    "retrospective_common_history_rmse_v_omega": {
+      "existing": [
+        0.022113327056429294,
+        0.025520136932060917
+      ],
+      "knot_time": [
+        0.0221132065685328,
+        0.025520083197576537
+      ],
+      "reserved_interval": [
+        0.021066853175685518,
+        0.02936827896344046
+      ]
+    }
+  }
+}

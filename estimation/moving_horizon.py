@@ -15,7 +15,8 @@ from estimation.coefficient_optimization import optimize_coefficients
 from estimation.fixed_window_objective import InvalidCandidateError, checked_evaluation
 from estimation.propagation import rk4_stage_times
 from estimation.slam import SlamState, INVALID, filter_slam, raise_on_overflow
-from estimation.slam_window_objective import make_slam_window_objective, _state_flags
+from estimation.slam_window_objective import _state_flags
+from estimation.prepared_slam import PreparedProgramCache, prepare_slam_window
 from splines import UniformBasis
 from splines.warm_start import make_warm_start_projection
 
@@ -180,6 +181,7 @@ class MovingHorizonSLAM:
         n=forward.degree+forward.M
         self.bounds=np.tile([-.5,.5],(2*n,1)) if bounds is None else np.asarray(bounds).copy()
         self.records=[]
+        self.program_cache=PreparedProgramCache()
 
     def run(self,modes=('projected','zero')):
         if len(set(modes))!=len(modes) or not set(modes)<= {'projected','zero'}:
@@ -191,9 +193,9 @@ class MovingHorizonSLAM:
         for end in schedule:
             start_time=time.perf_counter()
             window=self.forward.window(float(end),self.L)
-            evaluate=make_slam_window_objective(window.arrival,window.times,self.forward.command,
+            evaluate=prepare_slam_window(window.arrival,window.times,self.forward.command,
                 window.basis,self.forward.Qc,window.measurements,window.ids,
-                self.forward.data.covariance,window.mask,coefficient_count=2*n)
+                self.forward.data.covariance,window.mask,coefficient_count=2*n,cache=self.program_cache)
             preparation=time.perf_counter()-start_time
             row={'time':float(end),'window':window,'window_preparation_seconds':preparation,'fits':{}}
             self.records.append(row)
@@ -208,7 +210,7 @@ class MovingHorizonSLAM:
                 row['fits'][mode]=entry
                 if fit['invalid_trials'] or fit['coefficients'] is None:
                     raise InvalidCandidateError(f'{mode} at t={end}: {fit["status"]}; no estimate reported')
-                replay=checked_evaluation(jax.jit(evaluate),np.asarray(fit['coefficients']))
+                replay=checked_evaluation(evaluate.program()[0],np.asarray(fit['coefficients']))
                 entry.update(replay=replay,total_update_seconds=preparation+time.perf_counter()-begin)
                 if prior is not None:
                     index=int(np.argmin(np.abs(window.times-prior['time'])))

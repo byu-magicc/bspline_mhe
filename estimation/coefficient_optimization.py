@@ -80,7 +80,10 @@ class CheckedScipyObjective:
     time is reported separately and is excluded from optimization runtime.
     """
 
-    def __init__(self, evaluator, mapping, initial):
+    def __init__(self, evaluator, mapping, initial, *, mapping_kind=None):
+        if mapping_kind is not None and hasattr(evaluator, 'prepare_scipy'):
+            evaluator.prepare_scipy(self, mapping, initial, mapping_kind)
+            return
         self.mapping = mapping
         self.evaluate = jax.jit(lambda z: evaluator(mapping(z)))
         self.value_gradient = jax.jit(jax.value_and_grad(lambda z: evaluator(mapping(z)).innovation_quadratic))
@@ -111,7 +114,15 @@ class CheckedScipyObjective:
         self.check(initial, 'initial')
         start = time.perf_counter()
         try:
-            value, gradient = checked_value_and_grad(self.evaluate, jnp.asarray(initial))
+            if hasattr(self, 'compiled_reference'):
+                # Keep the checked-reference boundary's second replay/check,
+                # followed by its independently prepared AD program.
+                checked_evaluation(self.compiled_evaluate, initial)
+                value, gradient = self.compiled_reference(initial)
+                if not np.isfinite(value) or not np.isfinite(np.asarray(gradient)).all():
+                    raise InvalidCandidateError('Nonfinite objective or gradient for fixed-window candidate')
+            else:
+                value, gradient = checked_value_and_grad(self.evaluate, jnp.asarray(initial))
         except InvalidCandidateError as error:
             self.invalid_trials.append({'phase': 'initial_gradient', 'parameters': initial.tolist(),
                                         'diagnostics': candidate_status(self.compiled_evaluate(initial)),
@@ -173,7 +184,8 @@ def optimize_coefficients(evaluator, initial, *, coefficients_per_channel=7, con
     mapping = ((lambda z: constant_to_spline(z, coefficients_per_channel)) if constant else
                (lambda z: jnp.asarray(z, dtype=jnp.float64)))
     preparation_start = time.perf_counter()
-    bridge = CheckedScipyObjective(evaluator, mapping, initial)
+    bridge = CheckedScipyObjective(evaluator, mapping, initial,
+                                   mapping_kind='constant' if constant else 'identity')
     output = {'method': 'L-BFGS-B', 'parameterization': 'constant' if constant else 'full_spline',
               'bounds': bounds.tolist(), 'options': {**DEFAULT_OPTIONS, **(options or {})},
               'initial_parameters': initial.tolist(), 'success': False,

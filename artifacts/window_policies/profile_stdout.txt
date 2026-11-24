@@ -1,0 +1,2 @@
+{"phase": "profile_solve", "status": "starting"}
+{"profile_complete": true, "solve_seconds": 12.20963879203191, "estimated_seconds": 1123.2867688669357}

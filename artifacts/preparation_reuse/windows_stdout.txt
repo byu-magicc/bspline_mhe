@@ -1,0 +1,6 @@
+{"window": "full_0", "equivalence": {"bitwise_equal": true, "max_absolute_difference": 0.0, "gradient_bitwise_equal": true, "gradient_max_absolute_difference": 0.0}, "warm_update_median": 0.044326125003863126}
+{"window": "full_1", "equivalence": {"bitwise_equal": true, "max_absolute_difference": 0.0, "gradient_bitwise_equal": true, "gradient_max_absolute_difference": 0.0}, "warm_update_median": 0.04394141701050103}
+{"window": "full_2", "equivalence": {"bitwise_equal": true, "max_absolute_difference": 0.0, "gradient_bitwise_equal": true, "gradient_max_absolute_difference": 0.0}, "warm_update_median": 0.04321554204216227}
+{"window": "reserved_non_scan", "equivalence": {"bitwise_equal": true, "max_absolute_difference": 0.0, "gradient_bitwise_equal": true, "gradient_max_absolute_difference": 0.0}, "warm_update_median": 0.03529429098125547}
+{"window": "empty_scan", "equivalence": {"bitwise_equal": true, "max_absolute_difference": 0.0}, "warm_update_median": 0.002493583015166223}
+{"window": "observed_scan", "equivalence": {"bitwise_equal": true, "max_absolute_difference": 0.0}, "warm_update_median": 0.002537374966777861}

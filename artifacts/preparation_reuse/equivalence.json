@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "full_optimization": {
+    "preserved_production": {
+      "coefficients_objective_termination_and_trial_history_bitwise_equal": true
+    },
+    "prior_adapter": {
+      "coefficients_objective_termination_and_trial_history_bitwise_equal": true
+    },
+    "prepared": {
+      "coefficients_objective_termination_and_trial_history_bitwise_equal": true
+    },
+    "prepared_warm": {
+      "coefficients_objective_termination_and_trial_history_bitwise_equal": true
+    },
+    "prepared_cold": {
+      "coefficients_objective_termination_and_trial_history_bitwise_equal": true
+    }
+  }
+}

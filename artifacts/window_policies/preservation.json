@@ -1,0 +1,13 @@
+{
+  "protected_files": 858,
+  "changed": [],
+  "all_preserved": true,
+  "excluded_test_cache_paths": [
+    ".pytest_cache/CACHEDIR.TAG",
+    ".pytest_cache/README.md",
+    ".pytest_cache/.gitignore",
+    ".pytest_cache/v/cache/nodeids",
+    ".pytest_cache/v/cache/lastfailed",
+    ".pytest_cache/v/cache/stepwise"
+  ]
+}

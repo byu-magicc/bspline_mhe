@@ -29,6 +29,10 @@ def precision():
 
 def test_optimizer_orchestration_is_identical_except_bridge_injection():
     original=ast.parse(inspect.getsource(optimize_coefficients))
+    # Preparation metadata is the only addition to the optimizer orchestration.
+    for node in ast.walk(original):
+        if isinstance(node,ast.Call) and isinstance(node.func,ast.Name) and node.func.id=='CheckedScipyObjective':
+            node.keywords=[k for k in node.keywords if k.arg!='mapping_kind']
     copied=ast.parse(inspect.getsource(optimize_cached))
     fn=copied.body[0];fn.name='optimize_coefficients';fn.args.args.pop(0)
     for node in ast.walk(fn):

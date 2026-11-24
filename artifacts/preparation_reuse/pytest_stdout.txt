@@ -1,0 +1,59 @@
+........................................................................ [ 17%]
+........................................................F............... [ 35%]
+........................................................................ [ 52%]
+........................................................................ [ 70%]
+........................................................................ [ 88%]
+................................................                         [100%]
+=================================== FAILURES ===================================
+__________ test_numerical_body_was_extracted_without_equation_changes __________
+
+old = <module 'preparation_reference_slam_window_objective' from '/Users/curtisevans/magicc/bspline_mhe/artifacts/preparation_reuse/reference/slam_window_objective.py'>
+
+    def test_numerical_body_was_extracted_without_equation_changes(old):
+        from estimation.slam_window_objective import evaluate_slam_window
+        source=ast.parse(inspect.getsource(old.make_slam_window_objective)).body[0]
+        original=next(n for n in source.body if isinstance(n,ast.FunctionDef) and n.name=='evaluate')
+        current=ast.parse(inspect.getsource(evaluate_slam_window)).body[0]
+        # Shared body adds only its docstring, runtime-data unpack and dimension.
+        for node in ast.walk(current):
+            if isinstance(node,ast.Call) and isinstance(node.func,ast.Name) and node.func.id=='rk4_slam_step':
+                node.keywords=[k for k in node.keywords if k.arg!='command_stages']
+        assert ast.dump(ast.Module(body=current.body[3:],type_ignores=[]))==ast.dump(ast.Module(body=original.body,type_ignores=[]))
+        previous=reference_module('coefficient_optimization')
+>       original_trial=ast.parse(inspect.getsource(previous.CheckedScipyObjective.__call__))
+
+tests/test_prepared_slam.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+source = "    def __call__(self, x, phase='optimization'):\n        x = np.asarray(x, dtype=np.float64)\n        start = time.p...econds': gradient_seconds})\n        self.cache[tuple(x)] = (value, gradient.copy())\n        return value, gradient\n"
+filename = '<unknown>', mode = 'exec'
+
+    def parse(source, filename='<unknown>', mode='exec', *,
+              type_comments=False, feature_version=None):
+        """
+        Parse the source into an AST node.
+        Equivalent to compile(source, filename, mode, PyCF_ONLY_AST).
+        Pass type_comments=True to get back type comments where the syntax allows.
+        """
+        flags = PyCF_ONLY_AST
+        if type_comments:
+            flags |= PyCF_TYPE_COMMENTS
+        if feature_version is None:
+            feature_version = -1
+        elif isinstance(feature_version, tuple):
+            major, minor = feature_version  # Should be a 2-tuple.
+            if major != 3:
+                raise ValueError(f"Unsupported major version: {major}")
+            feature_version = minor
+        # Else it should be an int giving the minor version for 3.x.
+>       return compile(source, filename, mode, flags,
+                       _feature_version=feature_version)
+E         File "<unknown>", line 1
+E           def __call__(self, x, phase='optimization'):
+E       IndentationError: unexpected indent
+
+/opt/homebrew/Cellar/python@3.12/3.12.6/Frameworks/Python.framework/Versions/3.12/lib/python3.12/ast.py:52: IndentationError
+- generated xml file: /Users/curtisevans/magicc/bspline_mhe/artifacts/preparation_reuse/pytest.xml -
+=========================== short test summary info ============================
+FAILED tests/test_prepared_slam.py::test_numerical_body_was_extracted_without_equation_changes
+1 failed, 407 passed in 348.28s (0:05:48)

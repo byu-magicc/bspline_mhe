@@ -1,0 +1,19 @@
+....F....                                                                [100%]
+=================================== FAILURES ===================================
+_______________ test_non_scan_and_non_grid_knot_boundaries[0.45] _______________
+
+forward = <estimation.moving_horizon.ForwardArrivals object at 0x10775e420>
+end = 0.45
+
+    @pytest.mark.parametrize('end',[.45,.4625])
+    def test_non_scan_and_non_grid_knot_boundaries(forward,end):
+        with pytest.raises(ValueError,match='scheduled scan'):forward.window(end,.4)
+        w,domain=policy_window(forward,end,'knot_time',.4)
+>       assert w.times[-1]==end and w.source_indices[-1] in (-1,18)
+E       assert (np.float64(0.44999999999999996) == 0.45)
+
+tests/test_window_policies.py:88: AssertionError
+- generated xml file: /Users/curtisevans/magicc/bspline_mhe/artifacts/window_policies/policy_tests.xml -
+=========================== short test summary info ============================
+FAILED tests/test_window_policies.py::test_non_scan_and_non_grid_knot_boundaries[0.45]
+1 failed, 8 passed in 12.95s

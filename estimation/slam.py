@@ -108,8 +108,13 @@ def initialize_landmark(state, slot, truth_id, y, Sigma):
                      state.active.at[slot].set(True), state.truth_ids.at[slot].set(truth_id))
 
 
-def rk4_slam_step(state, t, dt, command, basis_stages, coefficients, Qc):
-    """Coupled JAX RK4, extending Stage 3A with stationary landmark blocks."""
+def rk4_slam_step(state, t, dt, command, basis_stages, coefficients, Qc, *, command_stages=None):
+    """Coupled RK4 with callback or explicit absolute-stage commanded inputs.
+
+    command_stages, when supplied, contains the same four callback values in
+    RK4 order. It changes input plumbing only; state/covariance equations and
+    arithmetic order are identical for either interface.
+    """
     state = neutralize_inactive(state)
     t, dt, basis_stages, coefficients, Qc = map(_float64, (t, dt, basis_stages, coefficients, Qc))
     if t.shape != () or dt.shape != () or Qc.shape != (2, 2):
@@ -118,9 +123,9 @@ def rk4_slam_step(state, t, dt, command, basis_stages, coefficients, Qc):
         raise ValueError("basis_stages must have shape (4,M+d)")
     initial = (state.x, state.covariance)
 
-    def rhs(current, time, basis):
+    def rhs(current, time, basis, stage):
         x, P = current
-        u = command(time)
+        u = command(time) if command_stages is None else command_stages[stage]
         w = disturbance_from_coefficients(basis, coefficients)
         A, G = augmented_jacobians(x, u, w)
         return augmented_dynamics(x, u, w), A @ P + P @ A.T + G @ Qc @ G.T
@@ -128,10 +133,10 @@ def rk4_slam_step(state, t, dt, command, basis_stages, coefficients, Qc):
     def intermediate(k, scale):
         return jax.tree_util.tree_map(lambda y, rate: y + scale * dt * rate, initial, k)
 
-    k1 = rhs(initial, t, basis_stages[0])
-    k2 = rhs(intermediate(k1, .5), t + dt / 2, basis_stages[1])
-    k3 = rhs(intermediate(k2, .5), t + dt / 2, basis_stages[2])
-    k4 = rhs(intermediate(k3, 1.), t + dt, basis_stages[3])
+    k1 = rhs(initial, t, basis_stages[0], 0)
+    k2 = rhs(intermediate(k1, .5), t + dt / 2, basis_stages[1], 1)
+    k3 = rhs(intermediate(k2, .5), t + dt / 2, basis_stages[2], 2)
+    k4 = rhs(intermediate(k3, 1.), t + dt, basis_stages[3], 3)
     x, P = jax.tree_util.tree_map(lambda y, a, b, c, d: y + dt * (a + 2*b + 2*c + d) / 6,
                                  initial, k1, k2, k3, k4)
     return neutralize_inactive(SlamState(x, P, state.active, state.truth_ids))

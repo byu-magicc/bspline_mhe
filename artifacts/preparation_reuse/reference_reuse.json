@@ -1,0 +1,40 @@
+{
+  "construction_seconds": 0.00035154196666553617,
+  "checked_reference_seconds": 0.18883800000185147,
+  "timing": {
+    "evaluation_compile_seconds": 0.0,
+    "value_gradient_compile_seconds": 0.0,
+    "prepared_programs": {
+      "evaluation": {
+        "kind": "evaluation",
+        "cache_hit": true,
+        "program_reused": true,
+        "trace_seconds": 0.0,
+        "lower_seconds": 0.0,
+        "compile_seconds": 0.0,
+        "total_seconds": 0.00019104202510789037
+      },
+      "value_gradient": {
+        "kind": "value_gradient",
+        "cache_hit": true,
+        "program_reused": true,
+        "trace_seconds": 0.0,
+        "lower_seconds": 0.0,
+        "compile_seconds": 0.0,
+        "total_seconds": 6.804097210988402e-05
+      },
+      "reference": {
+        "kind": "reference",
+        "cache_hit": true,
+        "program_reused": true,
+        "trace_seconds": 0.0,
+        "lower_seconds": 0.0,
+        "compile_seconds": 0.0,
+        "total_seconds": 6.795901572331786e-05
+      }
+    },
+    "checked_reference_first_call_seconds_including_auxiliary_compilation": 0.0853100839885883,
+    "compiled_value_gradient_warmup_seconds": 0.08244733302854002
+  },
+  "no_new_tracing_or_compilation": true
+}

@@ -1,0 +1,71 @@
+.F.....F....................F...                                         [100%]
+=================================== FAILURES ===================================
+__ test_compatible_actual_data_changes_never_retrace_or_capture_previous_data __
+
+old = <module 'preparation_reference_slam_window_objective' from '/Users/curtisevans/magicc/bspline_mhe/artifacts/preparation_reuse/reference/slam_window_objective.py'>
+
+    def test_compatible_actual_data_changes_never_retrace_or_capture_previous_data(old):
+        inputs,c=short_inputs('smooth');cache=PreparedProgramCache()
+        original=prepare_slam_window(**inputs,cache=cache)
+        first,_=original.program(initial=c);baseline=first(c)
+        variants=[]
+        x=inputs['arrival'].x.copy();x[:2]+=[.02,-.01]
+        variants.append(dict(inputs,arrival=inputs['arrival']._replace(x=x)))
+        P=inputs['arrival'].covariance.copy()*1.05
+        variants.append(dict(inputs,arrival=inputs['arrival']._replace(covariance=P)))
+        y=inputs['measurements'].copy();y[inputs['mask']]+=[.03,.002]
+        variants.append(dict(inputs,measurements=y))
+        mask=inputs['mask'].copy();mask[:]=False
+        variants.append(dict(inputs,mask=mask))
+        times=inputs['times'].copy();times+=.0125
+        variants.append(dict(inputs,times=times))
+        B=inputs['basis_stages'].copy();B[...,0]+=.01
+        variants.append(dict(inputs,basis_stages=B))
+        ids=inputs['truth_ids'].copy();ids[inputs['mask']]=99
+        variants.append(dict(inputs,truth_ids=ids))  # new birth, different frozen plan
+        variants.append(dict(inputs,command=lambda t:jnp.array([.9,.19])))
+        changed_results=[]
+        for changed in variants:
+            prepared=prepare_slam_window(**changed,cache=cache)
+            with patch('jax.jit',side_effect=AssertionError('unexpected warm tracing')),patch('jax.make_jaxpr',side_effect=AssertionError('no JAX program keys')):
+                fn,event=prepared.program(initial=c)
+            assert event['program_reused'] and event['trace_seconds']==event['compile_seconds']==0.
+            result=fn(c)
+            assert compare_trees(jax.jit(old.make_slam_window_objective(**changed))(c),result)['bitwise_equal']
+            changed_results.append(np.array_equal(np.asarray(result.final_state.x),np.asarray(baseline.final_state.x)))
+>       assert not any(changed_results)
+E       assert not True
+E        +  where True = any([False, False, False, False, True, False, ...])
+
+tests/test_prepared_slam.py:87: AssertionError
+________________ test_invalid_data_rejection_and_input_snapshot ________________
+
+old = <module 'preparation_reference_slam_window_objective' from '/Users/curtisevans/magicc/bspline_mhe/artifacts/preparation_reuse/reference/slam_window_objective.py'>
+
+    def test_invalid_data_rejection_and_input_snapshot(old):
+        inputs,c=short_inputs('smooth');cache=PreparedProgramCache()
+        bound=prepare_slam_window(**inputs,cache=cache);fn,_=bound.program(initial=c)
+>       baseline=fn(c);inputs['measurements'][:]=999
+E       ValueError: assignment destination is read-only
+
+tests/test_prepared_slam.py:157: ValueError
+_________________________ test_stage5a_math_unchanged __________________________
+
+    def test_stage5a_math_unchanged():
+        import json
+        before=json.loads(Path('artifacts/milestone5b/before_sha256.json').read_text())
+        for path in ('splines/warm_start.py','estimation/slam_window_objective.py',
+                     'estimation/slam.py','estimation/coefficient_optimization.py'):
+>           assert hashlib.sha256(Path(path).read_bytes()).hexdigest()==before[path]
+E           AssertionError: assert '59b03e603037...a501a54aabf1f' == '7760ed65ba87...eb23561d4e7cb'
+E             
+E             - 7760ed65ba8795d90ef75d74795dafe24a835c624a990c86ea5eb23561d4e7cb
+E             + 59b03e60303771ea91c972285a0654c022d54b872924b220eb4a501a54aabf1f
+
+tests/test_moving_horizon.py:180: AssertionError
+- generated xml file: /Users/curtisevans/magicc/bspline_mhe/artifacts/preparation_reuse/targeted.xml -
+=========================== short test summary info ============================
+FAILED tests/test_prepared_slam.py::test_compatible_actual_data_changes_never_retrace_or_capture_previous_data
+FAILED tests/test_prepared_slam.py::test_invalid_data_rejection_and_input_snapshot
+FAILED tests/test_moving_horizon.py::test_stage5a_math_unchanged - AssertionE...
+3 failed, 29 passed in 115.12s (0:01:55)

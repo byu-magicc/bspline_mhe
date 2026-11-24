@@ -1,0 +1,7 @@
+{
+  "bitwise_equal": true,
+  "max_absolute_difference": 0.0,
+  "command_stage_max_absolute_difference": 0.0,
+  "comparison_rtol": 2e-12,
+  "comparison_atol": 2e-12
+}

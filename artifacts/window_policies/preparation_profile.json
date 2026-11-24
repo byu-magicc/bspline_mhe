@@ -1,0 +1,401 @@
+{
+  "records": [
+    {
+      "policy": "knot_time",
+      "repeat": 0,
+      "cold": true,
+      "window_seconds": 0.000531375000718981,
+      "objective_factory_seconds": 0.32428833399899304,
+      "cache_prepare_total_seconds": 5.435824375017546,
+      "reported_cache_preparation": {
+        "program_trace_seconds": 0.14942575001623482,
+        "program_cache_hit": false,
+        "evaluation_lower_seconds": 0.2022040419979021,
+        "gradient_lower_seconds": 1.8274564580060542,
+        "evaluation_compile_seconds": 0.7167983329854906,
+        "value_gradient_compile_seconds": 1.8396210410282947
+      },
+      "jaxpr_string_calls": [
+        {
+          "seconds": 0.6995969999697991,
+          "characters": 578164
+        }
+      ],
+      "checked_execution_seconds": 0.022240000020246953,
+      "dimensions": {
+        "times": [
+          5
+        ],
+        "basis": [
+          4,
+          4,
+          8
+        ]
+      }
+    },
+    {
+      "policy": "knot_time",
+      "repeat": 1,
+      "cold": false,
+      "window_seconds": 0.000286291993688792,
+      "objective_factory_seconds": 0.0024328749859705567,
+      "cache_prepare_total_seconds": 1.09443720796844,
+      "reported_cache_preparation": {
+        "program_trace_seconds": 0.09743254201021045,
+        "program_cache_hit": true,
+        "evaluation_lower_seconds": 0.0,
+        "gradient_lower_seconds": 0.0,
+        "evaluation_compile_seconds": 0.0,
+        "value_gradient_compile_seconds": 0.0
+      },
+      "jaxpr_string_calls": [
+        {
+          "seconds": 0.9963689589640126,
+          "characters": 578164
+        }
+      ],
+      "checked_execution_seconds": 0.0010697920224629343,
+      "dimensions": {
+        "times": [
+          5
+        ],
+        "basis": [
+          4,
+          4,
+          8
+        ]
+      }
+    },
+    {
+      "policy": "knot_time",
+      "repeat": 2,
+      "cold": false,
+      "window_seconds": 0.00028375000692903996,
+      "objective_factory_seconds": 0.002291125012561679,
+      "cache_prepare_total_seconds": 0.8570099170319736,
+      "reported_cache_preparation": {
+        "program_trace_seconds": 0.07572741701733321,
+        "program_cache_hit": true,
+        "evaluation_lower_seconds": 0.0,
+        "gradient_lower_seconds": 0.0,
+        "evaluation_compile_seconds": 0.0,
+        "value_gradient_compile_seconds": 0.0
+      },
+      "jaxpr_string_calls": [
+        {
+          "seconds": 0.780692792031914,
+          "characters": 578164
+        }
+      ],
+      "checked_execution_seconds": 0.0012142920168116689,
+      "dimensions": {
+        "times": [
+          5
+        ],
+        "basis": [
+          4,
+          4,
+          8
+        ]
+      }
+    },
+    {
+      "policy": "knot_time",
+      "repeat": 3,
+      "cold": false,
+      "window_seconds": 0.00020595802925527096,
+      "objective_factory_seconds": 0.0016673750360496342,
+      "cache_prepare_total_seconds": 0.78027245902922,
+      "reported_cache_preparation": {
+        "program_trace_seconds": 0.07424033299321309,
+        "program_cache_hit": true,
+        "evaluation_lower_seconds": 0.0,
+        "gradient_lower_seconds": 0.0,
+        "evaluation_compile_seconds": 0.0,
+        "value_gradient_compile_seconds": 0.0
+      },
+      "jaxpr_string_calls": [
+        {
+          "seconds": 0.7056090839905664,
+          "characters": 578164
+        }
+      ],
+      "checked_execution_seconds": 0.0008801660151220858,
+      "dimensions": {
+        "times": [
+          5
+        ],
+        "basis": [
+          4,
+          4,
+          8
+        ]
+      }
+    },
+    {
+      "policy": "knot_time",
+      "repeat": 4,
+      "cold": false,
+      "window_seconds": 0.00020175002282485366,
+      "objective_factory_seconds": 0.001976249972358346,
+      "cache_prepare_total_seconds": 0.9165950839524157,
+      "reported_cache_preparation": {
+        "program_trace_seconds": 0.1378510000067763,
+        "program_cache_hit": true,
+        "evaluation_lower_seconds": 0.0,
+        "gradient_lower_seconds": 0.0,
+        "evaluation_compile_seconds": 0.0,
+        "value_gradient_compile_seconds": 0.0
+      },
+      "jaxpr_string_calls": [
+        {
+          "seconds": 0.7781393330078572,
+          "characters": 578164
+        }
+      ],
+      "checked_execution_seconds": 0.0010055829770863056,
+      "dimensions": {
+        "times": [
+          5
+        ],
+        "basis": [
+          4,
+          4,
+          8
+        ]
+      }
+    },
+    {
+      "policy": "knot_time",
+      "repeat": 5,
+      "cold": false,
+      "window_seconds": 0.00022545899264514446,
+      "objective_factory_seconds": 0.0015733329928480089,
+      "cache_prepare_total_seconds": 0.8845614579622634,
+      "reported_cache_preparation": {
+        "program_trace_seconds": 0.07554804102983326,
+        "program_cache_hit": true,
+        "evaluation_lower_seconds": 0.0,
+        "gradient_lower_seconds": 0.0,
+        "evaluation_compile_seconds": 0.0,
+        "value_gradient_compile_seconds": 0.0
+      },
+      "jaxpr_string_calls": [
+        {
+          "seconds": 0.8085202919901349,
+          "characters": 578164
+        }
+      ],
+      "checked_execution_seconds": 0.0008835000335238874,
+      "dimensions": {
+        "times": [
+          5
+        ],
+        "basis": [
+          4,
+          4,
+          8
+        ]
+      }
+    },
+    {
+      "policy": "reserved_interval",
+      "repeat": 0,
+      "cold": true,
+      "window_seconds": 0.00022474996512755752,
+      "objective_factory_seconds": 0.01059895899379626,
+      "cache_prepare_total_seconds": 7.298634957987815,
+      "reported_cache_preparation": {
+        "program_trace_seconds": 0.08040412497939542,
+        "program_cache_hit": false,
+        "evaluation_lower_seconds": 0.186477167007979,
+        "gradient_lower_seconds": 2.8872400829568505,
+        "evaluation_compile_seconds": 0.8501794170006178,
+        "value_gradient_compile_seconds": 2.450393583974801
+      },
+      "jaxpr_string_calls": [
+        {
+          "seconds": 0.7185774160316214,
+          "characters": 578164
+        }
+      ],
+      "checked_execution_seconds": 0.004672332957852632,
+      "dimensions": {
+        "times": [
+          5
+        ],
+        "basis": [
+          4,
+          4,
+          7
+        ]
+      }
+    },
+    {
+      "policy": "reserved_interval",
+      "repeat": 1,
+      "cold": false,
+      "window_seconds": 0.0004970830050297081,
+      "objective_factory_seconds": 0.003004250000230968,
+      "cache_prepare_total_seconds": 0.9486903750221245,
+      "reported_cache_preparation": {
+        "program_trace_seconds": 0.0970569159835577,
+        "program_cache_hit": true,
+        "evaluation_lower_seconds": 0.0,
+        "gradient_lower_seconds": 0.0,
+        "evaluation_compile_seconds": 0.0,
+        "value_gradient_compile_seconds": 0.0
+      },
+      "jaxpr_string_calls": [
+        {
+          "seconds": 0.8511936250142753,
+          "characters": 578164
+        }
+      ],
+      "checked_execution_seconds": 0.0009319169912487268,
+      "dimensions": {
+        "times": [
+          5
+        ],
+        "basis": [
+          4,
+          4,
+          7
+        ]
+      }
+    },
+    {
+      "policy": "reserved_interval",
+      "repeat": 2,
+      "cold": false,
+      "window_seconds": 0.00021312502212822437,
+      "objective_factory_seconds": 0.0016580410301685333,
+      "cache_prepare_total_seconds": 0.8663434169720858,
+      "reported_cache_preparation": {
+        "program_trace_seconds": 0.07219895900925621,
+        "program_cache_hit": true,
+        "evaluation_lower_seconds": 0.0,
+        "gradient_lower_seconds": 0.0,
+        "evaluation_compile_seconds": 0.0,
+        "value_gradient_compile_seconds": 0.0
+      },
+      "jaxpr_string_calls": [
+        {
+          "seconds": 0.7937022079713643,
+          "characters": 578164
+        }
+      ],
+      "checked_execution_seconds": 0.0009472499950788915,
+      "dimensions": {
+        "times": [
+          5
+        ],
+        "basis": [
+          4,
+          4,
+          7
+        ]
+      }
+    },
+    {
+      "policy": "reserved_interval",
+      "repeat": 3,
+      "cold": false,
+      "window_seconds": 0.00023900001542642713,
+      "objective_factory_seconds": 0.0016867080121301115,
+      "cache_prepare_total_seconds": 1.1780363749712706,
+      "reported_cache_preparation": {
+        "program_trace_seconds": 0.29163970798254013,
+        "program_cache_hit": true,
+        "evaluation_lower_seconds": 0.0,
+        "gradient_lower_seconds": 0.0,
+        "evaluation_compile_seconds": 0.0,
+        "value_gradient_compile_seconds": 0.0
+      },
+      "jaxpr_string_calls": [
+        {
+          "seconds": 0.8856014999910258,
+          "characters": 578164
+        }
+      ],
+      "checked_execution_seconds": 0.0016807499923743308,
+      "dimensions": {
+        "times": [
+          5
+        ],
+        "basis": [
+          4,
+          4,
+          7
+        ]
+      }
+    },
+    {
+      "policy": "reserved_interval",
+      "repeat": 4,
+      "cold": false,
+      "window_seconds": 0.00028895901050418615,
+      "objective_factory_seconds": 0.002731666958425194,
+      "cache_prepare_total_seconds": 0.956399374990724,
+      "reported_cache_preparation": {
+        "program_trace_seconds": 0.11097083403728902,
+        "program_cache_hit": true,
+        "evaluation_lower_seconds": 0.0,
+        "gradient_lower_seconds": 0.0,
+        "evaluation_compile_seconds": 0.0,
+        "value_gradient_compile_seconds": 0.0
+      },
+      "jaxpr_string_calls": [
+        {
+          "seconds": 0.8450085000367835,
+          "characters": 578164
+        }
+      ],
+      "checked_execution_seconds": 0.0008572080405429006,
+      "dimensions": {
+        "times": [
+          5
+        ],
+        "basis": [
+          4,
+          4,
+          7
+        ]
+      }
+    },
+    {
+      "policy": "reserved_interval",
+      "repeat": 5,
+      "cold": false,
+      "window_seconds": 0.00021654198644682765,
+      "objective_factory_seconds": 0.00168208300601691,
+      "cache_prepare_total_seconds": 0.719641458010301,
+      "reported_cache_preparation": {
+        "program_trace_seconds": 0.07646395894698799,
+        "program_cache_hit": true,
+        "evaluation_lower_seconds": 0.0,
+        "gradient_lower_seconds": 0.0,
+        "evaluation_compile_seconds": 0.0,
+        "value_gradient_compile_seconds": 0.0
+      },
+      "jaxpr_string_calls": [
+        {
+          "seconds": 0.6426802920177579,
+          "characters": 578164
+        }
+      ],
+      "checked_execution_seconds": 0.0009802919812500477,
+      "dimensions": {
+        "times": [
+          5
+        ],
+        "basis": [
+          4,
+          4,
+          7
+        ]
+      }
+    }
+  ],
+  "interpretation": "Separate post-run isolated remeasurement on saved constant-case first between-solve update; no fits rerun."
+}

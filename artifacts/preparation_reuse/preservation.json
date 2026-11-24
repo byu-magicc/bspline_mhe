@@ -1,0 +1,15 @@
+{
+  "protected_files": 1098,
+  "authorized_source_changes": [
+    "benchmarks/window_policy_comparison.py",
+    "estimation/coefficient_optimization.py",
+    "estimation/moving_horizon.py",
+    "estimation/slam.py",
+    "estimation/slam_window_objective.py",
+    "estimation/window_policies.py",
+    "tests/test_moving_horizon.py",
+    "tests/test_stage5c_diagnostics.py"
+  ],
+  "unexpected_changes": [],
+  "all_prior_artifacts_and_other_protected_files_preserved": true
+}
