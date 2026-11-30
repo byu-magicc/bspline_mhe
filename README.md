@@ -229,6 +229,8 @@ The later [preparation-reuse measurements](artifacts/preparation_reuse/report.md
 | Representative full optimization, all prepared programs warm | 8.203 s |
 | Same optimization, all prepared programs cold | 16.846 s |
 
+The representative optimization starts from zero coefficients. “Warm” refers to previously compiled programs; prewarming time is excluded from the warm solve measurement.
+
 Filtering measurements use five warm samples per input and include buffer preparation, C++ stage-basis evaluation, command/data preparation, checked replay, and synchronization. The cold first filtering update still misses the 0.1 s scan budget. Optimization timings cover the wrapper's preparation/checks/solve, excluding saved-input loading, the already-built window factory, and downstream final replay. The representative solve uses 79 iterations and 85 function/gradient calls; coefficients, costs, termination, and complete trial histories match the preserved implementation bit for bit.
 
 Warm filtering fits the measured scan budget; **full optimization remains slower than both the 0.1 s scan and 1.25 s knot intervals**. These CPU microbenchmarks do not establish sustained real-time operation. Compilation and steady execution are reported separately. The unchanged checked replay plus separate value/gradient replay remains a major optimization cost.
