@@ -96,6 +96,17 @@ def _state_flags(state, tolerance):
     return jnp.stack((finite & jnp.all(jnp.isfinite(state.x)), symmetric, psd, neutral))
 
 
+def _intensity_flags(Qc, tolerance):
+    """Apply the unchanged covariance checks to every supplied intensity."""
+    if Qc.ndim == 2:
+        return _covariance_flags(Qc, tolerance)
+    return tuple(jnp.all(flag) for flag in jax.vmap(lambda q: _covariance_flags(q, tolerance))(Qc))
+
+
+def _interval_intensity(Qc, index):
+    return Qc if Qc.ndim == 2 else Qc[index]
+
+
 class SlamWindowData(NamedTuple):
     """All numerical replay inputs; no changing window data is static in a cache."""
     arrival: SlamState
@@ -143,7 +154,8 @@ def _prepare_slam_window_data(arrival, times, command, basis_stages, Qc,
             or arrival.truth_ids.shape != (capacity,) or capacity < 1):
         raise ValueError('arrival state shapes must match a positive capacity')
     if (B.ndim != 3 or B.shape[:2] != (len(times)-1, 4) or coefficient_count != 2*B.shape[-1]
-            or Qc.shape != (2, 2) or y.shape != mask.shape+(2,) or mask.shape[0] != len(times)):
+            or Qc.shape not in ((2, 2), (len(times)-1, 2, 2))
+            or y.shape != mask.shape+(2,) or mask.shape[0] != len(times)):
         raise ValueError('inconsistent grid, basis, coefficient or observation shapes')
     noise = jnp.broadcast_to(noise, mask.shape+(2, 2))
     neutral_state = create_state(jnp.zeros(3), jnp.eye(3), capacity)
@@ -164,7 +176,7 @@ def evaluate_slam_window(coefficients, data, command=None, *, coefficient_count=
         raise ValueError('coefficient shape does not match precomputed basis')
     arrival_flags = _state_flags(arrival, covariance_tolerance)
     initial_ok = (jnp.all(arrival_flags) & jnp.all(jnp.isfinite(coefficients))
-                  & jnp.all(jnp.stack(_covariance_flags(Qc, covariance_tolerance)))
+                  & jnp.all(jnp.stack(_intensity_flags(Qc, covariance_tolerance)))
                   & jnp.all(jnp.isfinite(B)))
     storage = jax.lax.cond(initial_ok, lambda: arrival, lambda: neutral_state)
 
@@ -208,7 +220,7 @@ def evaluate_slam_window(coefficients, data, command=None, *, coefficient_count=
         state, alive = carry
         predicted = jax.lax.cond(alive,
             lambda: rk4_slam_step(state, times[index-1], times[index]-times[index-1],
-                                 command, B[index-1], coefficients, Qc,
+                                 command, B[index-1], coefficients, _interval_intensity(Qc, index-1),
                                  command_stages=None if command is not None else commands[index-1]), lambda: state)
         flags = _state_flags(predicted, covariance_tolerance) & alive
         ready = jnp.all(flags)

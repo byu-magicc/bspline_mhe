@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "max_absolute_pose_difference": [
+    4.529709940470639e-14,
+    1.7763568394002505e-14,
+    1.532107773982716e-14
+  ],
+  "truth": "independent analytic constant-input unicycle or DOP853 sinusoid",
+  "reference": "DOP853 max_step=.0125 rtol=1e-12 atol=1e-14",
+  "disturbance_start_seconds": 0.0
+}

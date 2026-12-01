@@ -236,10 +236,12 @@ def _observation_arrays(measurements, truth_ids, Sigma, mask):
 
 
 def filter_slam(state, times, command, basis_stages, coefficients, Qc,
-                 measurements, truth_ids, Sigma, mask=None, min_range=1e-8):
+                 measurements, truth_ids, Sigma, mask=None, min_range=1e-8, *, command_stages=None):
     """Posterior histories at increasing grid times; padded observation slots.
 
-    Qc may be shared (2,2) or per interval (N-1,2,2). State metadata is scanned
+    Qc may be shared (2,2) or per interval (N-1,2,2). Optional interval-local
+    command_stages has shape (N-1,4,2), including each interval's own endpoint.
+    State metadata is scanned
     with fixed shapes. Reuse Stage 3A rk4_stage_times for the host grid and the
     existing spline adapter. Initial-time observations consume the arrival
     prior once. Returned overflow is sticky across the entire history.
@@ -253,16 +255,22 @@ def filter_slam(state, times, command, basis_stages, coefficients, Qc,
     if B.ndim != 3 or B.shape[:2] != (N-1, 4) or y.ndim != 3 or y.shape[0] != N:
         raise ValueError("basis (N-1,4,M+d) and observations (N,slots,2) must match times")
     Qc = jnp.broadcast_to(_float64(Qc), (N-1, 2, 2))
+    explicit_commands = command_stages is not None
+    stages = (jnp.zeros((N-1, 4, 2), dtype=jnp.float64) if command_stages is None
+              else _float64(command_stages))
+    if stages.shape != (N-1, 4, 2):
+        raise ValueError('command stages must have shape (steps,4,2)')
     initial, first_info = sequential_observations(state, y[0], ids[0], noise[0], mask[0], min_range)
 
     def advance(current, row):
-        t, dt, basis, intensity, obs, obs_ids, obs_noise, requested = row
-        predicted = rk4_slam_step(current, t, dt, command, basis, coefficients, intensity)
+        t, dt, basis, intensity, commands, obs, obs_ids, obs_noise, requested = row
+        predicted = rk4_slam_step(current, t, dt, command, basis, coefficients, intensity,
+                                  command_stages=commands if explicit_commands else None)
         updated, info = sequential_observations(predicted, obs, obs_ids, obs_noise, requested, min_range)
         return updated, (updated, info)
 
     _, (history, records) = jax.lax.scan(advance, initial,
-        (times[:-1], jnp.diff(times), B, Qc, y[1:], ids[1:], noise[1:], mask[1:]))
+        (times[:-1], jnp.diff(times), B, Qc, stages, y[1:], ids[1:], noise[1:], mask[1:]))
     states = jax.tree_util.tree_map(lambda first, rest: jnp.concatenate((first[None], rest)), initial, history)
     records = jax.tree_util.tree_map(lambda first, rest: jnp.concatenate((first[None], rest)), first_info, records)
     return SlamResult(states, records, jnp.any(records.status == OVERFLOW))

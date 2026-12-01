@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "matched_landmark_time_count": 475,
+  "terminal_only": true,
+  "physical_times_verified": true,
+  "independent_metric_recomputation": true,
+  "current_input_endpoint_verified": true,
+  "births_and_corrections_verified": true
+}

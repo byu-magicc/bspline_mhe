@@ -1,0 +1,30 @@
+{
+  "saved_visibility_recomputed_exactly": true,
+  "original_reference_matches_archived_data": true,
+  "protected_files_unchanged": 1210,
+  "coefficient_optimizations_executed": 0,
+  "stage2_executed": false,
+  "figures": [
+    "stage1_reconstruction.png",
+    "stage1_reconstruction.pdf",
+    "stage1_visibility.png",
+    "stage1_visibility.pdf",
+    "stage1_windows.png",
+    "stage1_windows.pdf"
+  ],
+  "tests": {
+    "tests": 55,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "complete_dataset_determinism": {
+    "complete_regenerated_dataset_bitwise_equal": true,
+    "array_fields_checked": 24,
+    "configuration_reconstruction_and_visibility_exact": true,
+    "coefficient_optimizations_executed": 0
+  },
+  "figure_sets_visually_inspected": 3,
+  "vector_pdfs_validated": 3,
+  "frozen_inputs_unchanged": true
+}

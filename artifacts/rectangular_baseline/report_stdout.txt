@@ -1,0 +1,1 @@
+{"report": "artifacts/rectangular_baseline/report.md", "stage": 1, "fits_executed": 0, "projected_fits": 151, "tests": {"tests": 55, "failures": 0, "errors": 0, "skipped": 0}}

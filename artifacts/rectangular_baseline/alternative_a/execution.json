@@ -1,0 +1,58 @@
+{
+  "commands": [
+    "PYTHONPATH=build/bsplines_library MPLCONFIGDIR=/tmp/bspline_mhe_mpl python3 -B -m benchmarks.rectangular_alternative_a",
+    "PYTHONPATH=build/bsplines_library MPLCONFIGDIR=/tmp/bspline_mhe_mpl python3 -B -m pytest -q tests/test_rectangular_alternative_a.py --junitxml=artifacts/rectangular_baseline/alternative_a/pytest.xml -o junit_family=legacy",
+    "PYTHONPATH=build/bsplines_library MPLCONFIGDIR=/tmp/bspline_mhe_mpl python3 -B -m benchmarks.rectangular_alternative_a --report-only",
+    "git diff --check"
+  ],
+  "focused_tests": {
+    "tests": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "saved_archives_match_fresh_regeneration": true,
+  "frozen_and_source_hashes_verified": true,
+  "prior_files_preserved": 1255,
+  "scientific_figures_visually_reviewed": [
+    "trajectory.png",
+    "visibility.png",
+    "window_coverage.png"
+  ],
+  "pdfs_verified_vector_without_image_objects": [
+    "trajectory.pdf",
+    "visibility.pdf",
+    "window_coverage.pdf"
+  ],
+  "report_links_resolve": true,
+  "new_sources_parse_and_whitespace_checks_pass": true,
+  "source_sha256": {
+    "benchmarks/rectangular_alternative_a.py": "e68dabc6f2123918c7823c2a7485c537162915f17c68ef2673ccc1b09aed3a21",
+    "tests/test_rectangular_alternative_a.py": "8d9a483e5df3a301dacb1b36a6abd73b21b499794765058e7b214593017998cb"
+  },
+  "artifact_sha256": {
+    "trajectory.pdf": "7b3ac6a4d844a04b809d9073022075e566b6a7d4834886771a4a4c013f2ba8ac",
+    "run_stdout.txt": "18fd253e6b2b069fca30b402291ac6f8a8607487de6817ee0470445b5d933a82",
+    "trajectory.png": "d5a0a6cc17b4dbf225e8322333aee50300f4c875613c7304f473ba9ac5467b7d",
+    "dataset.npz": "0b6de14684439510e18c9eddf0aa4e293f41ac83d2c5e97823ae594399822721",
+    "report.md": "f81d3fbf5b927828a67518822effe0370de20bd1f44a79bb640e4a75cc0e9668",
+    "visibility.pdf": "356620e93b33e4730788270708de46315d641f49d21b24d0af4616893dc9912d",
+    "visibility.png": "a9f55df52bdfd5509592bfc2179b2a4ddbd452f0d7091e609b7606ea13ffc507",
+    "estimator_inputs.npz": "a8a98443093f1098e01e7dd5306cbd9f025beb7eddff8ad5c9b3cf35c79819fb",
+    "pytest_stdout.txt": "5feb5279279fbc0489428fe289795a38fee002644d340e706c04ac44a023ae60",
+    "trajectory_metrics.json": "c8912a4294bc82c26a0b16bb7d728c86b251cae53fcba02ead9a6bee8ca095d7",
+    "window_coverage.pdf": "990e698ebe1b57d850315c9484a59c6440fc3d4e291d0e58548387c7ec79364a",
+    "window_coverage.png": "9dbf73db060f9c30948ab9af2f612bbc901aaae29cb92d43e24c9fec03f84207",
+    "configuration.json": "6a3196a7161c76e5787412a98f154f0e1d51137d8ceba2c3e1a22300e1f095d8",
+    "validation.json": "b9fe4e885eec88957af3e6a158928bbe3f5f06a9af209a972f1372006d44d069",
+    "visibility.json": "a2ca2d1ec4d7be542202ce10f504bc9225bcfc5ff626347bc29caa0bf0f95eb7",
+    "pytest.xml": "93da1d38aa795491eef8ead9b5353326139fa9d675d1fac5684998e8b6058e86",
+    "runtime_projection.json": "5172d33571b236912c6ca270295f7627008e33d47943f17b7c9d662684af0de0",
+    "reproducibility.json": "e9358e63c8e825ca5a32eae60bef094110db9ca4d7ceb10601f6edf5af86a869",
+    "frozen_inputs.json": "be5e4debed53725b30e90597001843c444c6ca7b87804f1b84465016a4ebb524",
+    "before_sha256.json": "6cb3b2081810b65ac5b0021c8f3d0c294091859570ad9325d8e6b939c4c89005"
+  },
+  "full_regression_suite_run": false,
+  "stage2_executed": false,
+  "coefficient_optimizations_executed": 0
+}

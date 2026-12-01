@@ -1,0 +1,12 @@
+{
+  "all_five_pngs_visually_inspected": true,
+  "five_vector_pdfs_without_image_objects": true,
+  "saved_array_verification": "validation.json",
+  "figures": [
+    "current_disturbances.pdf",
+    "metrics_table.pdf",
+    "pose_errors.pdf",
+    "trajectory_map.pdf",
+    "visibility_corrections.pdf"
+  ]
+}

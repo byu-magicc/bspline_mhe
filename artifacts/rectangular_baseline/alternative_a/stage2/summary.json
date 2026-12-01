@@ -1,0 +1,168 @@
+{
+  "common_interval_seconds": [
+    5.0,
+    20.0
+  ],
+  "common_scan_count": 151,
+  "units": "native undeclared source length units; seconds; radians",
+  "baseline": {
+    "position_rmse_native": 7.059001582952704,
+    "heading_rmse_rad": 0.036498502918543216,
+    "heading_rmse_deg": 2.0912101757784436,
+    "matched_landmark_rmse_native": 9.446690022184217,
+    "final_landmark_rmse_native": 6.4226767982440425,
+    "current_linear_disturbance_rmse": 0.4500000000000001,
+    "current_angular_disturbance_rmse": 0.005000000000000001
+  },
+  "mhe": {
+    "position_rmse_native": 23.77206008085887,
+    "heading_rmse_rad": 0.09545682681162632,
+    "heading_rmse_deg": 5.4692733020174265,
+    "matched_landmark_rmse_native": 21.86972596189816,
+    "final_landmark_rmse_native": 6.523957130421709,
+    "current_linear_disturbance_rmse": 0.5890022720063002,
+    "current_angular_disturbance_rmse": 0.15710386185818873
+  },
+  "matched_map": {
+    "count_min_max": [
+      6,
+      8
+    ],
+    "coverage": 0.972682119205298,
+    "matched_landmark_time_pairs": 1175,
+    "denominator": "eight true IDs at each common scan, paired identical active IDs; no alignment",
+    "final_coverage": 1.0
+  },
+  "baseline_accounting": {
+    "supplied": 400,
+    "consumed": 400,
+    "births": 8,
+    "corrections": 392,
+    "correct_corrections": 392,
+    "known_association_correctness": 1.0,
+    "consumption_coverage": 1.0
+  },
+  "mhe_accounting": {
+    "window_supplied": 15100,
+    "window_consumed": 15100,
+    "window_births": 214,
+    "window_corrections": 14886,
+    "terminal_births": 2,
+    "terminal_corrections": 300,
+    "terminal_consumed": 302,
+    "known_association_correctness": 1.0,
+    "consumption_coverage": 1.0,
+    "note": "window totals include overlapping replays; terminal totals count each reported scan once"
+  },
+  "optimizer": {
+    "fits": 151,
+    "scipy_success": 151,
+    "projected_gradient_converged": 25,
+    "projected_gradient_inf_min_max": [
+      1.1491168001316148e-07,
+      0.00025262967305143477
+    ],
+    "statuses": {
+      "converged": 151
+    },
+    "messages": {
+      "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL": 25,
+      "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH": 126
+    },
+    "iterations": {
+      "mean": 40.77483443708609,
+      "p95": 64.5,
+      "minimum": 10.0,
+      "maximum": 79.0,
+      "total": 6157.0
+    },
+    "function_evaluations": {
+      "mean": 45.25165562913907,
+      "p95": 72.5,
+      "minimum": 13.0,
+      "maximum": 85.0,
+      "total": 6833.0
+    },
+    "clipped_windows": 139,
+    "invalid_trials": 0,
+    "active_bound_coefficients": 1351
+  },
+  "runtime": {
+    "baseline_first_update_seconds": 1.0646643329964718,
+    "baseline_subsequent": {
+      "mean": 0.0021754474168960425,
+      "p95": 0.0023475711088394744,
+      "minimum": 0.0020133750076638535,
+      "maximum": 0.0030556249985238537,
+      "total": 0.4329140359623125
+    },
+    "baseline_deadlines_met": 199,
+    "forward_cold_seconds_including_compilation_and_checks": 0.840152125005261,
+    "mhe_first_update_seconds": 16.624850666994462,
+    "mhe_subsequent": {
+      "mean": 6.252312635626876,
+      "p95": 8.997900602148002,
+      "minimum": 2.8499602079973556,
+      "maximum": 10.308465374997468,
+      "total": 937.8468953440315
+    },
+    "mhe_all": {
+      "mean": 6.32100494047037,
+      "p95": 9.03535818799719,
+      "minimum": 2.8499602079973556,
+      "maximum": 16.624850666994462,
+      "total": 954.471746011026
+    },
+    "mhe_deadlines_met": 0,
+    "mhe_prepare_trace_lower_compile_seconds": {
+      "evaluation": 0.8853460820246255,
+      "value_gradient": 3.3710169999976642,
+      "reference": 3.548728542009485
+    },
+    "mhe_pure_compile_seconds": 3.756935875004274,
+    "mhe_window_host_preparation_seconds": 0.7255299180251313,
+    "optimizer_execution_seconds": 719.2661832079757,
+    "gradient_execution_seconds": 542.4948680071684,
+    "session_wall_seconds": 961.8589944999985,
+    "interrupted_sessions_without_complete_wall_timing": 0,
+    "projected_mean_rate_seconds": 2104.2035102306522,
+    "measured_to_projected_update_ratio": 0.453602392245036,
+    "interpretation": "update latency includes preparation, checked solver and terminal replay; excludes checkpoint I/O, full-history covariance audit and reporting",
+    "hypothetical_last_serial_availability_seconds": 959.471746011026
+  },
+  "temporal_groups": {
+    "straight-command endpoints": {
+      "scans": 145,
+      "baseline": {
+        "position_rmse_native": 7.039426358398407,
+        "heading_rmse_deg": 2.1019666666412697
+      },
+      "mhe": {
+        "position_rmse_native": 23.919695990236306,
+        "heading_rmse_deg": 5.526581854059935
+      }
+    },
+    "turn-command endpoints": {
+      "scans": 6,
+      "baseline": {
+        "position_rmse_native": 7.516582828950914,
+        "heading_rmse_deg": 1.8119464248370827
+      },
+      "mhe": {
+        "position_rmse_native": 19.87342343940002,
+        "heading_rmse_deg": 3.8319926230942443
+      }
+    },
+    "weak selected bearings": {
+      "scans": 27,
+      "baseline": {
+        "position_rmse_native": 6.190498254430776,
+        "heading_rmse_deg": 2.1982062325073937
+      },
+      "mhe": {
+        "position_rmse_native": 10.475633411030843,
+        "heading_rmse_deg": 4.564575769638713
+      }
+    }
+  }
+}

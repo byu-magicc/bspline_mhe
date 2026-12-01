@@ -1,0 +1,30 @@
+{
+  "saved_arrays_verified": true,
+  "fixed_ids_verified": true,
+  "frozen_inputs_unchanged": true,
+  "coefficient_optimizations_executed": 0,
+  "stage2_executed": false,
+  "alternatives_selected_or_frozen": false,
+  "existing_files_preserved": 1235,
+  "tests": {
+    "tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "figures": [
+    "trajectory_deviations.png",
+    "trajectory_deviations.pdf",
+    "normalized_measurement_differences.png",
+    "normalized_measurement_differences.pdf",
+    "local_sensitivity.png",
+    "local_sensitivity.pdf"
+  ],
+  "figure_sets_visually_inspected": 3,
+  "vector_pdfs_validated": 3,
+  "final_source_hashes": {
+    "benchmarks/rectangular_sensitivity.py": "90bbb0e146d71a6e208daf17e7c4eab0d088b53d9e3fa4eae9ced36b701ac0cb",
+    "benchmarks/rectangular_sensitivity_report.py": "d8c539e0f0f83e34fdbbf6ad8e5eaefc728e51638407ba55149e2042eef39e7d",
+    "tests/test_rectangular_sensitivity.py": "e3df27e362d633d2b86c5f17f36f8d78f968d8bac83bf09f0b6b8dda4e08173f"
+  }
+}

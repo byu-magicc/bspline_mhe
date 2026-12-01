@@ -1,0 +1,68 @@
+{
+  "current_platform": "macOS-27.2.1-arm64-arm-64bit",
+  "historical_platform": "macOS-14.7.6-arm64-arm-64bit",
+  "cases": {
+    "constant": {
+      "times": {
+        "equal": true,
+        "max_absolute_difference": 0.0
+      },
+      "truth": {
+        "equal": true,
+        "max_absolute_difference": 0.0
+      },
+      "measurements": {
+        "equal": true,
+        "max_absolute_difference": 0.0
+      },
+      "landmarks_at_times": {
+        "equal": true,
+        "max_absolute_difference": 0.0
+      },
+      "mask": {
+        "equal": true,
+        "max_absolute_difference": 0.0
+      },
+      "measurement_covariance": {
+        "equal": true,
+        "max_absolute_difference": 0.0
+      },
+      "landmark_map": {
+        "equal": true,
+        "max_absolute_difference": 0.0
+      }
+    },
+    "smooth": {
+      "times": {
+        "equal": true,
+        "max_absolute_difference": 0.0
+      },
+      "truth": {
+        "equal": false,
+        "max_absolute_difference": 1.7763568394002505e-15
+      },
+      "measurements": {
+        "equal": false,
+        "max_absolute_difference": 5.329070518200751e-15
+      },
+      "landmarks_at_times": {
+        "equal": true,
+        "max_absolute_difference": 0.0
+      },
+      "mask": {
+        "equal": true,
+        "max_absolute_difference": 0.0
+      },
+      "measurement_covariance": {
+        "equal": true,
+        "max_absolute_difference": 0.0
+      },
+      "landmark_map": {
+        "equal": true,
+        "max_absolute_difference": 0.0
+      }
+    }
+  },
+  "current_repeated_generation_bitwise_equal": true,
+  "interpretation": "Archived constant data reproduce exactly; smooth DOP853 truth and derived measurements differ at floating-point roundoff on a newer macOS math/runtime environment. Existing source/assertion and archived data remain unchanged. The platform change is a plausible cause, not an isolated attribution."
+}

@@ -1,0 +1,8135 @@
+{
+  "scans": [
+    {
+      "time": 0.1,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 2,
+      "corrections": 0,
+      "selected_bearing_separation_deg": 12.90201592335346,
+      "selected_ranges": [
+        122.32645461733965,
+        256.88771944837396
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 0.2,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 14.52230800932366,
+      "selected_ranges": [
+        113.24992743534386,
+        247.06153436484735
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 0.30000000000000004,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 16.461940687673053,
+      "selected_ranges": [
+        104.34621007920782,
+        237.2515632742056
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 0.4,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 18.80565986999245,
+      "selected_ranges": [
+        95.66356703622967,
+        227.45990445231357
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 0.5,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 21.664180396259038,
+      "selected_ranges": [
+        87.26801037137432,
+        217.68902939038563
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 0.6000000000000001,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 25.180574307388362,
+      "selected_ranges": [
+        79.25083184153925,
+        207.94186832009532
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 0.7000000000000001,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 29.53421986684958,
+      "selected_ranges": [
+        71.73900091086136,
+        198.22191995330485
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 0.8,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 34.9348604773769,
+      "selected_ranges": [
+        64.90820743083732,
+        188.53339365590222
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 0.9,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 1,
+      "corrections": 1,
+      "selected_bearing_separation_deg": 71.28749820119931,
+      "selected_ranges": [
+        178.8813955408623,
+        300.1043577453132
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 1.0,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 73.82991915063555,
+      "selected_ranges": [
+        169.2721747173202,
+        294.49688812247626
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 1.1,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 76.54559866701769,
+      "selected_ranges": [
+        159.71345292706067,
+        289.1300712430483
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 1.2000000000000002,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 79.45573879321424,
+      "selected_ranges": [
+        150.21487121285307,
+        284.01754983201175
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 1.3,
+      "geometric_ids": [
+        3,
+        4
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 82.58626458627377,
+      "selected_ranges": [
+        140.7886029269237,
+        279.17329524461826
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 1.4000000000000001,
+      "geometric_ids": [
+        3,
+        4
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 85.96934383815498,
+      "selected_ranges": [
+        131.45020615225522,
+        274.6115050423386
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 1.5,
+      "geometric_ids": [
+        3,
+        4
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 89.64546879402967,
+      "selected_ranges": [
+        122.21982484544475,
+        270.34647858862144
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 1.6,
+      "geometric_ids": [
+        3,
+        4
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 93.666302575182,
+      "selected_ranges": [
+        113.12390318193684,
+        266.3924702795821
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 1.7000000000000002,
+      "geometric_ids": [
+        3,
+        4
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 98.09853403656713,
+      "selected_ranges": [
+        104.19766043770944,
+        262.7635210520656
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 1.8,
+      "geometric_ids": [
+        3,
+        4
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 103.02897193133374,
+      "selected_ranges": [
+        95.48869342269658,
+        259.4732700764051
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 1.9000000000000001,
+      "geometric_ids": [
+        3,
+        4
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 108.57091155750783,
+      "selected_ranges": [
+        87.06223023403041,
+        256.5347499965275
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 2.0,
+      "geometric_ids": [
+        3,
+        4
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 114.87109147039442,
+      "selected_ranges": [
+        79.00871209854822,
+        253.96017063950163
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 2.1,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 1,
+      "corrections": 1,
+      "selected_bearing_separation_deg": 32.55507462498451,
+      "selected_ranges": [
+        245.4430639715053,
+        254.30701770345968
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 2.2,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 33.88706263515536,
+      "selected_ranges": [
+        235.66786329066744,
+        244.91060040459615
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 2.3000000000000003,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 35.328632923451664,
+      "selected_ranges": [
+        225.91408392708001,
+        235.56675328115537
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 2.4000000000000004,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 36.89332869548446,
+      "selected_ranges": [
+        216.18462576620996,
+        226.28198915393796
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 2.5,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 38.59691434088366,
+      "selected_ranges": [
+        206.48292729239736,
+        217.0638902585609
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 2.6,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 40.45782403280488,
+      "selected_ranges": [
+        196.81309412058715,
+        207.92132389692497
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 2.7,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 42.49771553852363,
+      "selected_ranges": [
+        187.18006527382497,
+        198.86470828553095
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 2.8000000000000003,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 44.74215613552882,
+      "selected_ranges": [
+        177.58983041542945,
+        189.90634116022252
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 2.9000000000000004,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 47.22147425027392,
+      "selected_ranges": [
+        168.04971660330492,
+        181.06080664925972
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 3.0,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 49.97181825771468,
+      "selected_ranges": [
+        158.56877094251976,
+        172.34547922007934
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 3.1,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 53.036472288361225,
+      "selected_ranges": [
+        149.15827698843168,
+        163.78114679479884
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 3.2,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 56.46748643000563,
+      "selected_ranges": [
+        139.83245972983113,
+        155.39277760916227
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 3.3000000000000003,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 60.32768193405978,
+      "selected_ranges": [
+        130.60945917442473,
+        147.21045539534916
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 3.4000000000000004,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 64.69308334942667,
+      "selected_ranges": [
+        121.51268982765443,
+        139.27050182398963
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 3.5,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 69.65579270937218,
+      "selected_ranges": [
+        112.57275769822301,
+        131.61678816122145
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 3.6,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 75.32722174705393,
+      "selected_ranges": [
+        103.83018284409054,
+        124.30220031579348
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 3.7,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 81.84136426320407,
+      "selected_ranges": [
+        95.33927388957731,
+        117.39014858836754
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 3.8000000000000003,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 89.35727013622136,
+      "selected_ranges": [
+        87.17360077736676,
+        110.95588735823583
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 3.9000000000000004,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 98.05876611554977,
+      "selected_ranges": [
+        79.43352887257706,
+        105.08721579564609
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 4.0,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 108.14719774464162,
+      "selected_ranges": [
+        72.25595966666225,
+        99.88387752283134
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 4.1000000000000005,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 2,
+      "corrections": 0,
+      "selected_bearing_separation_deg": 4.556552717828725,
+      "selected_ranges": [
+        232.61622806190968,
+        370.9922860948416
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 4.2,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 4.8806450054817825,
+      "selected_ranges": [
+        222.80687009298217,
+        361.04609363538503
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 4.3,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 5.241300100054861,
+      "selected_ranges": [
+        213.0171499489762,
+        351.1041225230359
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 4.4,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 5.644306225111603,
+      "selected_ranges": [
+        203.24990569167528,
+        341.1667422170326
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 4.5,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 6.096649288925922,
+      "selected_ranges": [
+        193.50854114775706,
+        331.2343663201059
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 4.6000000000000005,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 6.606822237135033,
+      "selected_ranges": [
+        183.79717170663477,
+        321.3074593427755
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 4.7,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 7.18523072151718,
+      "selected_ranges": [
+        174.12081667886852,
+        311.3865447439465
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 4.800000000000001,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 7.844730118421513,
+      "selected_ranges": [
+        164.48565608082882,
+        301.4722145361851
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 4.9,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 8.601343310252313,
+      "selected_ranges": [
+        154.89937773965713,
+        291.5651408205141
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 5.0,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 9.475229351118388,
+      "selected_ranges": [
+        145.37165276202072,
+        281.6660897154432
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 5.1000000000000005,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 10.492002838938483,
+      "selected_ranges": [
+        135.91479602553332,
+        271.77593827643227
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 5.2,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 11.6845457987046,
+      "selected_ranges": [
+        126.5446971873528,
+        261.895695176481
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 5.300000000000001,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 13.095511142990395,
+      "selected_ranges": [
+        117.28215272522003,
+        252.026526152133
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 5.4,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 14.780788587368919,
+      "selected_ranges": [
+        108.15479995760555,
+        242.16978553472154
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 5.5,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 16.814275186109832,
+      "selected_ranges": [
+        99.19996313793692,
+        232.3270556170389
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 5.6000000000000005,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 19.294303946694022,
+      "selected_ranges": [
+        90.468885370773,
+        222.5001961985078
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 5.7,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 22.351851581097975,
+      "selected_ranges": [
+        82.03304468990687,
+        212.69140747756904
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 5.800000000000001,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 26.1596669212524,
+      "selected_ranges": [
+        73.99348854713229,
+        202.90331062275777
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 5.9,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 30.938506235459904,
+      "selected_ranges": [
+        66.49411289159691,
+        193.13905201110356
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 6.0,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 36.94929154162219,
+      "selected_ranges": [
+        59.73870243683357,
+        183.4024395140071
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 6.1000000000000005,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        0,
+        7
+      ],
+      "recorded_order": [
+        7,
+        0
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 1,
+      "corrections": 1,
+      "selected_bearing_separation_deg": 71.76168091810334,
+      "selected_ranges": [
+        300.12690674737655,
+        173.69812270761213
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 6.2,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        0,
+        7
+      ],
+      "recorded_order": [
+        7,
+        0
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 74.29522284411964,
+      "selected_ranges": [
+        294.76187187063516,
+        164.031834068096
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 6.300000000000001,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        0,
+        7
+      ],
+      "recorded_order": [
+        7,
+        0
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 77.00000164316245,
+      "selected_ranges": [
+        289.6462856763005,
+        154.41071600461197
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 6.4,
+      "geometric_ids": [
+        0,
+        7
+      ],
+      "selected_ids": [
+        0,
+        7
+      ],
+      "recorded_order": [
+        7,
+        0
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 79.89777810172072,
+      "selected_ranges": [
+        284.79359080836264,
+        144.84377046542343
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 6.5,
+      "geometric_ids": [
+        0,
+        7
+      ],
+      "selected_ids": [
+        0,
+        7
+      ],
+      "recorded_order": [
+        7,
+        0
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 83.0155735633614,
+      "selected_ranges": [
+        280.21744574261623,
+        135.34248623034625
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 6.6000000000000005,
+      "geometric_ids": [
+        0,
+        7
+      ],
+      "selected_ids": [
+        0,
+        7
+      ],
+      "recorded_order": [
+        7,
+        0
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 86.3875061504022,
+      "selected_ranges": [
+        275.9316102016673,
+        125.9217278020583
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 6.7,
+      "geometric_ids": [
+        0,
+        7
+      ],
+      "selected_ids": [
+        0,
+        7
+      ],
+      "recorded_order": [
+        7,
+        0
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 90.05737227396294,
+      "selected_ranges": [
+        271.9498102422026,
+        116.60101544165545
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 6.800000000000001,
+      "geometric_ids": [
+        0,
+        7
+      ],
+      "selected_ids": [
+        0,
+        7
+      ],
+      "recorded_order": [
+        7,
+        0
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 94.08228762841797,
+      "selected_ranges": [
+        268.2855835348476,
+        107.40639868061568
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 6.9,
+      "geometric_ids": [
+        0,
+        7
+      ],
+      "selected_ids": [
+        0,
+        7
+      ],
+      "recorded_order": [
+        7,
+        0
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 98.53780866587354,
+      "selected_ranges": [
+        264.95210645182215,
+        98.37324149170206
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 7.0,
+      "geometric_ids": [
+        0,
+        7
+      ],
+      "selected_ids": [
+        0,
+        7
+      ],
+      "recorded_order": [
+        7,
+        0
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 103.5250321565499,
+      "selected_ranges": [
+        261.9620058400521,
+        89.55041802534971
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 7.1000000000000005,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 1,
+      "corrections": 1,
+      "selected_bearing_separation_deg": 32.16386949076477,
+      "selected_ranges": [
+        253.215602254545,
+        253.3811923149474
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 7.2,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 33.46960770329555,
+      "selected_ranges": [
+        243.5553829864413,
+        243.8100618839375
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 7.300000000000001,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 34.88238876073051,
+      "selected_ranges": [
+        233.92529383727236,
+        234.27753150850478
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 7.4,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 36.41544562609097,
+      "selected_ranges": [
+        224.32921556187367,
+        224.7885123462647
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 7.5,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 38.08418829770464,
+      "selected_ranges": [
+        214.77170747289796,
+        215.34875664716043
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 7.6000000000000005,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 39.90664508869,
+      "selected_ranges": [
+        205.25815792162322,
+        205.9650384308059
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 7.7,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 41.90400724390506,
+      "selected_ranges": [
+        195.79497517072932,
+        196.64538041856642
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 7.800000000000001,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 44.10130271057313,
+      "selected_ranges": [
+        186.38983129135306,
+        187.39934069265993
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 7.9,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 46.528230649129355,
+      "selected_ranges": [
+        177.05197614625996,
+        178.23837677133906
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 8.0,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 49.22019424387969,
+      "selected_ranges": [
+        167.7926446042478,
+        169.17631028031386
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 8.1,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 52.21957421414415,
+      "selected_ranges": [
+        158.62558846073725,
+        160.2299224112436
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 8.200000000000001,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 55.57728613778571,
+      "selected_ranges": [
+        149.5677758431635,
+        151.4197189916753
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 8.3,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 59.35465502894761,
+      "selected_ranges": [
+        140.64031592476104,
+        142.7709139170273
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 8.4,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 63.62560814049192,
+      "selected_ranges": [
+        131.86968604036866,
+        134.31468952145534
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 8.5,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 68.47910800764228,
+      "selected_ranges": [
+        123.28936111920038,
+        126.08979845676264
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 8.6,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 74.02157919730053,
+      "selected_ranges": [
+        114.94196778103324,
+        118.14456528863859
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 8.700000000000001,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 80.37875061124885,
+      "selected_ranges": [
+        106.882095565704,
+        110.53930973182347
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 8.8,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 87.69572906565375,
+      "selected_ranges": [
+        99.1798660117876,
+        103.34911422298133
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 8.9,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 96.1331094643405,
+      "selected_ranges": [
+        91.92522194512841,
+        96.66664167549158
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 9.0,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 105.85547890672994,
+      "selected_ranges": [
+        85.2325303543617,
+        90.60430263448377
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 9.1,
+      "geometric_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 5.401326814668621,
+      "selected_ranges": [
+        220.29916125616137,
+        358.11370420224813
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 9.200000000000001,
+      "geometric_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 5.794234841040328,
+      "selected_ranges": [
+        210.53705825264035,
+        348.17573921350134
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 9.3,
+      "geometric_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 6.233282885281055,
+      "selected_ranges": [
+        200.80037400754995,
+        338.24263602692076
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 9.4,
+      "geometric_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 6.726100762679799,
+      "selected_ranges": [
+        191.0929944348026,
+        328.31483633686395
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 9.5,
+      "geometric_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 7.281966866185893,
+      "selected_ranges": [
+        181.4196241075057,
+        318.3928366640041
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 9.600000000000001,
+      "geometric_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 7.91225126194131,
+      "selected_ranges": [
+        171.7860087826058,
+        308.47719708797547
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 9.700000000000001,
+      "geometric_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 8.631001195674733,
+      "selected_ranges": [
+        162.1992326264584,
+        298.56855169364695
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 9.8,
+      "geometric_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 5,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 9.455721620601354,
+      "selected_ranges": [
+        152.66812009337664,
+        288.6676211339192
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 9.9,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 10.408424535247192,
+      "selected_ranges": [
+        143.20378632634012,
+        278.77522782313923
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 10.0,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 11.517050423337665,
+      "selected_ranges": [
+        133.82040110791934,
+        268.8923144218857
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 10.100000000000001,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 12.817404903199497,
+      "selected_ranges": [
+        124.53626379603514,
+        259.0199664689254
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 10.200000000000001,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 14.355803701629185,
+      "selected_ranges": [
+        115.37533643252596,
+        249.15944027776175
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 10.3,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 16.192671267778696,
+      "selected_ranges": [
+        106.36945807197485,
+        239.3121975693836
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 10.4,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 18.40736110348634,
+      "selected_ranges": [
+        97.56157615053743,
+        229.47994879694338
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 10.5,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 21.104363359438338,
+      "selected_ranges": [
+        89.01048769735546,
+        219.6647077866149
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 10.600000000000001,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 24.420579534693104,
+      "selected_ranges": [
+        80.79776613108335,
+        209.8688612520202
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 10.700000000000001,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 28.53184618636873,
+      "selected_ranges": [
+        73.03764420979878,
+        200.0952580569463
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 10.8,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 33.65305393340336,
+      "selected_ranges": [
+        65.89022953142643,
+        190.34732498309674
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 10.9,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 40.01807326065449,
+      "selected_ranges": [
+        59.57645239062977,
+        180.62921848221063
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 11.0,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 73.1368985251002,
+      "selected_ranges": [
+        170.94602588216,
+        296.2720932750486
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 11.100000000000001,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 75.75258832150418,
+      "selected_ranges": [
+        161.3040354443288,
+        291.04080425764647
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 11.200000000000001,
+      "geometric_ids": [
+        2,
+        3,
+        4
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 3,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 78.54738179403245,
+      "selected_ranges": [
+        151.71110359759356,
+        286.06704095066334
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 11.3,
+      "geometric_ids": [
+        3,
+        4
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 81.54453750528593,
+      "selected_ranges": [
+        142.1771613077743,
+        281.3644609654662
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 11.4,
+      "geometric_ids": [
+        3,
+        4
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 84.77305555447319,
+      "selected_ranges": [
+        132.71492263838743,
+        276.9468789822878
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 11.5,
+      "geometric_ids": [
+        3,
+        4
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 88.26969655024418,
+      "selected_ranges": [
+        123.34089159306569,
+        272.82813943552776
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 11.600000000000001,
+      "geometric_ids": [
+        3,
+        4
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 92.0818134292787,
+      "selected_ranges": [
+        114.0768155136072,
+        269.02196872082396
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 11.700000000000001,
+      "geometric_ids": [
+        3,
+        4
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 96.27132541483236,
+      "selected_ranges": [
+        104.95181596880991,
+        265.5418080458396
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 11.8,
+      "geometric_ids": [
+        3,
+        4
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 100.92025380506861,
+      "selected_ranges": [
+        96.00555781408679,
+        262.4006292670488
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 11.9,
+      "geometric_ids": [
+        3,
+        4
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 106.13825514654674,
+      "selected_ranges": [
+        87.29301391157978,
+        259.61073741128536
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 12.0,
+      "geometric_ids": [
+        3,
+        4
+      ],
+      "selected_ids": [
+        3,
+        4
+      ],
+      "recorded_order": [
+        3,
+        4
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 112.07228776142266,
+      "selected_ranges": [
+        78.89165468381766,
+        257.18356498223653
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 12.100000000000001,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 32.20776276701751,
+      "selected_ranges": [
+        248.74745485464942,
+        256.4699182530099
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 12.200000000000001,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 33.509561967844284,
+      "selected_ranges": [
+        238.9386914791465,
+        247.10642794977207
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 12.3,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 34.9169579823582,
+      "selected_ranges": [
+        229.14820459136905,
+        237.79763762751054
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 12.4,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 36.442791563588024,
+      "selected_ranges": [
+        219.3784415684944,
+        228.55023152612904
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 12.5,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 38.101971285868515,
+      "selected_ranges": [
+        209.63230031120415,
+        219.37197294746505
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 12.600000000000001,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 39.91188293395815,
+      "selected_ranges": [
+        199.91323608238795,
+        210.2719172365132
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 12.700000000000001,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 41.892893015262494,
+      "selected_ranges": [
+        190.22539963352534,
+        201.26067295277957
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 12.8,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 44.068970115613624,
+      "selected_ranges": [
+        180.5738175909131,
+        192.35072279682262
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 12.9,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 46.468453833618575,
+      "selected_ranges": [
+        170.9646305671157,
+        183.55681836359165
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 13.0,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 49.12500826040932,
+      "selected_ranges": [
+        161.40541105438925,
+        174.896465463276
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 13.100000000000001,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 52.078805320984685,
+      "selected_ranges": [
+        151.90559293357927,
+        166.39051918898622
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 13.200000000000001,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 55.37799223233093,
+      "selected_ranges": [
+        142.4770590818187,
+        158.06390928097335
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 13.3,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 59.08050541064587,
+      "selected_ranges": [
+        133.13495569896554,
+        149.94651500858978
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 13.4,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 63.25629695435408,
+      "selected_ranges": [
+        123.89883559008345,
+        142.07420178942593
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 13.5,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 67.99003162842396,
+      "selected_ranges": [
+        114.79428363121083,
+        134.4900139853615
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 13.600000000000001,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 73.38427460532202,
+      "selected_ranges": [
+        105.85525399037274,
+        127.24548161000642
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 13.700000000000001,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 79.56308233676874,
+      "selected_ranges": [
+        97.1274588793745,
+        120.40193135945873
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 13.8,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 86.67563293270365,
+      "selected_ranges": [
+        88.67329382774331,
+        114.0315806447943
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 13.9,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 94.89885142005134,
+      "selected_ranges": [
+        80.57893130271766,
+        108.21802796986589
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 14.0,
+      "geometric_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        4,
+        5
+      ],
+      "recorded_order": [
+        4,
+        5
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 104.43635168053302,
+      "selected_ranges": [
+        72.96421532535328,
+        103.05554670554879
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 14.100000000000001,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 4.756775473399311,
+      "selected_ranges": [
+        235.14830675087603,
+        373.3103168155583
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 14.200000000000001,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 5.073274075769117,
+      "selected_ranges": [
+        225.319910984105,
+        363.3488297450352
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 14.3,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 5.424509767111074,
+      "selected_ranges": [
+        215.50920592638352,
+        353.39070011513905
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 14.4,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 5.81589411280989,
+      "selected_ranges": [
+        205.7187230181151,
+        343.4362203943734
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 14.5,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 6.253946911810625,
+      "selected_ranges": [
+        195.95149383048036,
+        333.48571784600006
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 14.600000000000001,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 6.746580715948814,
+      "selected_ranges": [
+        186.21117796342682,
+        323.53955984201474
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 14.700000000000001,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 7.3034737983914075,
+      "selected_ranges": [
+        176.50223154818778,
+        313.59816017744083
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 14.8,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 7.9365638947818224,
+      "selected_ranges": [
+        166.83013188314823,
+        303.66198661070035
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 14.9,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 8.660708510080893,
+      "selected_ranges": [
+        157.20168071408264,
+        293.73156991569147
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 15.0,
+      "geometric_ids": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 5,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 9.494577199547722,
+      "selected_ranges": [
+        147.62541926049974,
+        283.80751480943775
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 15.100000000000001,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 10.461869840929698,
+      "selected_ranges": [
+        138.11220437901446,
+        273.8905132222288
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 15.200000000000001,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 11.592996415804325,
+      "selected_ranges": [
+        128.67602064036907,
+        263.9813605140415
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 15.3,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 12.92741292198968,
+      "selected_ranges": [
+        119.33514310867072,
+        254.08097542442806
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 15.4,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 14.516888468981564,
+      "selected_ranges": [
+        110.11382914909025,
+        244.19042479108376
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 15.5,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 16.430076399112533,
+      "selected_ranges": [
+        101.04481847080474,
+        234.31095441108772
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 15.600000000000001,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 18.758844787437212,
+      "selected_ranges": [
+        92.17307832081698,
+        224.44402788641352
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 15.700000000000001,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 21.626767109485627,
+      "selected_ranges": [
+        83.56146552361876,
+        214.59137594795598
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 15.8,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 25.199608865663667,
+      "selected_ranges": [
+        75.29928193741691,
+        204.7550596740916
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 15.9,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 29.695554577138683,
+      "selected_ranges": [
+        67.51493493401247,
+        194.93755233813107
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 16.0,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 35.386922946547706,
+      "selected_ranges": [
+        60.393478964897845,
+        185.1418465299478
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 16.1,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        6,
+        7
+      ],
+      "recorded_order": [
+        7,
+        6
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 42.571269161414016,
+      "selected_ranges": [
+        54.196858615100645,
+        175.3715960065312
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 16.2,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        0,
+        7
+      ],
+      "recorded_order": [
+        7,
+        0
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 73.4962806248532,
+      "selected_ranges": [
+        296.8444043328263,
+        165.63130591935735
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 16.3,
+      "geometric_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "selected_ids": [
+        0,
+        7
+      ],
+      "recorded_order": [
+        7,
+        0
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 76.08694519948985,
+      "selected_ranges": [
+        291.87123846514123,
+        155.9265914249351
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 16.400000000000002,
+      "geometric_ids": [
+        0,
+        6,
+        7
+      ],
+      "selected_ids": [
+        0,
+        7
+      ],
+      "recorded_order": [
+        7,
+        0
+      ],
+      "geometric_count": 3,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 78.85286466770754,
+      "selected_ranges": [
+        287.1638301648818,
+        146.26453448886312
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 16.5,
+      "geometric_ids": [
+        0,
+        7
+      ],
+      "selected_ids": [
+        0,
+        7
+      ],
+      "recorded_order": [
+        7,
+        0
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 81.81782889479035,
+      "selected_ranges": [
+        282.7354541406328,
+        136.65418407381026
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 16.6,
+      "geometric_ids": [
+        0,
+        7
+      ],
+      "selected_ids": [
+        0,
+        7
+      ],
+      "recorded_order": [
+        7,
+        0
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 85.0120408568464,
+      "selected_ranges": [
+        278.5994166604783,
+        127.10726945797205
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 16.7,
+      "geometric_ids": [
+        0,
+        7
+      ],
+      "selected_ids": [
+        0,
+        7
+      ],
+      "recorded_order": [
+        7,
+        0
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 88.47457033986394,
+      "selected_ranges": [
+        274.76891973835035,
+        117.63923632239481
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 16.8,
+      "geometric_ids": [
+        0,
+        7
+      ],
+      "selected_ids": [
+        0,
+        7
+      ],
+      "recorded_order": [
+        7,
+        0
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 92.25690114097561,
+      "selected_ranges": [
+        271.25690771805336,
+        108.27078109043896
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 16.900000000000002,
+      "geometric_ids": [
+        0,
+        7
+      ],
+      "selected_ids": [
+        0,
+        7
+      ],
+      "recorded_order": [
+        7,
+        0
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 96.42809556441928,
+      "selected_ranges": [
+        268.0758982676478,
+        99.03016903939489
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 17.0,
+      "geometric_ids": [
+        0,
+        7
+      ],
+      "selected_ids": [
+        0,
+        7
+      ],
+      "recorded_order": [
+        7,
+        0
+      ],
+      "geometric_count": 2,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 101.08232580002078,
+      "selected_ranges": [
+        265.2378009721505,
+        89.95680644204685
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 17.1,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 31.79844671818896,
+      "selected_ranges": [
+        256.5701346782064,
+        255.68653977737176
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 17.2,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 33.07481082014899,
+      "selected_ranges": [
+        246.86731495822175,
+        246.14494556034995
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 17.3,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 34.45458943761201,
+      "selected_ranges": [
+        237.19075853373099,
+        236.64397685862198
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 17.400000000000002,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 35.95041291837194,
+      "selected_ranges": [
+        227.5438164695495,
+        227.18873097597313
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 17.5,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 37.57696407297333,
+      "selected_ranges": [
+        217.93042195429396,
+        217.78516363003467
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 17.6,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 39.35138924639886,
+      "selected_ranges": [
+        208.35521904683165,
+        208.44026961098794
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 17.7,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 41.2938046647284,
+      "selected_ranges": [
+        198.82372607269153,
+        199.16230852301211
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 17.8,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 43.42792174982253,
+      "selected_ranges": [
+        189.3425446236106,
+        189.96108830697975
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 17.900000000000002,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 45.78182049780492,
+      "selected_ranges": [
+        179.91962904755567,
+        180.8483230289621
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 18.0,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 48.38890580440646,
+      "selected_ranges": [
+        170.56463679440697,
+        171.8380862504772
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 18.1,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 51.289086809722725,
+      "selected_ranges": [
+        161.2893876245082,
+        162.94738730461296
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 18.2,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 54.530221673942386,
+      "selected_ranges": [
+        152.10847033013596,
+        154.19690493316057
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 18.3,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 58.1698649472409,
+      "selected_ranges": [
+        143.04005032701207,
+        145.61192046646786
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 18.400000000000002,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 62.27733241319968,
+      "selected_ranges": [
+        134.10695142866746,
+        137.22349946439235
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 18.5,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 66.93604087966044,
+      "selected_ranges": [
+        125.33811119135144,
+        129.06997271182493
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 18.6,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 72.24595465444199,
+      "selected_ranges": [
+        116.77054069896768,
+        121.19875667891009
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 18.7,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 78.32571860249331,
+      "selected_ranges": [
+        108.45195101427802,
+        113.66851445364325
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 18.8,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 85.31358748046486,
+      "selected_ranges": [
+        100.44422184963744,
+        106.55156310129331
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 18.900000000000002,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 93.36544802660538,
+      "selected_ranges": [
+        92.82783695943857,
+        99.93623940742334
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 19.0,
+      "geometric_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_ids": [
+        0,
+        1
+      ],
+      "recorded_order": [
+        0,
+        1
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 102.64697078811392,
+      "selected_ranges": [
+        85.70719090281459,
+        93.92859136303645
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 19.1,
+      "geometric_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 5.609267356623622,
+      "selected_ranges": [
+        222.88429583720503,
+        360.44904383093944
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 19.200000000000003,
+      "geometric_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 5.993339146737644,
+      "selected_ranges": [
+        213.10189843393545,
+        350.4952254760463
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 19.3,
+      "geometric_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 6.421345908174879,
+      "selected_ranges": [
+        203.34266433675998,
+        340.5453344362136
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 19.400000000000002,
+      "geometric_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 6.900439313098697,
+      "selected_ranges": [
+        193.61009675037246,
+        330.59972572277434
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 19.5,
+      "geometric_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 7.439300616360278,
+      "selected_ranges": [
+        183.9084297769713,
+        320.65879821643074
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 19.6,
+      "geometric_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 8.048549461284747,
+      "selected_ranges": [
+        174.24282545947884,
+        310.72300163028353
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 19.700000000000003,
+      "geometric_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 6,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 8.741284058088892,
+      "selected_ranges": [
+        164.61963657283468,
+        300.79284483592266
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 19.8,
+      "geometric_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 5,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 9.533801684032287,
+      "selected_ranges": [
+        155.04676145369163,
+        290.8689058726738
+      ],
+      "weak_geometry": true
+    },
+    {
+      "time": 19.900000000000002,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 10.446568672851562,
+      "selected_ranges": [
+        145.5341294069018,
+        280.95184404846776
+      ],
+      "weak_geometry": false
+    },
+    {
+      "time": 20.0,
+      "geometric_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_ids": [
+        2,
+        3
+      ],
+      "recorded_order": [
+        3,
+        2
+      ],
+      "geometric_count": 4,
+      "observed_count": 2,
+      "births": 0,
+      "corrections": 2,
+      "selected_bearing_separation_deg": 11.505537827483622,
+      "selected_ranges": [
+        136.0943739270123,
+        271.04241465741717
+      ],
+      "weak_geometry": false
+    }
+  ],
+  "windows": [
+    {
+      "end": 5.0,
+      "start": 0.0,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 94,
+      "births": 6,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 5.1000000000000005,
+      "start": 0.10000000000000053,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 5.2,
+      "start": 0.20000000000000018,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 5.300000000000001,
+      "start": 0.3000000000000007,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 5.4,
+      "start": 0.40000000000000036,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 5.5,
+      "start": 0.5,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 5.6000000000000005,
+      "start": 0.6000000000000005,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 5.7,
+      "start": 0.7000000000000002,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 5.800000000000001,
+      "start": 0.8000000000000007,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 5.9,
+      "start": 0.9000000000000004,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 97,
+      "births": 3,
+      "distinct_ids": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 6.0,
+      "start": 1.0,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 97,
+      "births": 3,
+      "distinct_ids": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 6.1000000000000005,
+      "start": 1.1000000000000005,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 6.2,
+      "start": 1.2000000000000002,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 6.300000000000001,
+      "start": 1.3000000000000007,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 6.4,
+      "start": 1.4000000000000004,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 6.5,
+      "start": 1.5,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 6.6000000000000005,
+      "start": 1.6000000000000005,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 6.7,
+      "start": 1.7000000000000002,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 6.800000000000001,
+      "start": 1.8000000000000007,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 6.9,
+      "start": 1.9000000000000004,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 7.0,
+      "start": 2.0,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 7.1000000000000005,
+      "start": 2.1000000000000005,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 7.2,
+      "start": 2.2,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 7.300000000000001,
+      "start": 2.3000000000000007,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 7.4,
+      "start": 2.4000000000000004,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 7.5,
+      "start": 2.5,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 7.6000000000000005,
+      "start": 2.6000000000000005,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 7.7,
+      "start": 2.7,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 7.800000000000001,
+      "start": 2.8000000000000007,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 7.9,
+      "start": 2.9000000000000004,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 8.0,
+      "start": 3.0,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 8.1,
+      "start": 3.0999999999999996,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 8.200000000000001,
+      "start": 3.200000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 8.3,
+      "start": 3.3000000000000007,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 8.4,
+      "start": 3.4000000000000004,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 8.5,
+      "start": 3.5,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 8.6,
+      "start": 3.5999999999999996,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 8.700000000000001,
+      "start": 3.700000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 8.8,
+      "start": 3.8000000000000007,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 8.9,
+      "start": 3.9000000000000004,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 9.0,
+      "start": 4.0,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 96,
+      "births": 4,
+      "distinct_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 9.1,
+      "start": 4.1,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 98,
+      "births": 2,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 9.200000000000001,
+      "start": 4.200000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 98,
+      "births": 2,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 9.3,
+      "start": 4.300000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 98,
+      "births": 2,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 9.4,
+      "start": 4.4,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 98,
+      "births": 2,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 9.5,
+      "start": 4.5,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 98,
+      "births": 2,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 9.600000000000001,
+      "start": 4.600000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 98,
+      "births": 2,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 9.700000000000001,
+      "start": 4.700000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 98,
+      "births": 2,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 9.8,
+      "start": 4.800000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 98,
+      "births": 2,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 9.9,
+      "start": 4.9,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 98,
+      "births": 2,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 9
+    },
+    {
+      "end": 10.0,
+      "start": 5.0,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 98,
+      "births": 2,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 10.100000000000001,
+      "start": 5.100000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 98,
+      "births": 2,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 10.200000000000001,
+      "start": 5.200000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 98,
+      "births": 2,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 10.3,
+      "start": 5.300000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 98,
+      "births": 2,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 10.4,
+      "start": 5.4,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 98,
+      "births": 2,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 10.5,
+      "start": 5.5,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 98,
+      "births": 2,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 10.600000000000001,
+      "start": 5.600000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 98,
+      "births": 2,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 10.700000000000001,
+      "start": 5.700000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 98,
+      "births": 2,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 10.8,
+      "start": 5.800000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 98,
+      "births": 2,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 10.9,
+      "start": 5.9,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 98,
+      "births": 2,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 11.0,
+      "start": 6.0,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 98,
+      "births": 2,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 11.100000000000001,
+      "start": 6.100000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 99,
+      "births": 1,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 11.200000000000001,
+      "start": 6.200000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 99,
+      "births": 1,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 11.3,
+      "start": 6.300000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 99,
+      "births": 1,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 11.4,
+      "start": 6.4,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 99,
+      "births": 1,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 11.5,
+      "start": 6.5,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 99,
+      "births": 1,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 11.600000000000001,
+      "start": 6.600000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 99,
+      "births": 1,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 11.700000000000001,
+      "start": 6.700000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 99,
+      "births": 1,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 11.8,
+      "start": 6.800000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 99,
+      "births": 1,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 11.9,
+      "start": 6.9,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 99,
+      "births": 1,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 12.0,
+      "start": 7.0,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 99,
+      "births": 1,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 12.100000000000001,
+      "start": 7.100000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 12.200000000000001,
+      "start": 7.200000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 12.3,
+      "start": 7.300000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 12.4,
+      "start": 7.4,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 12.5,
+      "start": 7.5,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 12.600000000000001,
+      "start": 7.600000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 12.700000000000001,
+      "start": 7.700000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 12.8,
+      "start": 7.800000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 12.9,
+      "start": 7.9,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 13.0,
+      "start": 8.0,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 13.100000000000001,
+      "start": 8.100000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 13.200000000000001,
+      "start": 8.200000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 13.3,
+      "start": 8.3,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 13.4,
+      "start": 8.4,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 13.5,
+      "start": 8.5,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 13.600000000000001,
+      "start": 8.600000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 13.700000000000001,
+      "start": 8.700000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 13.8,
+      "start": 8.8,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 13.9,
+      "start": 8.9,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 14.0,
+      "start": 9.0,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 14.100000000000001,
+      "start": 9.100000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 14.200000000000001,
+      "start": 9.200000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 14.3,
+      "start": 9.3,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 14.4,
+      "start": 9.4,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 14.5,
+      "start": 9.5,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 14.600000000000001,
+      "start": 9.600000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 14.700000000000001,
+      "start": 9.700000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 14.8,
+      "start": 9.8,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    },
+    {
+      "end": 14.9,
+      "start": 9.9,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 9
+    },
+    {
+      "end": 15.0,
+      "start": 10.0,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 15.100000000000001,
+      "start": 10.100000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 15.200000000000001,
+      "start": 10.200000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 15.3,
+      "start": 10.3,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 15.4,
+      "start": 10.4,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 15.5,
+      "start": 10.5,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 15.600000000000001,
+      "start": 10.600000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 15.700000000000001,
+      "start": 10.700000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 15.8,
+      "start": 10.8,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 15.9,
+      "start": 10.9,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 16.0,
+      "start": 11.0,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 16.1,
+      "start": 11.100000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 16.2,
+      "start": 11.2,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 16.3,
+      "start": 11.3,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 16.400000000000002,
+      "start": 11.400000000000002,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 16.5,
+      "start": 11.5,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 16.6,
+      "start": 11.600000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 16.7,
+      "start": 11.7,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 16.8,
+      "start": 11.8,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 16.900000000000002,
+      "start": 11.900000000000002,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 17.0,
+      "start": 12.0,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 17.1,
+      "start": 12.100000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 17.2,
+      "start": 12.2,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 17.3,
+      "start": 12.3,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 17.400000000000002,
+      "start": 12.400000000000002,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 17.5,
+      "start": 12.5,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 17.6,
+      "start": 12.600000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 17.7,
+      "start": 12.7,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 17.8,
+      "start": 12.8,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 17.900000000000002,
+      "start": 12.900000000000002,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 18.0,
+      "start": 13.0,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 18.1,
+      "start": 13.100000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 18.2,
+      "start": 13.2,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 18.3,
+      "start": 13.3,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 18.400000000000002,
+      "start": 13.400000000000002,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 18.5,
+      "start": 13.5,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 18.6,
+      "start": 13.600000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 18.7,
+      "start": 13.7,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 18.8,
+      "start": 13.8,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 18.900000000000002,
+      "start": 13.900000000000002,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 19.0,
+      "start": 14.0,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 19.1,
+      "start": 14.100000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 19.200000000000003,
+      "start": 14.200000000000003,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 19.3,
+      "start": 14.3,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 19.400000000000002,
+      "start": 14.400000000000002,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 19.5,
+      "start": 14.5,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 19.6,
+      "start": 14.600000000000001,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 19.700000000000003,
+      "start": 14.700000000000003,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 19.8,
+      "start": 14.8,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 10
+    },
+    {
+      "end": 19.900000000000002,
+      "start": 14.900000000000002,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 9
+    },
+    {
+      "end": 20.0,
+      "start": 15.0,
+      "scans": 50,
+      "observations": 100,
+      "corrections": 100,
+      "births": 0,
+      "distinct_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "empty_scans": 0,
+      "weak_scans": 8
+    }
+  ],
+  "scheduled_scans": 200,
+  "full_window_fits": 151,
+  "observed_count_min_max": [
+    2,
+    2
+  ],
+  "geometric_count_min_max": [
+    2,
+    6
+  ],
+  "empty_scans": 0,
+  "total_observations": 400,
+  "births": 8,
+  "corrections": 392,
+  "weak_scans": 36,
+  "weak_definition": "fewer than two selected landmarks, or selected bearing separation <10 degrees; diagnostic, not an observability test",
+  "minimum_window_distinct_ids": 4,
+  "minimum_window_corrections": 94,
+  "maximum_window_empty_scans": 0
+}

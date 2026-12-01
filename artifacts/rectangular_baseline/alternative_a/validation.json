@@ -1,0 +1,34 @@
+{
+  "approved_disturbance_v_omega": [
+    0.45,
+    -0.005
+  ],
+  "all_151_windows_have_measurements": true,
+  "frozen_hashes_verified": true,
+  "existing_files_preserved": 1255,
+  "saved_visibility_and_metrics_verified": true,
+  "estimator_inputs_exclude_truth": true,
+  "tests": {
+    "tests": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "figures": [
+    "trajectory.png",
+    "trajectory.pdf",
+    "visibility.png",
+    "visibility.pdf",
+    "window_coverage.png",
+    "window_coverage.pdf"
+  ],
+  "stage2_executed": false,
+  "coefficient_optimizations_executed": 0,
+  "unresolved_stage2_requirements": [
+    "phase-aware command adapter",
+    "per-window Qc slicing and validation",
+    "causal independent arrivals with full cross-covariances",
+    "boundary and birth accounting regression validation"
+  ],
+  "reporting_source_sha256": "e68dabc6f2123918c7823c2a7485c537162915f17c68ef2673ccc1b09aed3a21"
+}

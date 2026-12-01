@@ -1,0 +1,18 @@
+{
+  "source_revision": "b686ef72c329108f46aae439569952fc9ab0b79c",
+  "environment": {
+    "python": "3.12.6",
+    "numpy": "2.0.2",
+    "jax": "0.4.35",
+    "precision": "float64",
+    "platform": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "source_hashes": {
+    "benchmarks/rectangular_sensitivity.py": "90bbb0e146d71a6e208daf17e7c4eab0d088b53d9e3fa4eae9ced36b701ac0cb",
+    "benchmarks/rectangular_sensitivity_report.py": "d9c2cfc4cf3304da5082317ff85c1fbc54186667cc875f6bab1175fe6bac9973"
+  },
+  "illustrative_alternatives_only": true,
+  "alternatives_selected_or_frozen": false,
+  "stage2_executed": false,
+  "coefficient_optimizations_executed": 0
+}

@@ -1,0 +1,161 @@
+{
+  "window_length_seconds": 5.0,
+  "integration_step_seconds": 0.025,
+  "measurement_interval_seconds": 0.1,
+  "degree": 3,
+  "segments": 4,
+  "coefficients_per_channel": 7,
+  "command_v_omega": [
+    1.0,
+    0.2
+  ],
+  "true_disturbance_v_omega": [
+    0.15,
+    -0.05
+  ],
+  "seed": 7,
+  "initial_pose": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "arrival_covariance": [
+    [
+      0.0025000000000000005,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0025000000000000005,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0012184696791468343
+    ]
+  ],
+  "measurement_covariance": [
+    [
+      0.0025000000000000005,
+      0.0
+    ],
+    [
+      0.0,
+      0.00030461741978670857
+    ]
+  ],
+  "continuous_input_noise_spectral_density_Qc": [
+    [
+      0.01,
+      0.0
+    ],
+    [
+      0.0,
+      0.0025
+    ]
+  ],
+  "landmark_coordinates": [
+    [
+      0.43958761600008844,
+      1.8164922670750498
+    ],
+    [
+      0.7093345621819609,
+      -1.7733874781288974
+    ],
+    [
+      2.1487988373048124,
+      2.207688618114423
+    ],
+    [
+      3.467379942014584,
+      -1.1421388207699086
+    ],
+    [
+      3.6660642581358402,
+      3.0865192200229785
+    ],
+    [
+      5.915694598355559,
+      0.2759741959461697
+    ],
+    [
+      4.855851077247911,
+      4.37448075251053
+    ],
+    [
+      7.835577874650038,
+      2.354275759732901
+    ],
+    [
+      5.6118791815737845,
+      5.956523447752961
+    ],
+    [
+      9.055532315721333,
+      4.907117381601369
+    ],
+    [
+      5.866614832195645,
+      7.691328143504837
+    ],
+    [
+      9.466583024679336,
+      7.706461322473714
+    ],
+    [
+      5.597303252110203,
+      9.423929902978834
+    ],
+    [
+      9.0320120659051,
+      10.5022505252613
+    ]
+  ],
+  "covariance_tolerance": 1e-10,
+  "observation_policy": "true-pose forward-sensor gating on every positive 0.1 s scan",
+  "jax_enable_x64": true,
+  "initialization_seconds": 0.0,
+  "total_duration_seconds": 8.75,
+  "capacity": 16,
+  "disturbance_kind": "constant",
+  "optimization_observations": "t-L < observation_time <= t",
+  "initial_coefficient_vector": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "coefficient_bounds": [
+    -0.5,
+    0.5
+  ],
+  "sensor": {
+    "scenario": "forward",
+    "range_min": 0.2,
+    "range_max": 6.0,
+    "field_of_view_rad": 3.141592653589793,
+    "translation_xy": [
+      0.0,
+      0.0
+    ],
+    "yaw_rad": 0.0
+  },
+  "disturbance_start_seconds": 0.0,
+  "arrival_policy": "independent zero-disturbance forward EKF posterior at t-L",
+  "optimization_schedule": "every scheduled scan with a full horizon",
+  "initialization": "first window zero; thereafter integral projection then clipping",
+  "association": "known IDs; no landmark truth in estimation"
+}

@@ -1,0 +1,13 @@
+{
+  "source_revision": "b686ef72c329108f46aae439569952fc9ab0b79c",
+  "source_configuration": "artifacts/window_policies/constant/configuration.json",
+  "source_configuration_sha256": "a31a0efdf723b5d5e4b9a06b91117807f0196f982ba8f051c84d85fa9f4aa179",
+  "frozen_before_either_estimator": true,
+  "hashes": {
+    "layout.json": "4763d0c9aee18f254b75808ddf63e1132232d09d71db1f48b43c0c3826421d95",
+    "configuration.json": "e9b3ad828815b0a0d5539f1f65c5305142af63668c5fdd7fb58e341a19f76f86",
+    "dataset.npz": "eb8901a3e1b4eddf3661ec1c88edbb04bae86cbb42ae0ef2ad67456a10331a9f",
+    "visibility.json": "41105d26f0cb81b080477ce4806806eaf9c73e2f8347f1032f1e516268fd96da",
+    "truth_validation.json": "4dc6b22c9b5cf2f16383af8d8f02d7320872d75078cec6e502da02d411875e66"
+  }
+}

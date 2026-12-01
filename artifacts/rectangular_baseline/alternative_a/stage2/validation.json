@@ -1,0 +1,41 @@
+{
+  "frozen_inputs_verified": true,
+  "checkpoint_hashes_verified": true,
+  "terminal_state_indexing_verified": true,
+  "current_endpoint_stencil_verified": true,
+  "all_covariances_valid": true,
+  "fixed_id_and_birth_accounting_verified": true,
+  "initial_guesses_and_solver_settings_verified": true,
+  "preoptimization_tests": {
+    "tests": 51,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "postvalidation_tests": {
+    "tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "unchanged_prior_files": 1274,
+  "authorized_adapter_changes": [
+    "estimation/moving_horizon.py",
+    "estimation/slam.py",
+    "estimation/slam_window_objective.py",
+    "tests/test_prepared_slam.py"
+  ],
+  "reporter_sha256": "a282ed208984fa34b5306707fb69d7c4e3b112e964d9d94f333601d422cfc392",
+  "plots": [
+    "trajectory_map.png",
+    "trajectory_map.pdf",
+    "pose_errors.png",
+    "pose_errors.pdf",
+    "current_disturbances.png",
+    "current_disturbances.pdf",
+    "observation_accounting.png",
+    "observation_accounting.pdf",
+    "metrics_table.png",
+    "metrics_table.pdf"
+  ]
+}

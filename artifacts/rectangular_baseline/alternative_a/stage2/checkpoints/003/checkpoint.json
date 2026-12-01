@@ -1,0 +1,195 @@
+{
+  "index": 3,
+  "time": 5.300000000000001,
+  "start": 0.30000000000000004,
+  "completed": true,
+  "identity": {
+    "input_sha256": {
+      "artifacts/rectangular_baseline/alternative_a/configuration.json": "6a3196a7161c76e5787412a98f154f0e1d51137d8ceba2c3e1a22300e1f095d8",
+      "artifacts/rectangular_baseline/alternative_a/dataset.npz": "0b6de14684439510e18c9eddf0aa4e293f41ac83d2c5e97823ae594399822721",
+      "artifacts/rectangular_baseline/alternative_a/estimator_inputs.npz": "a8a98443093f1098e01e7dd5306cbd9f025beb7eddff8ad5c9b3cf35c79819fb",
+      "artifacts/rectangular_baseline/alternative_a/visibility.json": "a2ca2d1ec4d7be542202ce10f504bc9225bcfc5ff626347bc29caa0bf0f95eb7",
+      "artifacts/rectangular_baseline/alternative_a/trajectory_metrics.json": "c8912a4294bc82c26a0b16bb7d728c86b251cae53fcba02ead9a6bee8ca095d7",
+      "artifacts/rectangular_baseline/alternative_a/runtime_projection.json": "5172d33571b236912c6ca270295f7627008e33d47943f17b7c9d662684af0de0",
+      "artifacts/rectangular_baseline/alternative_a/reproducibility.json": "e9358e63c8e825ca5a32eae60bef094110db9ca4d7ceb10601f6edf5af86a869"
+    },
+    "source_sha256": {
+      "/Users/curtisevans/magicc/bspline_mhe/benchmarks/rectangular_stage2_validation.py": "d2bd4d8d4db69449b5bcb98e1b2a60961b078723f905d4179569f2fa79d98b22",
+      "estimation/__init__.py": "3e4c45e6f4a0a0bd6f254101c2ba81c4b502511207ebb3d96a9e390a5c9d6dd5",
+      "estimation/coefficient_optimization.py": "4bbf6482f46df1495e139255da81195be3a2251d2dd8afdebc8db23c48f6a163",
+      "estimation/fixed_window_objective.py": "0034031a436d113501f1b14b3e25eb72ec5979e4bc64820d9cbdf4e6d906d153",
+      "estimation/known_landmark_ekf.py": "5d1775ab9867bf89a6e0cf5858b74f4f3ebfe52b74b41eea4989a16b4c054f19",
+      "estimation/moving_horizon.py": "c16108c679ed4da21485c5d62be828e732338875ec3c409240785dfd284a609f",
+      "estimation/prepared_slam.py": "09a1eaf5dcbde1400a96ed0f3e0d8f36230b82d88c227b8e2c3181642732cbfd",
+      "estimation/propagation.py": "5c08383e12f30f0fa7a6770610677c429f78f33f330ea0d3f69a9cb090d08570",
+      "estimation/slam.py": "755f8b8ea456fb982b270221e3fcac98a88c681ba05a605a2f298246a6da7733",
+      "estimation/slam_window_objective.py": "3ea7837289616351c1a75a0609d799c7b8e83d420ed86d378602567a737d4c9c",
+      "estimation/window_policies.py": "7233d58e7186145d99b7243646dbce40860e61eb46825a48027243d7b4bf29a7",
+      "models/__init__.py": "ced2d998add0f957329d36d8276fc52d3c4d19b7dd0cf8f4530dd6ff470938c4",
+      "models/range_bearing.py": "12dd305de44f11eb220db20dd1070db20117dfe4c3ce93c00d4dfcb92b14e4d6",
+      "models/slam.py": "d6cb521b062ccee17ce9b8b108841480459672242019ee26492e001597d8056f",
+      "models/unicycle.py": "4d5dde951b9ded1dc1cb73b502f71d74ba1c67964c079d0786452529044a4b39",
+      "splines/__init__.py": "7dab4caa1e45df146037c2c8c5a9b49be8a2e02f2aa8a324bea6328551a0f55c",
+      "splines/uniform_basis.py": "d5719047549f8dea2de9b31627011d2692d6f6d54fa69829882bcb1a48f0058b",
+      "splines/warm_start.py": "b055f2dbffe3d39b26f470690077e3ac47b77fd47bace165ac37ce7ae5776f8f",
+      "tests/test_prepared_slam.py": "35e2b313aedcc6bc7d8afed040bb3e7343c27cb40109ca2be3dcd5a8c7e5b796",
+      "tests/test_rectangular_stage2.py": "356b943b0b17111f1ffc382ab145181b14aca1cea193a4b0a7266736a1c7ae3c",
+      "benchmarks/rectangular_stage2.py": "c7dcfdaa705efb5950dda8d44c7a8f48e29b4a6a2299e10e4a2f98b0fd3cf15d",
+      "benchmarks/milestone4c.py": "1b0f08c6bb2c4a8c20228ad71b5124a83ba6c7b11df1a69d2e5794d1b19abe20",
+      "benchmarks/window_policy_comparison.py": "b5454d365a0a6aa8bf372f81ec38dec124e4ae4b7600444d1502a2164f159a0b"
+    },
+    "source_revision": "b686ef72c329108f46aae439569952fc9ab0b79c",
+    "policy": "one projected-start full-window fit at every scan from 5.0 through 20.0 seconds",
+    "optimizer_options": {
+      "ftol": 1e-12,
+      "gtol": 1e-06,
+      "maxiter": 500,
+      "maxfun": 2000,
+      "maxls": 40,
+      "maxcor": 10
+    },
+    "bounds": [
+      [
+        -0.5,
+        0.5
+      ],
+      [
+        -0.5,
+        0.5
+      ],
+      [
+        -0.5,
+        0.5
+      ],
+      [
+        -0.5,
+        0.5
+      ],
+      [
+        -0.5,
+        0.5
+      ],
+      [
+        -0.5,
+        0.5
+      ],
+      [
+        -0.5,
+        0.5
+      ],
+      [
+        -0.5,
+        0.5
+      ],
+      [
+        -0.5,
+        0.5
+      ],
+      [
+        -0.5,
+        0.5
+      ],
+      [
+        -0.5,
+        0.5
+      ],
+      [
+        -0.5,
+        0.5
+      ],
+      [
+        -0.5,
+        0.5
+      ],
+      [
+        -0.5,
+        0.5
+      ]
+    ],
+    "arrival_policy": "independent zero-disturbance forward EKF posterior through t-L"
+  },
+  "coefficients": [
+    -0.5,
+    -0.5,
+    -0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.02934041436429112,
+    0.01243471601375023,
+    0.133217410198186,
+    -0.5,
+    0.4947984276509018,
+    -0.5
+  ],
+  "current_disturbance": [
+    0.49999999999999994,
+    0.1631989517672679
+  ],
+  "objective": 150.6297270525137,
+  "success": true,
+  "status": "converged",
+  "projected_gradient_inf": 6.37146196001985e-07,
+  "projected_gradient_converged": true,
+  "iterations": 43,
+  "function_evaluations": 46,
+  "gradient_evaluations": 46,
+  "clipping": {
+    "raw_projection": [
+      -0.2531435310375102,
+      -0.5688245849898346,
+      -0.4231552225528085,
+      0.5428753746928172,
+      0.4781830677380129,
+      0.5178151043200625,
+      -0.8882883123113176,
+      0.6368580807922748,
+      0.006759489404766839,
+      0.009087011081867491,
+      0.14642118168140167,
+      -0.5178241467382998,
+      0.5688004170221912,
+      -0.011497312543868099
+    ],
+    "feasible_initial": [
+      -0.2531435310375102,
+      -0.5,
+      -0.4231552225528085,
+      0.5,
+      0.4781830677380129,
+      0.5,
+      -0.5,
+      0.5,
+      0.006759489404766839,
+      0.009087011081867491,
+      0.14642118168140167,
+      -0.5,
+      0.5,
+      -0.011497312543868099
+    ],
+    "clipped_count": 7,
+    "clipping_max_absolute": 0.38828831231131755,
+    "clipping_l1": 0.7412860208667976,
+    "first_window_zero": false
+  },
+  "preparation_seconds": 0.00328266600263305,
+  "terminal_replay_seconds": 0.024623874996905215,
+  "total_update_seconds": 5.889789207998547,
+  "covariance": {
+    "minimum_active_subspace_eigenvalue": 0.00016256477270818435,
+    "maximum_covariance_asymmetry": 2.8421709430404007e-13,
+    "maximum_inactive_storage": 0.0
+  },
+  "supplied_observations": 100,
+  "consumed_observations": 100,
+  "births": 4,
+  "corrections": 96,
+  "terminal_births": 0,
+  "terminal_corrections": 2,
+  "hashes": {
+    "fit.json": "7a943e4d696ae52cf3c3dd38f546ab57962cf22f96b6418efa253c34a6786137",
+    "replay.npz": "3ea40d4c678cca6c841a6d1fbb83409e5d123d8af8f0aa80b7fc18f45ec51176"
+  }
+}

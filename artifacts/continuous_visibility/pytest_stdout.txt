@@ -1,0 +1,45 @@
+........................................F............                    [100%]
+=================================== FAILURES ===================================
+_____ test_recorded_visibility_precedes_noise_and_regression_is_preserved ______
+
+    def test_recorded_visibility_precedes_noise_and_regression_is_preserved():
+        for kind in ('constant','smooth'):
+            cfg=configuration(kind)
+            old,_=simulate_slam_window(cfg)
+            with np.load(f'artifacts/milestone4c/dataset_{kind}.npz') as saved:
+>               for key,value in old._asdict().items():np.testing.assert_array_equal(value,saved[key])
+
+tests/test_slam_visibility.py:55: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../../.pyvenv/default/lib/python3.12/site-packages/numpy/_utils/__init__.py:85: in wrapper
+    return fun(*args, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = (<built-in function eq>, array([[0.00000000e+00, 0.00000000e+00, 0.00000000e+00],
+       [2.49998958e-02, 6.24998698e-...0],
+       [5.02176544e+00, 4.08449112e+00, 1.39375021e+00],
+       [5.02608133e+00, 4.10905593e+00, 1.40000000e+00]]))
+kwds = {'err_msg': '', 'header': 'Arrays are not equal', 'strict': False, 'verbose': True}
+
+    @wraps(func)
+    def inner(*args, **kwds):
+        with self._recreate_cm():
+>           return func(*args, **kwds)
+E           AssertionError: 
+E           Arrays are not equal
+E           
+E           Mismatched elements: 327 / 843 (38.8%)
+E           Max absolute difference among violations: 1.77635684e-15
+E           Max relative difference among violations: 4.14708555e-16
+E            ACTUAL: array([[0.000000e+00, 0.000000e+00, 0.000000e+00],
+E                  [2.499990e-02, 6.249987e-05, 5.000000e-03],
+E                  [4.999917e-02, 2.499979e-04, 1.000000e-02],...
+E            DESIRED: array([[0.000000e+00, 0.000000e+00, 0.000000e+00],
+E                  [2.499990e-02, 6.249987e-05, 5.000000e-03],
+E                  [4.999917e-02, 2.499979e-04, 1.000000e-02],...
+
+/opt/homebrew/Cellar/python@3.12/3.12.6/Frameworks/Python.framework/Versions/3.12/lib/python3.12/contextlib.py:81: AssertionError
+- generated xml file: /Users/curtisevans/magicc/bspline_mhe/artifacts/continuous_visibility/pytest.xml -
+=========================== short test summary info ============================
+FAILED tests/test_slam_visibility.py::test_recorded_visibility_precedes_noise_and_regression_is_preserved
+1 failed, 52 passed in 124.92s (0:02:04)

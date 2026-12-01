@@ -1,0 +1,12 @@
+{
+  "maximum_position_departure": 18.08939083428989,
+  "final_position_departure": 11.627421440997075,
+  "maximum_heading_departure_rad": 0.10000000000006537,
+  "final_heading_departure_rad": -0.10000000000006537,
+  "rk4_vs_exact_max_abs_pose_error": [
+    1.946362090166076e-06,
+    3.8721983628420276e-06,
+    1.7763568394002505e-15
+  ],
+  "nominal_reference_preserved": true
+}

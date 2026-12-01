@@ -1,0 +1,1175 @@
+{
+  "size": 1,
+  "maxsize": 16,
+  "hits": 603,
+  "misses": 1,
+  "evictions": 0,
+  "programs": {
+    "evaluation": {
+      "traces": 1,
+      "compilations": 1
+    },
+    "value_gradient": {
+      "traces": 1,
+      "compilations": 1
+    },
+    "reference": {
+      "traces": 1,
+      "compilations": 1
+    }
+  },
+  "events": [
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00010945899703074247
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.683300307486206e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.791700095869601e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.316699288319796e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00010000000474974513
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.683399260509759e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.762498767580837e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.600000339560211e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.0001018330076476559
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.545800715684891e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.779099592473358e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.616700117476285e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00010454100265633315
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.783400021959096e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.7999990531243384e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.395800589118153e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00012312500621192157
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00010904199734795839
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.87080028001219e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.475000842940062e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.954199776984751e-05
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.508298974949867e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.720800254493952e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.0001720420113997534
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00010295800166204572
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.575000588782132e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.6832999689504504e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00011279199679847807
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00010016700252890587
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.641598884016275e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.579099524766207e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.604101069271564e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00018583300698082894
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 7.962500967551023e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.570800906047225e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.587500244379044e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00010187500447500497
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.554200081154704e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.7375000324100256e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.40000027185306e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.854200470726937e-05
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.483300239779055e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.575000250246376e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.454200335312635e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00011012500908691436
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.816600216552615e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.8124991483055055e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.295799827668816e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.862500883173198e-05
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.53750030323863e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.670799873769283e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.483400208409876e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00010091699368786067
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.716699863318354e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.8958990848623216e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.645801037549973e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.0001052919978974387
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.683400715701282e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.9958998463116586e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.724999836180359e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00010099999781232327
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.483400647994131e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.758300540037453e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00010124999971594661
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00010299999848939478
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.712500180583447e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.6500008213333786e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.56659932853654e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.945800411514938e-05
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.554200081154704e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.616700218524784e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.691700688563287e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.941599273588508e-05
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.458400457631797e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.662500916514546e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00011750000703614205
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00010516699694562703
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.70000008540228e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.874999624211341e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.0010234579967800528
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00023912498727440834
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 7.249999907799065e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.979099660180509e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.0006026250048307702
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00027816600049845874
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 7.675000233575702e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 8.337500912602991e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.0003572080022422597
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00015537500439677387
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 8.362501102965325e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 7.39170063752681e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.0001102920068660751
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00011625001206994057
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 7.199999527074397e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.208299600984901e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.962500189431012e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00012695800978690386
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.641699292231351e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.7832992752082646e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.479200525674969e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00010433299758005887
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.683399260509759e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.83749933866784e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.737499931361526e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00015249999705702066
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 7.662500138394535e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.212499283719808e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.629198757465929e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00010291699436493218
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.691599264740944e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.766700244043022e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.437500557396561e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.0001025420060614124
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.53750030323863e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.60000044060871e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00016554199100937694
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00010054199083242565
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.595900049433112e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.808299465570599e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.529100498184562e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.987500379793346e-05
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.608400144614279e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.716699524782598e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.533300180919468e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 0.00010766700142994523
+    },
+    {
+      "kind": "value_gradient",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 6.637501064687967e-05
+    },
+    {
+      "kind": "reference",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 5.708298704121262e-05
+    },
+    {
+      "kind": "evaluation",
+      "cache_hit": true,
+      "program_reused": true,
+      "trace_seconds": 0.0,
+      "lower_seconds": 0.0,
+      "compile_seconds": 0.0,
+      "total_seconds": 9.629200212657452e-05
+    }
+  ]
+}

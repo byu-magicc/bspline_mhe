@@ -1,0 +1,116 @@
+{
+  "seed": 7,
+  "steps": 200,
+  "initial_pose": [
+    180,
+    50,
+    0
+  ],
+  "initial_covariance": [
+    [
+      0.001,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.001,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.001
+    ]
+  ],
+  "alphas": [
+    0.0025000000000000005,
+    1e-06,
+    0.0025000000000000005,
+    0.0001
+  ],
+  "betas": [
+    10,
+    0.17453292519943295
+  ],
+  "delta_t": 0.1,
+  "max_observations": 2,
+  "selection": "fov",
+  "fov": 3.141592653589793,
+  "stage": 1,
+  "units": "original undeclared native length units; seconds; radians",
+  "total_duration_seconds": 20.0,
+  "integration_step_seconds": 0.025,
+  "measurement_interval_seconds": 0.1,
+  "degree": 3,
+  "segments": 4,
+  "window_length_seconds": 5.0,
+  "capacity": 16,
+  "coefficient_bounds": [
+    -0.5,
+    0.5
+  ],
+  "disturbance_v_omega": [
+    0.25,
+    -0.002
+  ],
+  "disturbance_reason": "0.25 native length units/s and -0.002 rad/s; -2.29 degrees accumulated in 20 s",
+  "phase_duration_fractions": [
+    0.25,
+    0.5,
+    0.25
+  ],
+  "landmark_coordinates": [
+    [
+      21.0,
+      0.0
+    ],
+    [
+      161.33333333333334,
+      0.0
+    ],
+    [
+      301.6666666666667,
+      0.0
+    ],
+    [
+      442.0,
+      0.0
+    ],
+    [
+      442.0,
+      296.0
+    ],
+    [
+      301.6666666666667,
+      296.0
+    ],
+    [
+      161.33333333333334,
+      296.0
+    ],
+    [
+      21.0,
+      296.0
+    ]
+  ],
+  "sensor": {
+    "range_min": 0.0,
+    "range_max": null,
+    "field_of_view_rad": 3.141592653589793,
+    "translation_xy": [
+      0.0,
+      0.0
+    ],
+    "yaw_rad": 0.0,
+    "max_observations": 2,
+    "ordering": "original generator.markersInFov: absolute bearing after distance sorting",
+    "occlusion": false,
+    "probabilistic_missed_detections": false
+  },
+  "truth_process_noise": "none; deterministic commanded inputs plus constant disturbance",
+  "estimator_process_noise": "original independent RTR increment variances mapped to phase-specific Qc",
+  "measurement_noise": "original beta standard deviations; seeded full-eight-slot Gaussian draws before selection",
+  "duration_evidence": "both preserved Task 1 GIFs have 200 frames; exact PNG run length is not encoded; write-up also documents 500-step runs",
+  "approval": "Stage 1 only; Stage 2 requires explicit user approval"
+}

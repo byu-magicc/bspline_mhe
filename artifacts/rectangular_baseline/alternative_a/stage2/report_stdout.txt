@@ -1,0 +1,25 @@
+{
+  "report": "artifacts/rectangular_baseline/alternative_a/stage2/report.md",
+  "fits": 151,
+  "baseline": {
+    "position_rmse_native": 7.059001582952704,
+    "heading_rmse_rad": 0.036498502918543216,
+    "heading_rmse_deg": 2.0912101757784436,
+    "matched_landmark_rmse_native": 9.446690022184217,
+    "final_landmark_rmse_native": 6.4226767982440425,
+    "current_linear_disturbance_rmse": 0.4500000000000001,
+    "current_angular_disturbance_rmse": 0.005000000000000001
+  },
+  "mhe": {
+    "position_rmse_native": 23.77206008085887,
+    "heading_rmse_rad": 0.09545682681162632,
+    "heading_rmse_deg": 5.4692733020174265,
+    "matched_landmark_rmse_native": 21.86972596189816,
+    "final_landmark_rmse_native": 6.523957130421709,
+    "current_linear_disturbance_rmse": 0.5890022720063002,
+    "current_angular_disturbance_rmse": 0.15710386185818873
+  },
+  "scipy_success": 151,
+  "projected_gradient_converged": 25,
+  "measured_mhe_minutes": 15.9078624335171
+}

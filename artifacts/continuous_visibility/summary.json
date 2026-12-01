@@ -1,0 +1,209 @@
+{
+  "metrics": {
+    "baseline": {
+      "position_rmse_m": 0.2058902590880541,
+      "heading_rmse_rad": 0.024651700686769966,
+      "matched_landmark_rmse_m": 0.19956998061470338,
+      "current_disturbance_rmse_v_omega": [
+        0.14999999999999997,
+        0.05000000000000002
+      ]
+    },
+    "mhe": {
+      "position_rmse_m": 0.3087538152854701,
+      "heading_rmse_rad": 0.03737839991176727,
+      "matched_landmark_rmse_m": 0.296646108037044,
+      "current_disturbance_rmse_v_omega": [
+        0.061413094576823306,
+        0.037523296333107685
+      ]
+    },
+    "matched_map": {
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "count_min_max": [
+        11,
+        14
+      ],
+      "denominator": "all 14 layout IDs at each scan",
+      "coverage": 0.8928571428571429,
+      "paired_landmark_time_count": 475
+    }
+  },
+  "runtime": {
+    "first_mhe_update_seconds": 21.233236082000076,
+    "subsequent_mhe_updates_seconds": {
+      "mean": 13.886468494324347,
+      "p95": 20.10535830080334,
+      "total": 513.7993342900008
+    },
+    "all_mhe_updates_seconds": {
+      "mean": 14.079804483473708,
+      "p95": 21.258214144698286,
+      "total": 535.0325703720009
+    },
+    "explicit_program_preparation_seconds": {
+      "trace_seconds": 2.6405486250005197,
+      "lower_seconds": 1.3051886670145905,
+      "compile_seconds": 3.722299832981662
+    },
+    "optimizer_iteration_phase_seconds": {
+      "mean": 11.509279924421495,
+      "p95": 17.713315718751982,
+      "total": 437.3526371280168
+    },
+    "gradient_pair_seconds": {
+      "mean": 0.1184390618131801,
+      "p95": 0.12554245800129138,
+      "total": 318.7195153392677
+    },
+    "scan_deadlines_met": 0,
+    "maximum_serial_solver_lag_seconds": 531.3325703720009,
+    "baseline": {
+      "explicit_compile_seconds": 0.5059033329889644,
+      "all_scan_seconds": {
+        "mean": 0.0004268558050275663,
+        "p95": 0.0004495579967624508,
+        "total": 0.037136455037398264
+      },
+      "reported_scan_seconds": {
+        "mean": 0.0004208640009317988,
+        "p95": 0.0004334775563620496,
+        "total": 0.015992832035408355
+      },
+      "matches_saved_forward": true
+    },
+    "forward_history_seconds_including_compile": 0.8258319169981405
+  },
+  "optimizer": {
+    "success": 38,
+    "fits": 38,
+    "iterations_total": 2433,
+    "calls_total": 2691,
+    "gtol_met": 0,
+    "invalid_trials": 0,
+    "clipped_starts": 35,
+    "termination_reasons": [
+      "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+    ]
+  },
+  "association": {
+    "policy": "known IDs, fixed within every optimization",
+    "correctness": 1.0,
+    "supplied": 198,
+    "corrections": 195,
+    "births": 3,
+    "correction_coverage": 0.9848484848484849,
+    "consumed_fraction": 1.0,
+    "incorrect": 0,
+    "rejected": 0
+  },
+  "visibility": {
+    "passed": true,
+    "checks": {
+      "capacity": true,
+      "distinct_coordinates": true,
+      "minimum_visibility": true,
+      "bearing_span": true,
+      "separated_triple": true,
+      "repeated_comparison_observations": true,
+      "static_map": true
+    },
+    "scheduled_scan_count": 87,
+    "empty_scans": 0,
+    "visible_count_min_max": [
+      4,
+      6
+    ],
+    "bearing_span_deg_min_max": [
+      79.04542588978595,
+      180.0
+    ],
+    "best_triple_gap_deg_min": 25.57555398166791,
+    "landmark_range_m_min_max": [
+      1.7999999999999978,
+      5.932101251800289
+    ],
+    "minimum_repeated_ids_comparison": 4,
+    "thresholds": {
+      "visible": 3,
+      "bearing_span_deg": 60.0,
+      "best_triple_gap_deg": 20.0
+    }
+  },
+  "validation": {
+    "passed": true,
+    "matched_landmark_time_count": 475,
+    "terminal_only": true,
+    "physical_times_verified": true,
+    "independent_metric_recomputation": true,
+    "current_input_endpoint_verified": true,
+    "births_and_corrections_verified": true
+  },
+  "tests": {
+    "tests": 54,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "known_legacy_failure": "test_recorded_visibility_precedes_noise_and_regression_is_preserved",
+    "diagnosis": "legacy_regeneration_diagnostic.json",
+    "final_focused_tests": {
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "figures": [
+    "trajectory_map.png",
+    "trajectory_map.pdf",
+    "pose_errors.png",
+    "pose_errors.pdf",
+    "current_disturbances.png",
+    "current_disturbances.pdf",
+    "visibility_corrections.png",
+    "visibility_corrections.pdf",
+    "metrics_table.png",
+    "metrics_table.pdf"
+  ],
+  "protected_files_unchanged": 1094,
+  "reporting_source_sha256": "8cc0dce5b015fdb1cbb134e842286f4688ba64e38bdadd9b0cdf9729f55528a5"
+}

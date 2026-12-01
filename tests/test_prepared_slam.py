@@ -36,8 +36,18 @@ def test_numerical_body_was_extracted_without_equation_changes(old):
     current=ast.parse(inspect.getsource(evaluate_slam_window)).body[0]
     # Shared body adds only its docstring, runtime-data unpack and dimension.
     for node in ast.walk(current):
+        # The rectangular adapter selects an interval Qc and validates every
+        # intensity using the same checks. Normalize only these exact calls;
+        # all propagation, correction and objective arithmetic stays pinned.
+        if isinstance(node,ast.Call) and isinstance(node.func,ast.Name) and node.func.id=='_intensity_flags':
+            assert ast.unparse(node)=='_intensity_flags(Qc, covariance_tolerance)'
+            node.func.id='_covariance_flags'
         if isinstance(node,ast.Call) and isinstance(node.func,ast.Name) and node.func.id=='rk4_slam_step':
             node.keywords=[k for k in node.keywords if k.arg!='command_stages']
+            selected=node.args[6]
+            assert isinstance(selected,ast.Call) and selected.func.id=='_interval_intensity'
+            assert ast.unparse(selected)=='_interval_intensity(Qc, index - 1)'
+            node.args[6]=ast.Name(id='Qc',ctx=ast.Load())
     assert ast.dump(ast.Module(body=current.body[3:],type_ignores=[]))==ast.dump(ast.Module(body=original.body,type_ignores=[]))
     previous=reference_module('coefficient_optimization')
     original_trial=ast.parse(textwrap.dedent(inspect.getsource(previous.CheckedScipyObjective.__call__)))

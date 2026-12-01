@@ -1,0 +1,21 @@
+{
+  "intervals": [
+    [
+      4.1000000000000005,
+      5.0
+    ],
+    [
+      9.1,
+      9.8
+    ],
+    [
+      14.100000000000001,
+      15.0
+    ],
+    [
+      19.1,
+      19.8
+    ]
+  ],
+  "definition": "fewer than two selected landmarks, or selected bearing separation <10 degrees; diagnostic, not an observability test"
+}

@@ -1,0 +1,11 @@
+{
+  "reference": "artifacts/continuous_visibility/summary.json",
+  "reference_first_update_seconds": 21.233236082000076,
+  "reference_subsequent_mean_seconds": 13.886468494324347,
+  "reference_subsequent_p95_seconds": 20.10535830080334,
+  "proposed_fits": 151,
+  "reference_rate_total_seconds": 2104.2035102306522,
+  "reference_p95_rate_total_seconds": 3037.036981202501,
+  "qualification": "Unscaled planning extrapolation, not a confidence interval or a deadline guarantee. This case has 8 slots and at most 2 observations/scan versus 14 slots and 4-6 observations/scan; turning commands, original noise scale, weak geometry and iteration counts may change costs. One executable shape can be reused after phase-aware adapters are validated; first-call preparation remains separate.",
+  "management_proposal": "After Stage 2 approval: checkpoint each fit and terminal replay, hash frozen inputs, resume from the last fitted coefficient/shift and its matching causal arrival. Do not skip windows or change solver settings."
+}

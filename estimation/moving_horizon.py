@@ -65,23 +65,30 @@ class Window:
     source_indices: np.ndarray
     start: float
     end: float
+    Qc: object = None
+    command_stages: object = None
 
 
 class ForwardArrivals:
     """Causal zero-disturbance posteriors from observations alone, offline replay."""
 
-    def __init__(self,data,initial,command,Qc,*,degree=3,M=4,max_step=.025):
+    def __init__(self,data,initial,command,Qc,*,degree=3,M=4,max_step=.025,command_stages=None):
         if not jax.config.x64_enabled:
             raise RuntimeError('Moving horizon requires JAX float64')
         if max_step<=0 or np.max(np.diff(data.times),initial=0.)>max_step+1e-12:
             raise ValueError('forward replay grid must resolve max_step')
         self.data,self.command=data,command
         self.Qc=jnp.array(Qc,dtype=jnp.float64,copy=True)
+        if self.Qc.shape not in ((2,2),(len(data.times)-1,2,2)):
+            raise ValueError('Qc must be shared or match the forward intervals')
+        self.command_stages=None if command_stages is None else frozen(command_stages)
+        if self.command_stages is not None and self.command_stages.shape!=(len(data.times)-1,4,2):
+            raise ValueError('command stages must match the forward intervals')
         self.degree,self.M,self.max_step=degree,M,max_step
         n=degree+M
         result=jax.jit(lambda:filter_slam(initial,data.times,command,
             np.zeros((len(data.times)-1,4,n)),np.zeros(2*n),self.Qc,
-            data.measurements,data.ids,data.covariance,data.mask))()
+            data.measurements,data.ids,data.covariance,data.mask,command_stages=self.command_stages))()
         jax.block_until_ready(result)
         raise_on_overflow(result)
         if np.any(np.asarray(result.observations.status)==INVALID):
@@ -99,6 +106,8 @@ class ForwardArrivals:
         state=SlamState(*(v[i].copy() for v in self.result.states))
         if self.data.times[i]==t:
             return state
+        if self.command_stages is not None or self.Qc.ndim==3:
+            raise ValueError('explicit interval inputs require arrivals on the saved grid')
         # Start from the last posterior and use no future measurement.
         steps=int(np.ceil((t-self.data.times[i])/self.max_step))
         grid=np.linspace(self.data.times[i],t,steps+1)
@@ -132,7 +141,15 @@ class ForwardArrivals:
         # rather than evaluating L+roundoff outside the C++ adapter's domain.
         elapsed[0],elapsed[-1]=0.,L
         B=UniformBasis(self.degree,self.M).evaluate(rk4_stage_times(elapsed),L)
-        return Window(self.at(start),*(frozen(a) for a in (times,B,y,ids,mask,selected)),start,end)
+        Qc=self.Qc
+        stages=self.command_stages
+        if Qc.ndim==3 or stages is not None:
+            if start not in self.data.times or not np.all(np.diff(selected)==1):
+                raise ValueError('explicit interval inputs require windows on the saved grid')
+            interval=selected-1
+            Qc=Qc if Qc.ndim==2 else frozen(Qc[interval])
+            stages=None if stages is None else frozen(stages[interval])
+        return Window(self.at(start),*(frozen(a) for a in (times,B,y,ids,mask,selected)),start,end,Qc,stages)
 
 
 def initial_guess(previous,delta,*,degree=3,M=4,L=5.,mode='projected',bounds=None):
@@ -194,8 +211,9 @@ class MovingHorizonSLAM:
             start_time=time.perf_counter()
             window=self.forward.window(float(end),self.L)
             evaluate=prepare_slam_window(window.arrival,window.times,self.forward.command,
-                window.basis,self.forward.Qc,window.measurements,window.ids,
-                self.forward.data.covariance,window.mask,coefficient_count=2*n,cache=self.program_cache)
+                window.basis,window.Qc,window.measurements,window.ids,
+                self.forward.data.covariance,window.mask,coefficient_count=2*n,cache=self.program_cache,
+                command_stages=window.command_stages)
             preparation=time.perf_counter()-start_time
             row={'time':float(end),'window':window,'window_preparation_seconds':preparation,'fits':{}}
             self.records.append(row)

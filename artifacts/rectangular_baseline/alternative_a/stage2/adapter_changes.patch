@@ -1,0 +1,193 @@
+diff --git a/estimation/moving_horizon.py b/estimation/moving_horizon.py
+index dc594c9..56e9b16 100644
+--- a/estimation/moving_horizon.py
++++ b/estimation/moving_horizon.py
+@@ -65,23 +65,30 @@ class Window:
+     source_indices: np.ndarray
+     start: float
+     end: float
++    Qc: object = None
++    command_stages: object = None
+ 
+ 
+ class ForwardArrivals:
+     """Causal zero-disturbance posteriors from observations alone, offline replay."""
+ 
+-    def __init__(self,data,initial,command,Qc,*,degree=3,M=4,max_step=.025):
++    def __init__(self,data,initial,command,Qc,*,degree=3,M=4,max_step=.025,command_stages=None):
+         if not jax.config.x64_enabled:
+             raise RuntimeError('Moving horizon requires JAX float64')
+         if max_step<=0 or np.max(np.diff(data.times),initial=0.)>max_step+1e-12:
+             raise ValueError('forward replay grid must resolve max_step')
+         self.data,self.command=data,command
+         self.Qc=jnp.array(Qc,dtype=jnp.float64,copy=True)
++        if self.Qc.shape not in ((2,2),(len(data.times)-1,2,2)):
++            raise ValueError('Qc must be shared or match the forward intervals')
++        self.command_stages=None if command_stages is None else frozen(command_stages)
++        if self.command_stages is not None and self.command_stages.shape!=(len(data.times)-1,4,2):
++            raise ValueError('command stages must match the forward intervals')
+         self.degree,self.M,self.max_step=degree,M,max_step
+         n=degree+M
+         result=jax.jit(lambda:filter_slam(initial,data.times,command,
+             np.zeros((len(data.times)-1,4,n)),np.zeros(2*n),self.Qc,
+-            data.measurements,data.ids,data.covariance,data.mask))()
++            data.measurements,data.ids,data.covariance,data.mask,command_stages=self.command_stages))()
+         jax.block_until_ready(result)
+         raise_on_overflow(result)
+         if np.any(np.asarray(result.observations.status)==INVALID):
+@@ -99,6 +106,8 @@ class ForwardArrivals:
+         state=SlamState(*(v[i].copy() for v in self.result.states))
+         if self.data.times[i]==t:
+             return state
++        if self.command_stages is not None or self.Qc.ndim==3:
++            raise ValueError('explicit interval inputs require arrivals on the saved grid')
+         # Start from the last posterior and use no future measurement.
+         steps=int(np.ceil((t-self.data.times[i])/self.max_step))
+         grid=np.linspace(self.data.times[i],t,steps+1)
+@@ -132,7 +141,15 @@ class ForwardArrivals:
+         # rather than evaluating L+roundoff outside the C++ adapter's domain.
+         elapsed[0],elapsed[-1]=0.,L
+         B=UniformBasis(self.degree,self.M).evaluate(rk4_stage_times(elapsed),L)
+-        return Window(self.at(start),*(frozen(a) for a in (times,B,y,ids,mask,selected)),start,end)
++        Qc=self.Qc
++        stages=self.command_stages
++        if Qc.ndim==3 or stages is not None:
++            if start not in self.data.times or not np.all(np.diff(selected)==1):
++                raise ValueError('explicit interval inputs require windows on the saved grid')
++            interval=selected-1
++            Qc=Qc if Qc.ndim==2 else frozen(Qc[interval])
++            stages=None if stages is None else frozen(stages[interval])
++        return Window(self.at(start),*(frozen(a) for a in (times,B,y,ids,mask,selected)),start,end,Qc,stages)
+ 
+ 
+ def initial_guess(previous,delta,*,degree=3,M=4,L=5.,mode='projected',bounds=None):
+@@ -194,8 +211,9 @@ class MovingHorizonSLAM:
+             start_time=time.perf_counter()
+             window=self.forward.window(float(end),self.L)
+             evaluate=prepare_slam_window(window.arrival,window.times,self.forward.command,
+-                window.basis,self.forward.Qc,window.measurements,window.ids,
+-                self.forward.data.covariance,window.mask,coefficient_count=2*n,cache=self.program_cache)
++                window.basis,window.Qc,window.measurements,window.ids,
++                self.forward.data.covariance,window.mask,coefficient_count=2*n,cache=self.program_cache,
++                command_stages=window.command_stages)
+             preparation=time.perf_counter()-start_time
+             row={'time':float(end),'window':window,'window_preparation_seconds':preparation,'fits':{}}
+             self.records.append(row)
+diff --git a/estimation/slam.py b/estimation/slam.py
+index 9764674..e06cb6e 100644
+--- a/estimation/slam.py
++++ b/estimation/slam.py
+@@ -236,10 +236,12 @@ def _observation_arrays(measurements, truth_ids, Sigma, mask):
+ 
+ 
+ def filter_slam(state, times, command, basis_stages, coefficients, Qc,
+-                 measurements, truth_ids, Sigma, mask=None, min_range=1e-8):
++                 measurements, truth_ids, Sigma, mask=None, min_range=1e-8, *, command_stages=None):
+     """Posterior histories at increasing grid times; padded observation slots.
+ 
+-    Qc may be shared (2,2) or per interval (N-1,2,2). State metadata is scanned
++    Qc may be shared (2,2) or per interval (N-1,2,2). Optional interval-local
++    command_stages has shape (N-1,4,2), including each interval's own endpoint.
++    State metadata is scanned
+     with fixed shapes. Reuse Stage 3A rk4_stage_times for the host grid and the
+     existing spline adapter. Initial-time observations consume the arrival
+     prior once. Returned overflow is sticky across the entire history.
+@@ -253,16 +255,22 @@ def filter_slam(state, times, command, basis_stages, coefficients, Qc,
+     if B.ndim != 3 or B.shape[:2] != (N-1, 4) or y.ndim != 3 or y.shape[0] != N:
+         raise ValueError("basis (N-1,4,M+d) and observations (N,slots,2) must match times")
+     Qc = jnp.broadcast_to(_float64(Qc), (N-1, 2, 2))
++    explicit_commands = command_stages is not None
++    stages = (jnp.zeros((N-1, 4, 2), dtype=jnp.float64) if command_stages is None
++              else _float64(command_stages))
++    if stages.shape != (N-1, 4, 2):
++        raise ValueError('command stages must have shape (steps,4,2)')
+     initial, first_info = sequential_observations(state, y[0], ids[0], noise[0], mask[0], min_range)
+ 
+     def advance(current, row):
+-        t, dt, basis, intensity, obs, obs_ids, obs_noise, requested = row
+-        predicted = rk4_slam_step(current, t, dt, command, basis, coefficients, intensity)
++        t, dt, basis, intensity, commands, obs, obs_ids, obs_noise, requested = row
++        predicted = rk4_slam_step(current, t, dt, command, basis, coefficients, intensity,
++                                  command_stages=commands if explicit_commands else None)
+         updated, info = sequential_observations(predicted, obs, obs_ids, obs_noise, requested, min_range)
+         return updated, (updated, info)
+ 
+     _, (history, records) = jax.lax.scan(advance, initial,
+-        (times[:-1], jnp.diff(times), B, Qc, y[1:], ids[1:], noise[1:], mask[1:]))
++        (times[:-1], jnp.diff(times), B, Qc, stages, y[1:], ids[1:], noise[1:], mask[1:]))
+     states = jax.tree_util.tree_map(lambda first, rest: jnp.concatenate((first[None], rest)), initial, history)
+     records = jax.tree_util.tree_map(lambda first, rest: jnp.concatenate((first[None], rest)), first_info, records)
+     return SlamResult(states, records, jnp.any(records.status == OVERFLOW))
+diff --git a/estimation/slam_window_objective.py b/estimation/slam_window_objective.py
+index 782e88a..e1f22a6 100644
+--- a/estimation/slam_window_objective.py
++++ b/estimation/slam_window_objective.py
+@@ -96,6 +96,17 @@ def _state_flags(state, tolerance):
+     return jnp.stack((finite & jnp.all(jnp.isfinite(state.x)), symmetric, psd, neutral))
+ 
+ 
++def _intensity_flags(Qc, tolerance):
++    """Apply the unchanged covariance checks to every supplied intensity."""
++    if Qc.ndim == 2:
++        return _covariance_flags(Qc, tolerance)
++    return tuple(jnp.all(flag) for flag in jax.vmap(lambda q: _covariance_flags(q, tolerance))(Qc))
++
++
++def _interval_intensity(Qc, index):
++    return Qc if Qc.ndim == 2 else Qc[index]
++
++
+ class SlamWindowData(NamedTuple):
+     """All numerical replay inputs; no changing window data is static in a cache."""
+     arrival: SlamState
+@@ -143,7 +154,8 @@ def _prepare_slam_window_data(arrival, times, command, basis_stages, Qc,
+             or arrival.truth_ids.shape != (capacity,) or capacity < 1):
+         raise ValueError('arrival state shapes must match a positive capacity')
+     if (B.ndim != 3 or B.shape[:2] != (len(times)-1, 4) or coefficient_count != 2*B.shape[-1]
+-            or Qc.shape != (2, 2) or y.shape != mask.shape+(2,) or mask.shape[0] != len(times)):
++            or Qc.shape not in ((2, 2), (len(times)-1, 2, 2))
++            or y.shape != mask.shape+(2,) or mask.shape[0] != len(times)):
+         raise ValueError('inconsistent grid, basis, coefficient or observation shapes')
+     noise = jnp.broadcast_to(noise, mask.shape+(2, 2))
+     neutral_state = create_state(jnp.zeros(3), jnp.eye(3), capacity)
+@@ -164,7 +176,7 @@ def evaluate_slam_window(coefficients, data, command=None, *, coefficient_count=
+         raise ValueError('coefficient shape does not match precomputed basis')
+     arrival_flags = _state_flags(arrival, covariance_tolerance)
+     initial_ok = (jnp.all(arrival_flags) & jnp.all(jnp.isfinite(coefficients))
+-                  & jnp.all(jnp.stack(_covariance_flags(Qc, covariance_tolerance)))
++                  & jnp.all(jnp.stack(_intensity_flags(Qc, covariance_tolerance)))
+                   & jnp.all(jnp.isfinite(B)))
+     storage = jax.lax.cond(initial_ok, lambda: arrival, lambda: neutral_state)
+ 
+@@ -208,7 +220,7 @@ def evaluate_slam_window(coefficients, data, command=None, *, coefficient_count=
+         state, alive = carry
+         predicted = jax.lax.cond(alive,
+             lambda: rk4_slam_step(state, times[index-1], times[index]-times[index-1],
+-                                 command, B[index-1], coefficients, Qc,
++                                 command, B[index-1], coefficients, _interval_intensity(Qc, index-1),
+                                  command_stages=None if command is not None else commands[index-1]), lambda: state)
+         flags = _state_flags(predicted, covariance_tolerance) & alive
+         ready = jnp.all(flags)
+diff --git a/tests/test_prepared_slam.py b/tests/test_prepared_slam.py
+index 38afa27..290b79b 100644
+--- a/tests/test_prepared_slam.py
++++ b/tests/test_prepared_slam.py
+@@ -36,8 +36,18 @@ def test_numerical_body_was_extracted_without_equation_changes(old):
+     current=ast.parse(inspect.getsource(evaluate_slam_window)).body[0]
+     # Shared body adds only its docstring, runtime-data unpack and dimension.
+     for node in ast.walk(current):
++        # The rectangular adapter selects an interval Qc and validates every
++        # intensity using the same checks. Normalize only these exact calls;
++        # all propagation, correction and objective arithmetic stays pinned.
++        if isinstance(node,ast.Call) and isinstance(node.func,ast.Name) and node.func.id=='_intensity_flags':
++            assert ast.unparse(node)=='_intensity_flags(Qc, covariance_tolerance)'
++            node.func.id='_covariance_flags'
+         if isinstance(node,ast.Call) and isinstance(node.func,ast.Name) and node.func.id=='rk4_slam_step':
+             node.keywords=[k for k in node.keywords if k.arg!='command_stages']
++            selected=node.args[6]
++            assert isinstance(selected,ast.Call) and selected.func.id=='_interval_intensity'
++            assert ast.unparse(selected)=='_interval_intensity(Qc, index - 1)'
++            node.args[6]=ast.Name(id='Qc',ctx=ast.Load())
+     assert ast.dump(ast.Module(body=current.body[3:],type_ignores=[]))==ast.dump(ast.Module(body=original.body,type_ignores=[]))
+     previous=reference_module('coefficient_optimization')
+     original_trial=ast.parse(textwrap.dedent(inspect.getsource(previous.CheckedScipyObjective.__call__)))

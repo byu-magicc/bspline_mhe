@@ -1,0 +1,3 @@
+......                                                                   [100%]
+- generated xml file: /Users/curtisevans/magicc/bspline_mhe/artifacts/rectangular_baseline/alternative_a/stage2/postvalidation_pytest.xml -
+6 passed in 19.56s

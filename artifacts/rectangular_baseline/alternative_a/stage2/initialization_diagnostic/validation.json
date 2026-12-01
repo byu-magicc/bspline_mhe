@@ -1,0 +1,28 @@
+{
+  "previous_files_unchanged": 1795,
+  "tests": {
+    "tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "source_sha256": "b8e5eae76b04b19978433e25d4330b3a275c781de87ce26210a05a0346dc3cc3",
+  "input_and_saved_source_hashes_verified": true,
+  "plotting_and_terminal_index_verified": true,
+  "arrival_and_birth_accounting_verified": true,
+  "endpoint_and_projection_algebra_verified": true,
+  "final_objective_from_saved_residuals_verified": true,
+  "no_new_estimator_replays": true,
+  "no_simulation_regeneration": true,
+  "coefficient_optimizations_executed": 0,
+  "figures": [
+    "first_window_trajectory.png",
+    "first_window_trajectory.pdf",
+    "early_causal_errors.png",
+    "early_causal_errors.pdf",
+    "early_coefficients.png",
+    "early_coefficients.pdf",
+    "objective_convergence.png",
+    "objective_convergence.pdf"
+  ]
+}

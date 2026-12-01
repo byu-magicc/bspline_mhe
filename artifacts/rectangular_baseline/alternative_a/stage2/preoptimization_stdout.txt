@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "coefficient_optimizations_executed": 0,
+  "truth_propagation": {
+    "nominal_max_absolute": 0.0,
+    "truth_max_absolute": 2.710505431213761e-20
+  },
+  "forward_seconds_including_compilation_and_checks": 0.840152125005261,
+  "forward_covariance": {
+    "minimum_active_subspace_eigenvalue": 9.813526363066115e-06,
+    "maximum_covariance_asymmetry": 1.9326762412674725e-12,
+    "maximum_inactive_storage": 0.0
+  },
+  "forward_sha256": "ef4ac124ac723f6c10756ea31f17686bc9bd61506e6e42318765119e5ce633b4",
+  "gate_seconds": 3.9145131670084083
+}
